@@ -1,0 +1,401 @@
+/* Route-owned styling: the cost document does not inherit the shared prose layout. */
+body:has(main > .cost-guide-body) {
+  --cost-ink: #173f50;
+  --cost-sage: #347f7c;
+  --cost-paper: #faf9f4;
+  --cost-ivory: #fffefa;
+  --cost-brass: #b99a61;
+  --cost-line: #d7e2dc;
+  --cost-copy: #435d63;
+}
+
+body:has(main > .cost-guide-body) main > .cost-guide-hero {
+  background: var(--cost-ink) !important;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-hero .inner-hero-grid {
+  align-items: center;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-hero h1 {
+  max-width: 19ch;
+  font-size: clamp(2.55rem, 5vw, 4.1rem);
+  letter-spacing: -.045em;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-hero .hero-lead {
+  max-width: 60ch;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-hero .button {
+  margin-top: .35rem;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-image {
+  overflow: hidden;
+  border: 1px solid rgb(231 239 237 / .23);
+  border-radius: .85rem;
+  background: #244e5d;
+  box-shadow: 0 20px 44px rgb(3 26 36 / .2);
+}
+
+body:has(main > .cost-guide-body) .cost-guide-image img {
+  aspect-ratio: 1.28 / 1;
+  object-fit: cover;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-image figcaption {
+  padding: .72rem .95rem .82rem;
+  background: #244e5d;
+  color: #e7efed !important;
+  font-size: .76rem;
+  line-height: 1.5;
+}
+
+body:has(main > .cost-guide-body) .cost-guide-body {
+  overflow: clip;
+  padding-block: clamp(2rem, 4.5vw, 4.25rem);
+  background: linear-gradient(180deg, #edf4f1 0, #f5f5ee 20rem, var(--cost-paper) 48rem);
+}
+
+body:has(main > .cost-guide-body) .cost-guide-content {
+  width: min(calc(100% - 3rem), 78rem);
+  max-width: 78rem;
+  min-width: 0;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy {
+  min-width: 0;
+  color: var(--cost-copy);
+  overflow-wrap: anywhere;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy p,
+body:has(main > .cost-guide-body) .cost-document-copy li {
+  max-width: 78ch;
+  color: var(--cost-copy);
+  font-size: 1rem;
+  line-height: 1.76;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy p {
+  margin: 0 0 .85rem;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy > p:first-child {
+  max-width: 72ch;
+  margin: 0 0 1.25rem;
+  padding: clamp(1.2rem, 3vw, 2rem) clamp(1.15rem, 3vw, 2.25rem);
+  border: 1px solid #d8e4dd;
+  border-left: 4px solid var(--cost-brass);
+  border-radius: .2rem .75rem .75rem .2rem;
+  background: var(--cost-ivory);
+  color: var(--cost-ink);
+  font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+  line-height: 1.7;
+  box-shadow: 0 9px 24px rgb(23 63 80 / .045);
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy a {
+  color: #246b68;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy a:hover {
+  color: var(--cost-ink);
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy .cost-inline-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  margin: .25rem .5rem .25rem 0;
+  padding: .7rem 1.1rem;
+  border-radius: .45rem;
+  background: var(--cost-sage);
+  color: #fffefa;
+  text-decoration: none;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy .cost-inline-action:hover {
+  background: var(--cost-ink);
+  color: #fffefa;
+}
+
+body:has(main > .cost-guide-body) .cost-related .cost-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .5rem 1.5rem;
+}
+
+body:has(main > .cost-guide-body) .cost-document-copy :focus-visible {
+  outline: 3px solid var(--cost-sage);
+  outline-offset: 3px;
+  border-radius: .2rem;
+}
+
+body:has(main > .cost-guide-body) .cost-section {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.55rem, 3.5vw, 2.65rem) clamp(.15rem, 1vw, .75rem);
+  border: 0;
+  border-top: 1px solid var(--cost-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  column-count: 1;
+}
+
+body:has(main > .cost-guide-body) .cost-section > h2 {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1.15rem;
+  padding: 0;
+  border: 0;
+  color: var(--cost-ink);
+  font-size: clamp(1.55rem, 3vw, 2.35rem);
+  line-height: 1.16;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+}
+
+body:has(main > .cost-guide-body) .cost-section h3 {
+  margin: 1.25rem 0 .55rem;
+  color: var(--cost-sage);
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+body:has(main > .cost-guide-body) .cost-section > :last-child {
+  margin-bottom: 0;
+}
+
+body:has(main > .cost-guide-body) .cost-section--cost-overview,
+body:has(main > .cost-guide-body) .cost-section--procedure-costs {
+  padding: clamp(1.35rem, 3vw, 2rem);
+  border: 1px solid #d5e2da;
+  border-top: 3px solid var(--cost-brass);
+  border-radius: .2rem .75rem .75rem .75rem;
+  background: #edf4f1;
+}
+
+body:has(main > .cost-guide-body) .cost-section--package-inclusions {
+  padding-inline: clamp(1rem, 2vw, 1.5rem);
+}
+
+body:has(main > .cost-guide-body) .cost-section--caution {
+  padding-inline: clamp(1rem, 2.4vw, 2rem);
+  border: 1px solid #e4dcc7;
+  border-left: 4px solid var(--cost-brass);
+  border-radius: .2rem .7rem .7rem .2rem;
+  background: #f5f2e8;
+}
+
+body:has(main > .cost-guide-body) .cost-section--comparison {
+  background: #f0f4ee;
+}
+
+body:has(main > .cost-guide-body) .cost-section--faq {
+  padding-inline: 0;
+}
+
+body:has(main > .cost-guide-body) .cost-section--faq > h2 {
+  margin-bottom: 1.3rem;
+}
+
+body:has(main > .cost-guide-body) .cost-list {
+  margin: .45rem 0 1rem;
+  padding-left: 1.45rem;
+}
+
+body:has(main > .cost-guide-body) .cost-list li {
+  padding-left: .25rem;
+  margin: .35rem 0;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: .8rem 0 1.15rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--cost-line);
+  border-radius: .65rem;
+  background: var(--cost-ivory);
+  box-shadow: 0 7px 20px rgb(23 63 80 / .05);
+  -webkit-overflow-scrolling: touch;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap:focus-visible {
+  outline: 3px solid var(--cost-sage);
+  outline-offset: 3px;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap table:has(th:nth-child(5)) {
+  min-width: 64rem;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap table:has(th:nth-child(5)) tr > :first-child {
+  min-width: 11rem;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap table:has(th:nth-child(5)) tr > :last-child {
+  min-width: 14rem;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap th,
+body:has(main > .cost-guide-body) .cost-table-wrap td {
+  min-width: 7.5rem;
+  padding: .78rem .9rem;
+  border-bottom: 1px solid #dfe8e2;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: .94rem;
+  line-height: 1.55;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap thead th {
+  background: var(--cost-ink);
+  color: var(--cost-ivory);
+  font-weight: 700;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap tbody .cost-table-row--alternate {
+  background: #f1f5ef;
+}
+
+body:has(main > .cost-guide-body) .cost-table-wrap tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+body:has(main > .cost-guide-body) .cost-section--faq > .cost-faq-item + .cost-faq-item {
+  margin-top: .65rem;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-item {
+  min-width: 0;
+  border: 1px solid #dce7e0;
+  border-radius: .55rem;
+  background: var(--cost-ivory);
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-item:hover {
+  border-color: #a9c3b8;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-item summary {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: flex-start;
+  gap: .85rem;
+  padding: .95rem 1rem;
+  color: var(--cost-ink);
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.5;
+  list-style: none;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-item summary::after {
+  flex: 0 0 auto;
+  margin: .1rem 0 0 auto;
+  color: var(--cost-sage);
+  content: "+";
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-item[open] summary::after {
+  content: "−";
+}
+
+body:has(main > .cost-guide-body) .cost-faq-number {
+  display: grid;
+  flex: 0 0 1.55rem;
+  width: 1.55rem;
+  height: 1.55rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e6efea;
+  color: var(--cost-ink);
+  font-size: .78rem;
+  font-weight: 800;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-answer {
+  padding: 0 1rem 1rem 3.4rem;
+}
+
+body:has(main > .cost-guide-body) .cost-faq-answer p {
+  margin: 0;
+}
+
+@media (max-width: 48rem) {
+  body:has(main > .cost-guide-body) .cost-guide-hero h1 {
+    font-size: clamp(2.1rem, 9vw, 3rem);
+  }
+
+  body:has(main > .cost-guide-body) .cost-guide-image img {
+    aspect-ratio: 1.5 / 1;
+  }
+
+  body:has(main > .cost-guide-body) .cost-guide-body {
+    padding-block: 1.5rem 2.4rem;
+  }
+
+  body:has(main > .cost-guide-body) .cost-guide-content {
+    width: min(calc(100% - 2rem), 78rem);
+  }
+
+  body:has(main > .cost-guide-body) .cost-section {
+    padding-block: 1.35rem;
+  }
+
+  body:has(main > .cost-guide-body) .cost-section--cost-overview,
+  body:has(main > .cost-guide-body) .cost-section--procedure-costs {
+    padding: 1.15rem;
+  }
+
+  body:has(main > .cost-guide-body) .cost-table-wrap table {
+    min-width: 34rem;
+  }
+
+  body:has(main > .cost-guide-body) .cost-table-wrap th,
+  body:has(main > .cost-guide-body) .cost-table-wrap td {
+    padding: .68rem .72rem;
+  }
+
+  body:has(main > .cost-guide-body) .cost-faq-item summary {
+    padding: .85rem .8rem;
+  }
+
+  body:has(main > .cost-guide-body) .cost-faq-answer {
+    padding: 0 .8rem .9rem 3.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .cost-guide-body) .cost-document-copy a,
+  body:has(main > .cost-guide-body) .cost-faq-item {
+    transition: none;
+  }
+}

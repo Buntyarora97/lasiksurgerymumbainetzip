@@ -1,0 +1,2885 @@
+/* Homepage art direction: a calm, locally grounded clinical editorial.
+   Loaded only by home.php, after its legacy inline home rules. */
+body:has(main > .home-hero) {
+  --home-ink: #173f50;
+  --home-teal: #347f7c;
+  --home-sage: #e8f0eb;
+  --home-paper: #faf9f4;
+  --home-brass: #b99a61;
+  --home-line: #d5e1db;
+}
+
+body:has(main > .home-hero) .home-hero {
+  min-height: min(39rem, calc(100svh - 7rem));
+  padding-block: clamp(2rem, 4.2vw, 3.6rem);
+  background-position: center 42%;
+}
+body:has(main > .home-hero) .hero-video-overlay {
+  background:
+    linear-gradient(90deg, rgb(12 42 58 / .92) 0%, rgb(16 53 68 / .83) 48%, rgb(16 53 68 / .38) 100%),
+    linear-gradient(0deg, rgb(12 42 58 / .18), transparent 55%);
+}
+body:has(main > .home-hero) .hero-grid {
+  grid-template-columns: minmax(0, 1.08fr) minmax(18rem, .82fr);
+  gap: clamp(1.8rem, 4vw, 3.5rem);
+}
+body:has(main > .home-hero) .hero-copy { max-width: 41rem; }
+body:has(main > .home-hero) .hero-copy .eyebrow {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  color: #e5d19e;
+  letter-spacing: .16em;
+}
+body:has(main > .home-hero) .home-hero h1 {
+  max-width: 17ch;
+  margin-bottom: .95rem;
+  font-size: clamp(2.45rem, 4.2vw, 3.65rem);
+  line-height: 1.035;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) .home-hero .hero-lead {
+  max-width: 39rem;
+  color: #e4edeb;
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  line-height: 1.62;
+}
+body:has(main > .home-hero) .hero-actions { gap: .7rem; margin-block: 1.25rem .7rem; }
+body:has(main > .home-hero) .home-hero .button {
+  min-height: 3.15rem;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+body:has(main > .home-hero) .home-hero .button-glow {
+  border-color: #c8aa70;
+  background: #c8aa70;
+  color: #173747;
+  box-shadow: 0 8px 22px rgb(7 30 41 / .28);
+}
+body:has(main > .home-hero) .home-hero .button-glow:hover {
+  transform: translateY(-2px);
+  border-color: #dfc890;
+  background: #dfc890;
+}
+body:has(main > .home-hero) .home-hero .button-outline {
+  border-color: rgb(255 255 255 / .62);
+  background: rgb(255 255 255 / .06);
+  color: #fffefa;
+}
+body:has(main > .home-hero) .home-hero .button-outline:hover {
+  transform: translateY(-2px);
+  background: rgb(255 255 255 / .14);
+}
+body:has(main > .home-hero) .home-hero .microcopy { color: #d5e1de; }
+body:has(main > .home-hero) .hero-doctor-gallery { gap: .65rem; }
+body:has(main > .home-hero) .hero-doctor-portrait {
+  max-height: 22rem;
+  aspect-ratio: .88 / 1;
+  border: 1px solid rgb(255 254 250 / .6);
+  border-radius: .8rem;
+  box-shadow: 0 16px 38px rgb(4 25 36 / .28);
+}
+body:has(main > .home-hero) .hero-doctor-caption {
+  padding: .75rem .8rem;
+  background: linear-gradient(0deg, rgb(13 40 53 / .94), rgb(13 40 53 / .08));
+}
+body:has(main > .home-hero) .hero-visual-card {
+  padding: .9rem 1rem;
+  border: 1px solid rgb(255 254 250 / .76);
+  border-top: 3px solid var(--home-brass);
+  border-radius: .6rem;
+  box-shadow: 0 12px 30px rgb(4 25 36 / .2);
+}
+body:has(main > .home-hero) .hero-visual-card .eyebrow { color: var(--home-teal); }
+body:has(main > .home-hero) .hero-visual-card > p { line-height: 1.5; }
+
+body:has(main > .home-hero) .credibility {
+  position: relative;
+  z-index: 2;
+  border: 0;
+  background: #f1f4ef;
+}
+body:has(main > .home-hero) .credibility-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+body:has(main > .home-hero) .credibility-grid span {
+  min-height: 4rem;
+  padding: .7rem 1.2rem;
+  border-right-color: #d6e0da;
+  color: var(--home-ink);
+  font-size: .84rem;
+}
+body:has(main > .home-hero) .credibility-grid span:first-child { border-left-color: #d6e0da; }
+
+/* Compact but breathable sections: alternating paper and sea-glass, not card stacks. */
+body:has(main > .home-hero) main > .section {
+  padding-block: clamp(2.25rem, 4vw, 3.6rem);
+}
+body:has(main > .home-hero) .section-ice { background: #edf4f1; }
+body:has(main > .home-hero) .section-mist { background: #f5f4ec; }
+body:has(main > .home-hero) .section-heading {
+  margin-bottom: clamp(1.2rem, 2.4vw, 1.8rem);
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+}
+body:has(main > .home-hero) .section-heading h2 {
+  max-width: 25ch;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) .section-heading > p {
+  max-width: 56ch;
+  line-height: 1.65;
+}
+body:has(main > .home-hero) .section > .container > .eyebrow,
+body:has(main > .home-hero) .split .eyebrow,
+body:has(main > .home-hero) .faq-intro .eyebrow {
+  color: var(--home-teal);
+}
+body:has(main > .home-hero) .split { gap: clamp(1.5rem, 4vw, 3.7rem); }
+body:has(main > .home-hero) .image-frame {
+  border: 1px solid rgb(23 63 80 / .12);
+  border-radius: .8rem;
+  box-shadow: 0 12px 30px rgb(23 63 80 / .09);
+}
+body:has(main > .home-hero) .hassle-row,
+body:has(main > .home-hero) .condition-grid { margin-top: 1.8rem; }
+body:has(main > .home-hero) .hassle-row { gap: 1rem; }
+body:has(main > .home-hero) .hassle-row article {
+  padding: .85rem 1rem 0;
+  border-top: 2px solid #a9c7be;
+  background: linear-gradient(180deg, rgb(255 254 250 / .58), transparent);
+}
+body:has(main > .home-hero) .condition-grid { gap: .75rem; }
+body:has(main > .home-hero) .condition-grid article {
+  padding: 1.15rem;
+  border-color: #d4e1da;
+  border-radius: .7rem;
+  background: rgb(255 254 250 / .7);
+  box-shadow: none;
+}
+body:has(main > .home-hero) .treatment-grid { gap: .75rem; }
+body:has(main > .home-hero) .treatment-card {
+  min-height: 18rem;
+  padding: 1.2rem;
+  border-radius: .7rem;
+}
+body:has(main > .home-hero) .treatment-index { margin-bottom: 1.65rem; color: #e5d19e; }
+body:has(main > .home-hero) .doctor-card {
+  border: 1px solid #dbe4dd;
+  border-radius: .8rem;
+  box-shadow: 0 8px 24px rgb(23 63 80 / .055);
+}
+body:has(main > .home-hero) .journey-grid { margin-top: 1.5rem; }
+body:has(main > .home-hero) .journey-grid article { padding: 1rem 1.1rem; }
+body:has(main > .home-hero) .journey-grid article > span { margin-bottom: 1.25rem; color: #e5d19e; }
+body:has(main > .home-hero) .lifestyle-grid figure,
+body:has(main > .home-hero) .gallery-strip a { border-radius: .7rem; }
+body:has(main > .home-hero) .recovery-timeline { margin-block: 1.35rem 1rem; }
+body:has(main > .home-hero) .recovery-timeline article { border-color: #cbdcd5; }
+body:has(main > .home-hero) .table-wrap { border-radius: .7rem; }
+body:has(main > .home-hero) .concern-grid { gap: 1rem; }
+body:has(main > .home-hero) .concern-grid article {
+  padding: .85rem 1rem 0;
+  border-top: 2px solid #a9c7be;
+}
+body:has(main > .home-hero) .locality-links a {
+  padding: .7rem .9rem;
+  border-color: #d3e0da;
+  border-radius: .55rem;
+}
+body:has(main > .home-hero) .faq-layout { gap: clamp(1.5rem, 3vw, 2.5rem); }
+body:has(main > .home-hero) .quick-book .form-card {
+  border: 1px solid rgb(255 254 250 / .45);
+  border-top: 3px solid var(--home-brass);
+}
+
+/* The live document-copy branch used on this homepage. Headings get the full
+   measure; the approved proof items retain their requested three-column row. */
+body:has(main > .home-hero) .home-copy-lead {
+  padding-block: clamp(1.5rem, 2.8vw, 2.35rem);
+  background: linear-gradient(105deg, #e7f0eb, #f4f5ed 78%);
+}
+body:has(main > .home-hero) .home-copy-lead-inner {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .8rem;
+}
+body:has(main > .home-hero) .home-copy-lead-inner > p:first-child {
+  max-width: 75ch;
+  font-size: clamp(1rem, 1.35vw, 1.18rem);
+  line-height: 1.6;
+}
+body:has(main > .home-hero) .home-copy-section {
+  position: relative;
+  padding-block: clamp(2.15rem, 3.7vw, 3.25rem);
+}
+body:has(main > .home-hero) .home-copy-section:nth-of-type(even) { background-color: #f7f7f1; }
+body:has(main > .home-hero) .home-copy-section:nth-of-type(odd) { background-color: #edf4f1; }
+body:has(main > .home-hero) .home-copy-section--proof { background: #faf9f4; }
+body:has(main > .home-hero) .home-copy-section.home-copy-section--treatments,
+body:has(main > .home-hero) .home-copy-section.home-copy-section--journey,
+body:has(main > .home-hero) .home-copy-section.home-copy-section--final {
+  background: #173f50;
+  color: #e9f0ed;
+}
+body:has(main > .home-hero) .home-copy-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+body:has(main > .home-hero) .home-copy-content { display: contents; }
+body:has(main > .home-hero) .home-copy-section--stories .home-copy-content,
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-content,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-content,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-content,
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-content,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-content,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-content { display: contents; }
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+body:has(main > .home-hero) .home-copy-content > h2 {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  font-size: clamp(1.75rem, 3.1vw, 2.7rem);
+  line-height: 1.12;
+  text-wrap: balance;
+  white-space: normal;
+}
+body:has(main > .home-hero) .home-copy-body {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: none;
+  line-height: 1.65;
+}
+body:has(main > .home-hero) .home-copy-section--stories .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-content > h2 {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: none;
+}
+body:has(main > .home-hero) .home-copy-section--stories .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-body {
+  grid-column: 1 / -1;
+  padding-left: 0;
+  border-left: 0;
+}
+body:has(main > .home-hero) .home-copy-body p { max-width: none; margin-bottom: .7rem; }
+body:has(main > .home-hero) .home-copy-body > p:last-child { margin-bottom: 0; }
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2 {
+  max-width: none;
+  margin-bottom: .25rem;
+  font-size: clamp(1.8rem, 3vw, 2.65rem);
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body { max-width: none; }
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body ol {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li {
+  padding: 1rem .85rem 1rem 2.9rem;
+  border: 1px solid #d6e2dc;
+  border-top: 3px solid var(--home-brass);
+  border-radius: .65rem;
+  background: #fffefa;
+  line-height: 1.55;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li::before {
+  top: .9rem;
+  left: .55rem;
+  width: 1.85rem;
+  height: 1.85rem;
+  background: #edf4f1;
+  color: var(--home-teal);
+}
+body:has(main > .home-hero) .home-copy-section--treatments h2,
+body:has(main > .home-hero) .home-copy-section--journey h2,
+body:has(main > .home-hero) .home-copy-section--final h2,
+body:has(main > .home-hero) .home-copy-section--treatments h3,
+body:has(main > .home-hero) .home-copy-section--journey h3,
+body:has(main > .home-hero) .home-copy-section--final h3 { color: #fffefa; }
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-body li,
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body li,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-body li { color: #e9f0ed; }
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-body {
+  max-width: none;
+  padding: 1rem 0 0;
+  border-top: 1px solid rgb(255 254 250 / .25);
+  border-left: 0;
+}
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-body p,
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body p,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-body p { color: #e3edeb; }
+body:has(main > .home-hero) .home-copy-section--treatments .home-copy-body a,
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body a,
+body:has(main > .home-hero) .home-copy-section--final .home-copy-body a { color: #f0d79f; }
+body:has(main > .home-hero) .home-copy-section--doctor,
+body:has(main > .home-hero) .home-copy-section--team {
+  background: linear-gradient(110deg, #e8f0eb, #f6f6ef 68%, #e8f0eb);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-layout,
+body:has(main > .home-hero) .home-copy-section--team .home-copy-layout {
+  grid-template-columns: minmax(12rem, .68fr) minmax(0, 1.32fr);
+  align-items: center;
+  gap: 1.5rem clamp(1.25rem, 3vw, 2.5rem);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--team .home-copy-content > h2 { grid-column: 1 / -1; }
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--team .home-copy-body {
+  grid-column: 2;
+  grid-row: 2;
+  width: 100%;
+  max-width: none;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-portrait,
+body:has(main > .home-hero) .home-copy-section--team .home-copy-team-portraits {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: stretch;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-portrait img { max-height: 24rem; }
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body ol { margin-top: .9rem; }
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body li {
+  min-height: 7.5rem;
+  padding: 2.6rem 1rem .85rem;
+}
+body:has(main > .home-hero) .home-copy-section--journey .home-copy-body li::before { top: .65rem; left: 1rem; }
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border-left: 3px solid var(--home-brass);
+  border-radius: 0 .65rem .65rem 0;
+  background: #fffefa;
+}
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body {
+  display: grid;
+  width: 100%;
+  max-width: none;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: .7rem clamp(1rem, 3vw, 2.25rem);
+}
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body > p,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body > p,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body > p,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body > p {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body > ol,
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body > ul,
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body > .doc-copy-actions,
+body:has(main > .home-hero) .home-copy-section--cost .home-copy-body > .home-copy-cta-row,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body > ol,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body > ul,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body > .doc-copy-actions,
+body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body > .home-copy-cta-row,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body > ol,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body > ul,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body > .doc-copy-actions,
+body:has(main > .home-hero) .home-copy-section--locality .home-copy-body > .home-copy-cta-row,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body > ol,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body > ul,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body > .doc-copy-actions,
+body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body > .home-copy-cta-row {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list {
+  border-top-color: #cadbd4;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list details { border-bottom-color: #cadbd4; }
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary { min-height: 3.3rem; }
+body:has(main > .home-hero) .home-copy-related-section {
+  padding-block: 1.25rem 1.75rem;
+  background: #e7f0eb;
+}
+
+body:has(main > .home-hero) a,
+body:has(main > .home-hero) .home-copy-faq-list summary {
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li,
+body:has(main > .home-hero) .condition-grid article,
+body:has(main > .home-hero) .locality-links a {
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li:hover,
+body:has(main > .home-hero) .condition-grid article:hover,
+body:has(main > .home-hero) .locality-links a:hover {
+  transform: translateY(-2px);
+  border-color: #9bbdb1;
+  box-shadow: 0 8px 20px rgb(23 63 80 / .07);
+}
+
+@media (max-width: 62rem) {
+  body:has(main > .home-hero) .home-hero { min-height: auto; }
+  body:has(main > .home-hero) .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  body:has(main > .home-hero) .hero-visual { width: min(100%, 38rem); margin: .5rem auto 0; }
+  body:has(main > .home-hero) .hero-doctor-portrait { max-height: 20rem; }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) main > .section { padding-block: 1.9rem; }
+  body:has(main > .home-hero) .home-hero { padding-block: 1.7rem 2rem; }
+  body:has(main > .home-hero) .hero-grid { gap: 1.2rem; }
+  body:has(main > .home-hero) .home-hero h1 { max-width: 18ch; font-size: clamp(2.15rem, 9vw, 2.9rem); }
+  body:has(main > .home-hero) .hero-visual { margin-top: .2rem; }
+  body:has(main > .home-hero) .hero-doctor-portrait { max-height: 15rem; aspect-ratio: .92 / 1; }
+  body:has(main > .home-hero) .credibility-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body:has(main > .home-hero) .credibility-grid span { min-height: 3.35rem; padding: .6rem; font-size: .78rem; }
+  body:has(main > .home-hero) .credibility-grid span:nth-child(2n) { border-right: 0; }
+  body:has(main > .home-hero) .credibility-grid span:first-child { border-left: 0; }
+  body:has(main > .home-hero) .section-heading { margin-bottom: 1rem; }
+  body:has(main > .home-hero) .section-heading > p { margin: 0; }
+  body:has(main > .home-hero) .split { gap: 1.15rem; }
+  body:has(main > .home-hero) .hassle-row,
+  body:has(main > .home-hero) .condition-grid,
+  body:has(main > .home-hero) .journey-section .journey-grid,
+  body:has(main > .home-hero) .recovery-preview .recovery-timeline,
+  body:has(main > .home-hero) .patient-concerns .concern-grid,
+  body:has(main > .home-hero) .service-area-section .locality-links { grid-template-columns: minmax(0, 1fr); }
+  body:has(main > .home-hero) .hassle-row,
+  body:has(main > .home-hero) .concern-grid { gap: .75rem; }
+  body:has(main > .home-hero) .journey-section .journey-grid { gap: .25rem; }
+  body:has(main > .home-hero) .journey-section .journey-grid article { padding: .8rem 0; }
+  body:has(main > .home-hero) .journey-section .journey-grid article > span { margin-bottom: .55rem; }
+  body:has(main > .home-hero) .treatment-card { min-height: 0; padding: 1rem; }
+  body:has(main > .home-hero) .treatment-index { margin-bottom: .9rem; }
+  body:has(main > .home-hero) .home-copy-section { padding-block: 1.8rem; }
+  body:has(main > .home-hero) .home-copy-layout { gap: .8rem; }
+  body:has(main > .home-hero) .home-copy-content > h2 {
+    max-width: 27ch;
+    font-size: clamp(1.7rem, 7vw, 2.25rem);
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2 { font-size: clamp(1.65rem, 6.5vw, 2.1rem); }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body ol { grid-template-columns: minmax(0, 1fr); gap: .55rem; }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li { padding-block: .8rem; }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-layout,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-layout { grid-template-columns: minmax(0, 1fr); }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-content > h2,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-content > h2 { grid-column: 1; }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-portrait,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-team-portraits,
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-body {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-content > h2,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-content > h2 { grid-row: 1; }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-portrait,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-team-portraits { grid-row: 2; }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body,
+  body:has(main > .home-hero) .home-copy-section--team .home-copy-body { grid-row: 3; }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-portrait img { max-height: 20rem; }
+  body:has(main > .home-hero) .home-copy-section--journey .home-copy-body ol { grid-template-columns: minmax(0, 1fr); }
+  body:has(main > .home-hero) .home-copy-section--journey .home-copy-body li { min-height: 0; padding: 2.25rem .8rem .75rem; }
+  body:has(main > .home-hero) .home-copy-section--journey .home-copy-body li::before { top: .45rem; left: .8rem; }
+  body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body { padding: .9rem; }
+  body:has(main > .home-hero) .home-copy-section--cost .home-copy-body,
+  body:has(main > .home-hero) .home-copy-section--comparison .home-copy-body,
+  body:has(main > .home-hero) .home-copy-section--locality .home-copy-body,
+  body:has(main > .home-hero) .home-copy-section--eligibility .home-copy-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) *,
+  body:has(main > .home-hero) *::before,
+  body:has(main > .home-hero) *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+  body:has(main > .home-hero) .hero-background-video { display: none; }
+}
+
+/* The video and all existing hero geometry remain intact; normalize only its
+   underlying wash to the shared public-hero marine ink. */
+body:has(main > .home-hero) main > .home-hero {
+  background-color: #173f50;
+}
+body:has(main > .home-hero) .hero-video-overlay {
+  background:
+    linear-gradient(90deg, rgb(23 63 80 / .92) 0%, rgb(23 63 80 / .83) 48%, rgb(23 63 80 / .38) 100%),
+    linear-gradient(0deg, rgb(23 63 80 / .18), transparent 55%);
+}
+
+/* A three-part opening sequence: each panel pairs one source sentence and CTA
+   with a distinct illustrative moment, held together by marine ink and brass. */
+body:has(main > .home-hero) .home-copy-lead-inner:has(.home-intro-panels) {
+  display: block;
+}
+body:has(main > .home-hero) .home-intro-panels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.8rem, 1.5vw, 1.15rem);
+}
+body:has(main > .home-hero) .home-intro-panel {
+  --intro-ink: #123542;
+  --intro-accent: #c9ad76;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 21rem;
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid rgb(255 254 250 / .5);
+  border-top: 3px solid var(--intro-accent);
+  border-radius: .9rem;
+  background: var(--intro-ink);
+  box-shadow: 0 13px 30px rgb(19 52 62 / .14);
+  color: #fffdf6;
+  transform-origin: center bottom;
+  animation: homeIntroRise 680ms cubic-bezier(.2,.72,.2,1) both;
+  transition: transform 280ms cubic-bezier(.2,.75,.25,1), box-shadow 280ms ease;
+  will-change: transform;
+}
+body:has(main > .home-hero) .home-intro-panel:nth-child(2) { animation-delay: 110ms; }
+body:has(main > .home-hero) .home-intro-panel:nth-child(3) { animation-delay: 220ms; }
+body:has(main > .home-hero) .home-intro-panel--2 {
+  --intro-ink: #1e5556;
+  --intro-accent: #d1bb8b;
+}
+body:has(main > .home-hero) .home-intro-panel--3 {
+  --intro-ink: #334b46;
+  --intro-accent: #d0b57d;
+}
+body:has(main > .home-hero) .home-intro-panel::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--intro-ink) 96%, transparent) 0%, color-mix(in srgb, var(--intro-ink) 88%, transparent) 40%, color-mix(in srgb, var(--intro-ink) 42%, transparent) 75%, color-mix(in srgb, var(--intro-ink) 15%, transparent) 100%),
+    linear-gradient(0deg, color-mix(in srgb, var(--intro-ink) 66%, transparent), transparent 58%);
+  content: "";
+}
+body:has(main > .home-hero) .home-intro-panel-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% center;
+  transform: scale(1.001);
+  transition: transform 800ms cubic-bezier(.2,.72,.2,1), filter 500ms ease;
+}
+body:has(main > .home-hero) .home-intro-panel::before {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 44%;
+  height: 3px;
+  background: linear-gradient(90deg, #e0c990, rgb(224 201 144 / 0));
+  content: "";
+  transform: scaleX(.72);
+  transform-origin: left;
+  transition: transform 350ms ease;
+}
+body:has(main > .home-hero) .home-intro-panel-content {
+  display: flex;
+  width: min(76%, 19rem);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: clamp(1.1rem, 1.7vw, 1.55rem);
+}
+body:has(main > .home-hero) .home-intro-panel-content p {
+  margin: 0 0 1.35rem;
+  color: #fffdf6;
+  font-size: clamp(.98rem, 1.15vw, 1.12rem);
+  font-weight: 500;
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+body:has(main > .home-hero) .home-intro-panel-action {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  padding: .68rem .9rem;
+  border: 1px solid #ddc895;
+  border-radius: .22rem;
+  background: #d1b879;
+  color: #173c49;
+  font-size: .84rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: transform 180ms ease;
+}
+body:has(main > .home-hero) .home-intro-panel-action:hover {
+  transform: translateY(-2px);
+}
+body:has(main > .home-hero) .home-intro-panel-action:focus-visible {
+  outline: 3px solid #fffdf6;
+  outline-offset: 3px;
+}
+body:has(main > .home-hero) .home-intro-panel:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 44px rgb(19 52 62 / .22);
+}
+body:has(main > .home-hero) .home-intro-panel:hover .home-intro-panel-image,
+body:has(main > .home-hero) .home-intro-panel:focus-within .home-intro-panel-image {
+  transform: scale(1.055);
+  filter: saturate(1.06);
+}
+body:has(main > .home-hero) .home-intro-panel:hover::before,
+body:has(main > .home-hero) .home-intro-panel:focus-within::before {
+  transform: scaleX(1.45);
+}
+body:has(main > .home-hero) .home-intro-panel-action:active {
+  transform: translateY(0) scale(.98);
+}
+@keyframes homeIntroRise {
+  from { opacity: 0; transform: translateY(18px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) .home-intro-panels {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+  body:has(main > .home-hero) .home-intro-panel {
+    min-height: 18.5rem;
+  }
+  body:has(main > .home-hero) .home-intro-panel-content {
+    width: min(78%, 24rem);
+    padding: 1.25rem;
+  }
+  body:has(main > .home-hero) .home-intro-panel-content p {
+    font-size: 1.02rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) .home-intro-panel,
+  body:has(main > .home-hero) .home-intro-panel-image,
+  body:has(main > .home-hero) .home-intro-panel::before,
+  body:has(main > .home-hero) .home-intro-panel-action {
+    animation: none;
+    transition: none;
+    will-change: auto;
+  }
+  body:has(main > .home-hero) .home-intro-panel { opacity: 1; transform: none; }
+}
+
+/* Glasses comparison: illustrative still-life sits at the edge of the copy,
+   with a soft sea-glass wash preserving a quiet, highly legible reading field. */
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(2rem, 3.2vw, 2.8rem);
+  background-color: #e9f0eb;
+  background-image:
+    linear-gradient(90deg, #edf3ee 0%, rgb(237 243 238 / .98) 37%, rgb(237 243 238 / .9) 53%, rgb(237 243 238 / .56) 72%, rgb(237 243 238 / .28) 100%),
+    url("/assets/images/home-vision-comparison.webp");
+  background-repeat: no-repeat;
+  background-position: center, right 54%;
+  background-size: 100% 100%, auto 150%;
+  color: #173f50;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-layout {
+  display: block;
+}
+
+/* Treatment choice: keep the complete approved document copy beside its
+   explainer video, with the copy first in the natural reading order. */
+body:has(main > .home-hero) #treatment-options.home-copy-section--treatments {
+  padding-block: clamp(2.2rem, 4vw, 3.2rem);
+}
+body:has(main > .home-hero) #treatment-options .home-copy-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.25rem);
+}
+body:has(main > .home-hero) #treatment-options .home-copy-content {
+  display: block;
+  min-width: 0;
+}
+body:has(main > .home-hero) #treatment-options .home-copy-content > h2 {
+  width: auto;
+  margin: 0 0 1rem;
+}
+body:has(main > .home-hero) #treatment-options .home-copy-body {
+  width: 100%;
+  max-width: 62ch;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-video {
+  min-width: 0;
+  margin: 0;
+  padding: .45rem;
+  border: 1px solid rgb(235 241 235 / .3);
+  border-top: 3px solid var(--home-brass);
+  border-radius: .65rem;
+  background: rgb(8 34 45 / .36);
+  box-shadow: 0 16px 34px rgb(5 25 34 / .22);
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: .35rem;
+  background: #0b2732;
+  object-fit: contain;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-video figcaption {
+  padding: .65rem .35rem .2rem;
+  color: #d5e1dc;
+  font-size: .78rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #treatment-options .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+  body:has(main > .home-hero) #treatment-options .home-copy-content,
+  body:has(main > .home-hero) #treatment-options .home-treatment-video {
+    grid-column: 1;
+  }
+  body:has(main > .home-hero) #treatment-options .home-copy-content > h2 {
+    margin-bottom: .75rem;
+  }
+  body:has(main > .home-hero) #treatment-options .home-copy-body {
+    max-width: 68ch;
+  }
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-content > h2 {
+  width: min(68%, 52rem);
+  max-width: 27ch;
+  margin: 0 0 .85rem;
+  color: #173f50;
+  font-size: clamp(1.75rem, 2.8vw, 2.45rem);
+  line-height: 1.12;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-body {
+  display: block;
+  width: min(68%, 51rem);
+  max-width: none;
+  padding: 0;
+  border: 0;
+  color: #294d59;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-body > p {
+  max-width: 66ch;
+  margin: 0 0 .65rem;
+  line-height: 1.58;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-cta-row {
+  margin: .9rem 0 0;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-cta-row .button {
+  border-color: #b99a61;
+  background: #b99a61;
+  color: #173f50;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-cta-row .button:hover {
+  border-color: #a9884d;
+  background: #a9884d;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison {
+    padding-block: 1.8rem;
+    background-image:
+      linear-gradient(90deg, #edf3ee 0%, rgb(237 243 238 / .98) 48%, rgb(237 243 238 / .88) 100%),
+      linear-gradient(0deg, rgb(237 243 238 / .94), rgb(237 243 238 / .78)),
+      url("/assets/images/home-vision-comparison.webp");
+    background-position: center, center, right bottom;
+    background-size: 100% 100%, 100% 100%, auto 100%;
+  }
+  body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-content > h2,
+  body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-body {
+    width: 100%;
+  }
+}
+
+/* LASIK journey: a light sea-glass editorial split with all six document steps. */
+body:has(main > .home-hero) #home-journey.home-copy-section--journey {
+  overflow: hidden;
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
+  background: #e8f0eb;
+  color: #173f50;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(17rem, .8fr);
+  align-items: center;
+  gap: clamp(1.4rem, 3.2vw, 3rem);
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-journey-copy {
+  display: block;
+  min-width: 0;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-content > h2 {
+  width: 100%;
+  max-width: 28ch;
+  margin: 0 0 1.15rem;
+  color: #173f50;
+  font-size: clamp(1.85rem, 3.15vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-body {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #244b56;
+  line-height: 1.55;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .62rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: journey-step;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li {
+  position: relative;
+  min-width: 0;
+  min-height: 6.3rem;
+  margin: 0;
+  padding: 2.05rem .9rem .85rem;
+  border: 1px solid #cbdcd4;
+  border-top: 2px solid #b99a61;
+  border-radius: .55rem;
+  background: #fbfbf6;
+  color: #244b56;
+  font-size: .92rem;
+  line-height: 1.48;
+  counter-increment: journey-step;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li::before {
+  position: absolute;
+  top: .55rem;
+  left: .85rem;
+  display: grid;
+  width: 1.15rem;
+  height: 1.15rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #dceae3;
+  color: #347f7c;
+  content: counter(journey-step, decimal-leading-zero);
+  font-size: .66rem;
+  font-weight: 700;
+  line-height: 1;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-body > p {
+  max-width: 65ch;
+  margin: .4rem 0 .85rem;
+  color: #315560;
+  font-size: .92rem;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row {
+  margin: .8rem 0 0;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row .button {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  gap: .45rem;
+  padding: .65rem 1rem;
+  border: 1px solid #b99a61;
+  border-radius: .28rem;
+  background: #b99a61;
+  color: #173f50;
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row .button:hover {
+  transform: translateY(-2px);
+  background: #c8ad7d;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual {
+  position: relative;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 27rem;
+  margin: 0;
+  overflow: hidden;
+  border: .45rem solid #f8f8f1;
+  border-radius: .7rem;
+  background: #d2ded7;
+  box-shadow: 0 15px 34px rgb(23 63 80 / .14), 0 0 0 1px rgb(23 63 80 / .1);
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 27rem;
+  object-fit: cover;
+  object-position: 47% center;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual figcaption {
+  position: absolute;
+  right: .8rem;
+  bottom: .8rem;
+  padding: .38rem .65rem;
+  border: 1px solid rgb(255 254 250 / .68);
+  border-radius: 2rem;
+  background: rgb(23 63 80 / .82);
+  color: #fffdf6;
+  font-size: .72rem;
+  letter-spacing: .035em;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey :focus-visible {
+  outline: 3px solid #347f7c;
+  outline-offset: 3px;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey {
+    padding-block: 1.8rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-content > h2 {
+    max-width: 24ch;
+    margin-bottom: .9rem;
+    font-size: clamp(1.75rem, 7vw, 2.25rem);
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .5rem;
+    margin-bottom: .85rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li {
+    min-height: 0;
+    padding: 1.8rem .85rem .75rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual img {
+    min-height: 0;
+    object-position: center 43%;
+  }
+}
+
+/* Surgeon feature: an editorial campaign band, with the approved portrait
+   treated as the hero image rather than a small profile thumbnail. */
+body:has(main > .home-hero) .home-copy-section.home-copy-section--doctor {
+  overflow: hidden;
+  padding-block: clamp(2.1rem, 4.2vw, 3.7rem);
+  background:
+    radial-gradient(ellipse at 17% 110%, rgb(57 132 125 / .32), transparent 48%),
+    linear-gradient(112deg, #123d4b 0%, #174d59 57%, #236c68 100%);
+  color: #f6f4eb;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(18rem, .82fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy {
+  display: block;
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  padding-block: .25rem;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy > h2 {
+  width: 100%;
+  max-width: 20ch;
+  margin: 0 0 1.05rem;
+  color: #fffdf6;
+  font-size: clamp(2rem, 3.7vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body {
+  grid-column: 1;
+  grid-row: 2;
+  width: 100%;
+  max-width: 42rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #edf1e9;
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
+  line-height: 1.7;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-description {
+  max-width: 58ch;
+  margin: 0 0 1.55rem;
+  color: #edf1e9;
+  line-height: 1.72;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row {
+  margin: 0;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button {
+  display: inline-flex;
+  min-height: 3.15rem;
+  align-items: center;
+  gap: .55rem;
+  padding: .78rem 1.05rem;
+  border: 1px solid #ddc895;
+  border-radius: .25rem;
+  background: #d1b879;
+  color: #163d49;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button:hover {
+  transform: translateY(-2px);
+  background: #e0ca91;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button:focus-visible {
+  outline: 3px solid #fffdf6;
+  outline-offset: 3px;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait {
+  position: relative;
+  isolation: isolate;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: stretch;
+  width: 100%;
+  max-width: 32rem;
+  min-height: 21rem;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgb(255 253 246 / .35);
+  border-radius: .45rem;
+  background: #d9d8cb;
+  box-shadow: 0 22px 48px rgb(6 30 40 / .24);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait::after {
+  position: absolute;
+  z-index: 1;
+  inset: 55% 0 0;
+  background: linear-gradient(0deg, rgb(12 45 55 / .18), transparent);
+  content: "";
+  pointer-events: none;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  aspect-ratio: 1.02 / 1;
+  object-fit: cover;
+  object-position: center 17%;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) .home-copy-section.home-copy-section--doctor {
+    padding-block: 1.65rem 1.8rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.1rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy > h2 {
+    max-width: 24ch;
+    margin-bottom: .75rem;
+    font-size: clamp(1.8rem, 7.3vw, 2.45rem);
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 1rem;
+    line-height: 1.62;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-description {
+    margin-bottom: 1.1rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait {
+    grid-column: 1;
+    grid-row: 3;
+    width: min(100%, 30rem);
+    min-height: 0;
+    margin-inline: auto;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait img {
+    height: auto;
+    aspect-ratio: 1.3 / 1;
+    object-position: center 15%;
+  }
+}
+
+/* Proof section: an editorial clinic image balances the full source copy.
+   Keep the proof rows open and numbered; no added labels or claims. */
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-layout {
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-content {
+  display: block;
+  min-width: 0;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2 {
+  width: 100%;
+  max-width: 26ch;
+  margin: 0 0 .8rem;
+  font-size: clamp(1.85rem, 2.8vw, 2.55rem);
+  line-height: 1.12;
+  text-wrap: balance;
+  white-space: normal;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body {
+  width: 100%;
+  max-width: none;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body ol {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li {
+  padding: .9rem .25rem .9rem 3rem;
+  border: 0;
+  border-top: 1px solid #d5e1db;
+  border-radius: 0;
+  background: transparent;
+  line-height: 1.58;
+  box-shadow: none;
+  transition: none;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li::before {
+  top: .85rem;
+  left: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid #cbdcd5;
+  background: #edf4f1;
+  color: var(--home-teal);
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li:hover {
+  transform: none;
+  border-color: #d5e1db;
+  box-shadow: none;
+}
+body:has(main > .home-hero) .home-proof-visual {
+  position: relative;
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  max-width: 31rem;
+  margin: 0;
+  padding: 0 1.15rem 1.1rem 0;
+}
+body:has(main > .home-hero) .home-proof-clinic {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.12 / 1;
+  border: 1px solid rgb(23 63 80 / .12);
+  border-radius: 46% 46% .85rem .85rem;
+  background: #e8f0eb;
+  object-fit: cover;
+  object-position: 58% center;
+  box-shadow: 0 18px 38px rgb(23 63 80 / .12);
+}
+body:has(main > .home-hero) .home-proof-doctor {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: block;
+  width: clamp(6.5rem, 12vw, 9rem);
+  aspect-ratio: 1;
+  border: 5px solid #faf9f4;
+  border-radius: .7rem;
+  background: #e8f0eb;
+  object-fit: cover;
+  object-position: center 22%;
+  box-shadow: 0 12px 28px rgb(23 63 80 / .2);
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-content {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2 {
+    max-width: 23ch;
+    margin-bottom: .65rem;
+    font-size: clamp(1.7rem, 7vw, 2.2rem);
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li {
+    padding-block: .8rem;
+  }
+  body:has(main > .home-hero) .home-proof-visual {
+    grid-column: 1;
+    grid-row: 2;
+    width: min(100% - .75rem, 31rem);
+    margin-inline: auto;
+    padding: 0 .8rem .8rem 0;
+  }
+  body:has(main > .home-hero) .home-proof-clinic {
+    aspect-ratio: 1.3 / 1;
+    object-position: 58% center;
+  }
+  body:has(main > .home-hero) .home-proof-doctor {
+    width: clamp(6rem, 24vw, 7.5rem);
+    border-width: 4px;
+  }
+}
+
+@keyframes home-refine-rise {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Patient stories: four editorial pathways with a more deliberate tile rhythm. */
+body:has(main > .home-hero) #patient-stories.home-copy-section--stories {
+  padding-block: clamp(2.5rem, 4vw, 3.5rem);
+  background: #f5f4ec;
+  color: #173f50;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-layout {
+  display: block;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-content {
+  display: block;
+  width: 100%;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-content > h2 {
+  width: 100%;
+  margin: 0 0 1.8rem;
+  color: #173f50;
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  text-align: center;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-content > h2::after {
+  display: block;
+  width: 2.35rem;
+  height: 2px;
+  margin: .75rem auto 0;
+  background: #b99a61;
+  content: "";
+}
+body:has(main > .home-hero) #patient-stories .home-copy-body {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #244b56;
+}
+body:has(main > .home-hero) #patient-stories .home-story-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .7rem;
+  margin: 0;
+  padding: 0;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-width: 0;
+  min-height: 9.25rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .62rem;
+  padding: 1rem;
+  border: 1px solid #d9e4dc;
+  border-radius: .48rem;
+  background: rgb(255 255 255 / .52);
+  box-shadow: 0 3px 12px rgb(23 63 80 / .035);
+  color: #173f50;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 190ms ease, border-color 190ms ease, background-color 190ms ease, box-shadow 190ms ease;
+  animation: home-refine-rise 480ms both;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:nth-child(2) {
+  animation-delay: 55ms;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:nth-child(3) {
+  animation-delay: 110ms;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:nth-child(4) {
+  animation-delay: 165ms;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link-icon {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5eee7;
+  color: #347f7c;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link-icon svg {
+  display: block;
+  width: 1.35rem;
+  height: 1.35rem;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.55;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link-label {
+  max-width: 17ch;
+  font-size: .96rem;
+  font-weight: 700;
+  line-height: 1.38;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link-arrow {
+  color: #9a8050;
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 180ms ease;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:hover {
+  transform: translateY(-3px);
+  border-color: #a8c9bf;
+  background: #fffdf7;
+  box-shadow: 0 10px 22px rgb(23 63 80 / .09);
+  color: #286c69;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:hover .home-story-link-icon {
+  transform: translateY(-2px);
+  background: #d9e8df;
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:hover .home-story-link-arrow {
+  transform: translateX(3px);
+}
+body:has(main > .home-hero) #patient-stories .home-story-link:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 3px solid #347f7c;
+  outline-offset: 2px;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-cta-row {
+  margin: 1.25rem 0 0;
+  text-align: center;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-cta-row .button {
+  display: inline-flex;
+  min-height: 2.65rem;
+  align-items: center;
+  gap: .45rem;
+  padding: .62rem .95rem;
+  border: 1px solid #b99a61;
+  border-radius: .28rem;
+  background: #b99a61;
+  color: #173f50;
+  font-size: .88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-cta-row .button:hover {
+  transform: translateY(-2px);
+  background: #c8ad7d;
+}
+body:has(main > .home-hero) #patient-stories .home-copy-cta-row .button:focus-visible,
+body:has(main > .home-hero) #lasik-vs-glasses .home-copy-cta-row .button:focus-visible {
+  outline: 3px solid #347f7c;
+  outline-offset: 3px;
+}
+@media (max-width: 62rem) {
+  body:has(main > .home-hero) #patient-stories .home-story-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65rem;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link {
+    min-height: 8.4rem;
+  }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #patient-stories.home-copy-section--stories {
+    padding-block: 1.8rem;
+  }
+  body:has(main > .home-hero) #patient-stories .home-copy-content > h2 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.7rem, 7vw, 2.2rem);
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link {
+    min-height: 7.9rem;
+    gap: .5rem;
+    padding: .7rem .5rem;
+    border-radius: .4rem;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link-label {
+    font-size: .9rem;
+  }
+}
+@media (max-width: 24rem) {
+  body:has(main > .home-hero) #patient-stories .home-story-links {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .45rem;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link,
+  body:has(main > .home-hero) #patient-stories .home-story-link:nth-child(odd),
+  body:has(main > .home-hero) #patient-stories .home-story-link:nth-child(even) {
+    min-height: 4.5rem;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: .75rem;
+    padding: .65rem .75rem;
+    text-align: left;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link-label {
+    max-width: none;
+    flex: 1;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link-icon {
+    width: 2.45rem;
+    height: 2.45rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) #patient-stories .home-story-link,
+  body:has(main > .home-hero) #patient-stories .home-story-link-icon,
+  body:has(main > .home-hero) #patient-stories .home-story-link-arrow,
+  body:has(main > .home-hero) #patient-stories .home-copy-cta-row .button,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card-image,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-copy-cta-row .button {
+    transition: none;
+    animation: none;
+    transform: none;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link:hover,
+  body:has(main > .home-hero) #patient-stories .home-story-link:hover .home-story-link-icon,
+  body:has(main > .home-hero) #patient-stories .home-story-link:hover .home-story-link-arrow,
+  body:has(main > .home-hero) #patient-stories .home-copy-cta-row .button:hover,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card:hover,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card:hover .home-comparison-card-image,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-copy-cta-row .button:hover {
+    transform: none;
+  }
+}
+
+/* LASIK vs glasses: three source sentences, each paired with its own
+   illustrative photograph, with the image given more room to read. */
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison {
+  padding-block: clamp(2.35rem, 3.8vw, 3.25rem);
+  background: #edf3ee;
+  background-image: none;
+  color: #173f50;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-layout {
+  display: block;
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-content > h2 {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1.35rem;
+  color: #173f50;
+  font-size: clamp(1.75rem, 2.8vw, 2.45rem);
+}
+body:has(main > .home-hero) #lasik-vs-glasses.home-copy-section--comparison .home-copy-body {
+  display: block;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  color: #fffdf6;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card {
+  --comparison-ink: #153e4b;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 18rem;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+  padding: 1.35rem 1.35rem 1.15rem;
+  border: 1px solid rgb(255 253 246 / .74);
+  border-top: 3px solid #c3a66d;
+  border-radius: .65rem;
+  background: var(--comparison-ink);
+  box-shadow: 0 10px 25px rgb(23 63 80 / .12);
+  color: #fffdf6;
+  transition: transform 210ms ease, box-shadow 210ms ease;
+  animation: home-refine-rise 520ms both;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card--2 {
+  animation-delay: 70ms;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card--3 {
+  animation-delay: 140ms;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card--2 {
+  --comparison-ink: #17494b;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card--3 {
+  --comparison-ink: #334a43;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgb(14 43 54 / .78) 0%, rgb(14 43 54 / .6) 47%, rgb(14 43 54 / .22) 100%),
+    linear-gradient(0deg, rgb(14 43 54 / .48), transparent 76%);
+  content: "";
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(1.16) saturate(.86);
+  transition: transform 450ms cubic-bezier(.2, .7, .2, 1);
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card-number {
+  margin-bottom: auto;
+  color: #e2cb95;
+  font-family: var(--font-mono, monospace);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card p {
+  max-width: 36ch;
+  margin: 1.4rem 0 1.05rem;
+  color: #fffdf6;
+  font-size: clamp(.98rem, 1.12vw, 1.08rem);
+  font-weight: 500;
+  line-height: 1.52;
+  text-wrap: pretty;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card-caption {
+  color: rgb(255 253 246 / .76);
+  font-size: .68rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgb(23 63 80 / .17);
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card:hover .home-comparison-card-image {
+  transform: scale(1.035);
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-copy-cta-row {
+  margin: 1.25rem 0 0;
+}
+body:has(main > .home-hero) #lasik-vs-glasses .home-copy-cta-row .button {
+  border-color: #b99a61;
+  background: #b99a61;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card {
+    min-height: 15.5rem;
+    padding: 1.15rem;
+    border-radius: .55rem;
+  }
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card p {
+    max-width: 37ch;
+    font-size: 1rem;
+  }
+}
+/* Homepage FAQ: a quiet, editorial accordion that keeps the native details
+   control while giving each question a clearer touch and reading target. */
+body:has(main > .home-hero) .home-copy-section--faq {
+  background: #edf4f1;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-content > h2 {
+  width: 100%;
+  max-width: 68rem;
+  margin-bottom: clamp(1.1rem, 2.4vw, 1.65rem);
+  margin-inline: auto;
+  color: #173f50;
+  font-size: clamp(1.85rem, 3.2vw, 2.7rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-body {
+  width: 100%;
+  max-width: 68rem;
+  margin-inline: auto;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list {
+  display: grid;
+  gap: .55rem;
+  border: 0;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list details {
+  overflow: clip;
+  border: 1px solid #d4e1db;
+  border-left: 3px solid #b7cbc3;
+  border-radius: .45rem;
+  background: #faf9f4;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list details[open] {
+  border-left-color: #b99a61;
+  background: #fffefa;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary {
+  display: flex;
+  min-height: 3.65rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .85rem 1.1rem;
+  color: #173f50;
+  font-size: clamp(.97rem, 1.2vw, 1.05rem);
+  font-weight: 650;
+  line-height: 1.45;
+  list-style: none;
+  cursor: pointer;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary::after {
+  display: grid;
+  width: 1.65rem;
+  height: 1.65rem;
+  flex: 0 0 1.65rem;
+  place-items: center;
+  border: 1px solid #cadbd4;
+  border-radius: 50%;
+  color: #347f7c;
+  content: "+";
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1;
+  transition: transform 180ms ease;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list details[open] summary::after {
+  transform: rotate(45deg);
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary:hover {
+  background: #f3f6f1;
+  color: #255f64;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 3px solid #347f7c;
+  outline-offset: -4px;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-answer {
+  padding: 0 1.1rem 1rem;
+  border-top: 1px solid #e1e9e3;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-answer p {
+  max-width: 76ch;
+  margin: .85rem 0 0;
+  color: #38545b;
+  font-size: .97rem;
+  line-height: 1.7;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-answer a {
+  color: #286f70;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .18em;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-answer a:focus-visible {
+  border-radius: .12rem;
+  outline: 3px solid #347f7c;
+  outline-offset: 3px;
+}
+body:has(main > .home-hero) .home-copy-section--faq .home-copy-cta-row {
+  margin-top: 1rem;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) .home-copy-section--faq {
+    padding-block: 1.65rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--faq .home-copy-content > h2 {
+    max-width: 20ch;
+    margin-bottom: 1rem;
+    font-size: clamp(1.7rem, 7vw, 2.2rem);
+  }
+  body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list {
+    gap: .45rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary {
+    min-height: 3.45rem;
+    gap: .7rem;
+    padding: .75rem .8rem;
+    font-size: .95rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-answer {
+    padding: 0 .8rem .9rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-answer p {
+    margin-top: .75rem;
+    font-size: .94rem;
+    line-height: 1.65;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) .home-copy-section--faq .home-copy-faq-list summary::after {
+    transition: none;
+  }
+  body:has(main > .home-hero) #patient-stories .home-story-link,
+  body:has(main > .home-hero) #patient-stories .home-story-link-icon,
+  body:has(main > .home-hero) #patient-stories .home-story-link-arrow,
+  body:has(main > .home-hero) #patient-stories .home-copy-cta-row .button,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-comparison-card-image,
+  body:has(main > .home-hero) #lasik-vs-glasses .home-copy-cta-row .button {
+    animation: none;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}
+
+/* Local service area: a compact editorial split keeps the complete approved
+   copy alongside a real consultation moment rather than leaving a blank half. */
+body:has(main > .home-hero) #service-area.home-copy-section--locality {
+  overflow: hidden;
+  padding-block: clamp(2.35rem, 4.5vw, 4rem);
+  background:
+    radial-gradient(ellipse at 87% 16%, rgb(185 154 97 / .12), transparent 34%),
+    #edf4f1;
+}
+body:has(main > .home-hero) #service-area .home-copy-layout {
+  grid-template-columns: minmax(0, 1.04fr) minmax(17rem, .96fr);
+  align-items: center;
+  gap: .85rem clamp(1.5rem, 4.2vw, 4.25rem);
+}
+body:has(main > .home-hero) #service-area .home-copy-content > h2 {
+  grid-column: 1 / -1;
+  max-width: none;
+  padding-bottom: clamp(.85rem, 1.7vw, 1.25rem);
+  border-bottom: 1px solid #cbdcd5;
+  color: #173f50;
+  font-size: clamp(1.55rem, 2.1vw, 2.1rem);
+  letter-spacing: -.035em;
+}
+body:has(main > .home-hero) #service-area .home-copy-body {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  align-self: stretch;
+  justify-content: center;
+  max-width: 40rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid #d6e3dc;
+  border-left: 3px solid #b99a61;
+  border-radius: .7rem;
+  background: rgb(255 254 250 / .76);
+  box-shadow: 0 12px 28px rgb(23 63 80 / .06);
+  color: #294b55;
+  line-height: 1.7;
+}
+body:has(main > .home-hero) #service-area .home-copy-body > p {
+  margin: 0 0 .8rem;
+  max-width: 62ch;
+}
+body:has(main > .home-hero) #service-area .home-copy-body > p:last-child { margin-bottom: 0; }
+body:has(main > .home-hero) #service-area .home-copy-body a {
+  color: #286f70;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .18em;
+}
+body:has(main > .home-hero) #service-area .home-copy-body a:hover { color: #173f50; }
+body:has(main > .home-hero) #service-area .home-copy-body a:focus-visible {
+  border-radius: .12rem;
+  outline: 3px solid #347f7c;
+  outline-offset: 3px;
+}
+body:has(main > .home-hero) #service-area .home-locality-visual {
+  grid-column: 2;
+  grid-row: 2;
+  position: relative;
+  align-self: stretch;
+  min-height: 17rem;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 1.75 / 1;
+  border: 1px solid rgb(23 63 80 / .15);
+  border-radius: .8rem 3.2rem .8rem .8rem;
+  background: #dce7e1;
+  box-shadow: 0 18px 42px rgb(23 63 80 / .12);
+  animation: locality-enter 680ms cubic-bezier(.2,.7,.25,1) both;
+}
+body:has(main > .home-hero) #service-area .home-locality-visual::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(255 254 250 / .45);
+  border-radius: inherit;
+  content: "";
+  pointer-events: none;
+}
+body:has(main > .home-hero) #service-area .home-locality-visual img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 52%;
+  transition: transform 500ms cubic-bezier(.2,.7,.25,1);
+}
+body:has(main > .home-hero) #service-area .home-locality-visual:hover img { transform: scale(1.025); }
+body:has(main > .home-hero) #service-area .home-copy-content > h2,
+body:has(main > .home-hero) #service-area .home-copy-body {
+  animation: locality-enter 620ms cubic-bezier(.2,.7,.25,1) both;
+}
+body:has(main > .home-hero) #service-area .home-copy-body { animation-delay: 90ms; }
+@keyframes locality-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #service-area.home-copy-section--locality {
+    padding-block: 1.6rem;
+    background:
+      radial-gradient(ellipse at 100% 0%, rgb(185 154 97 / .11), transparent 42%),
+      #edf4f1;
+  }
+  body:has(main > .home-hero) #service-area .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .85rem;
+  }
+  body:has(main > .home-hero) #service-area .home-copy-content > h2 {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 22ch;
+    padding-bottom: .75rem;
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.13;
+  }
+  body:has(main > .home-hero) #service-area .home-copy-body {
+    grid-column: 1;
+    grid-row: 2;
+    display: block;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    font-size: .94rem;
+    line-height: 1.58;
+  }
+  body:has(main > .home-hero) #service-area .home-copy-body > p { margin-bottom: .65rem; }
+  body:has(main > .home-hero) #service-area .home-locality-visual {
+    grid-column: 1;
+    grid-row: 3;
+    min-height: 0;
+    aspect-ratio: auto;
+    height: clamp(10rem, 48vw, 14rem);
+    border-radius: .65rem 2.1rem .65rem .65rem;
+    box-shadow: 0 10px 24px rgb(23 63 80 / .1);
+  }
+  body:has(main > .home-hero) #service-area .home-locality-visual img { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) #service-area .home-copy-content > h2,
+  body:has(main > .home-hero) #service-area .home-copy-body,
+  body:has(main > .home-hero) #service-area .home-locality-visual {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  body:has(main > .home-hero) #service-area .home-locality-visual img {
+    transition: none;
+  }
+}
+
+/* Why Mumbai patients: one clear headline, then the existing clinic portrait
+   and proof points in a compact editorial split. */
+body:has(main > .home-hero) .home-copy-section--proof {
+  overflow: hidden;
+  padding-block: clamp(1.8rem, 3.2vw, 2.8rem);
+  background:
+    radial-gradient(ellipse at 4% 82%, rgb(185 154 97 / .08), transparent 34%),
+    #faf9f4;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-layout {
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: .85rem clamp(1.5rem, 4vw, 3.75rem);
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-content {
+  display: contents;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2 {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 .8rem;
+  border-bottom: 1px solid #cbdcd5;
+  color: #173f50;
+  font-size: clamp(1.9rem, 3.15vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body ol {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li {
+  min-width: 0;
+  padding: .72rem .25rem .72rem 3rem;
+  border: 0;
+  border-top: 1px solid #d5e1db;
+  border-radius: 0;
+  background: transparent;
+  color: #294b55;
+  font-size: clamp(.94rem, 1.12vw, 1.04rem);
+  line-height: 1.55;
+  box-shadow: none;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li:first-child {
+  border-top-color: #b99a61;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li::before {
+  top: .62rem;
+  left: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid #cbdcd5;
+  background: #edf4f1;
+  color: #286f70;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li:hover {
+  transform: translateX(3px);
+  border-top-color: #b99a61;
+  box-shadow: none;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body a:focus-visible {
+  border-radius: .12rem;
+  outline: 3px solid #347f7c;
+  outline-offset: 3px;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual {
+  grid-column: 1;
+  grid-row: 2;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0 1rem .9rem 0;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-proof-clinic {
+  aspect-ratio: 1.3 / 1;
+  border-radius: 38% 38% .8rem .8rem;
+  box-shadow: 0 14px 32px rgb(23 63 80 / .14);
+  transition: transform 420ms cubic-bezier(.2,.7,.25,1);
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual:hover .home-proof-clinic {
+  transform: scale(1.015);
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-proof-doctor {
+  border-color: #faf9f4;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2,
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body,
+body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual {
+  animation: proof-enter 560ms cubic-bezier(.2,.7,.25,1) both;
+}
+body:has(main > .home-hero) .home-copy-section--proof .home-copy-body { animation-delay: 80ms; }
+body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual { animation-delay: 140ms; }
+@keyframes proof-enter {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) .home-copy-section--proof {
+    padding-block: 1.55rem;
+    background:
+      radial-gradient(ellipse at 95% 10%, rgb(185 154 97 / .09), transparent 38%),
+      #faf9f4;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .8rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2 {
+    grid-column: 1;
+    grid-row: 1;
+    padding-bottom: .7rem;
+    font-size: clamp(1.65rem, 7vw, 2.15rem);
+    line-height: 1.12;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual {
+    grid-column: 1;
+    grid-row: 2;
+    width: min(100% - .5rem, 33rem);
+    margin-inline: auto;
+    padding: 0 .7rem .7rem 0;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-proof-clinic {
+    aspect-ratio: 1.48 / 1;
+    border-radius: 34% 34% .65rem .65rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-proof-doctor {
+    width: clamp(5.7rem, 23vw, 7rem);
+    border-width: 4px;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li {
+    padding: .7rem .15rem .7rem 2.8rem;
+    font-size: .95rem;
+    line-height: 1.52;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li::before {
+    top: .62rem;
+    width: 1.95rem;
+    height: 1.95rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-content > h2,
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body,
+  body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li,
+  body:has(main > .home-hero) .home-copy-section--proof .home-proof-clinic {
+    transition: none;
+  }
+  body:has(main > .home-hero) .home-copy-section--proof .home-copy-body li:hover,
+  body:has(main > .home-hero) .home-copy-section--proof .home-proof-visual:hover .home-proof-clinic {
+    transform: none;
+  }
+}
+
+/* Surgeon feature finish: an art-directed, restrained Sentra campaign panel. */
+body:has(main > .home-hero) .home-copy-section.home-copy-section--doctor {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding-block: clamp(2.6rem, 5vw, 4.6rem);
+  background:
+    radial-gradient(ellipse at 88% 8%, rgb(84 151 140 / .18), transparent 34%),
+    radial-gradient(ellipse at 9% 100%, rgb(80 145 131 / .2), transparent 43%),
+    linear-gradient(115deg, #103b49 0%, #174b56 54%, #1d5b5d 100%);
+  color: #f7f5ec;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-layout {
+  width: min(100%, 86rem);
+  margin-inline: auto;
+  padding-inline: clamp(1.125rem, 2.2vw, 2rem);
+  box-sizing: border-box;
+  grid-template-columns: minmax(0, 1.02fr) minmax(18rem, .98fr);
+  align-items: center;
+  gap: clamp(2.25rem, 5.2vw, 5rem);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy {
+  min-width: 0;
+  padding-block: clamp(.25rem, 1.2vw, 1rem);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy::before {
+  display: block;
+  width: 2.75rem;
+  height: 2px;
+  margin: 0 0 1.3rem;
+  background: #d6bd82;
+  content: "";
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy > h2 {
+  max-width: 24ch;
+  margin: 0 0 1.15rem;
+  color: #fffdf6;
+  font-size: clamp(2.1rem, 3.45vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body {
+  min-width: 0;
+  max-width: 39rem;
+  color: #e9f0ec;
+  font-size: clamp(1rem, 1.16vw, 1.1rem);
+  line-height: 1.72;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-description {
+  max-width: 54ch;
+  margin: 0 0 1.65rem;
+  color: #e9f0ec;
+  line-height: inherit;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row {
+  margin: 0;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button {
+  width: fit-content;
+  min-height: 3.1rem;
+  max-width: 100%;
+  justify-content: center;
+  gap: .4rem;
+  padding: .78rem .9rem;
+  border: 1px solid #e1ca91;
+  border-radius: .28rem;
+  background: #d7bd7d;
+  color: #173f49;
+  font-size: .94rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button:hover {
+  transform: translateY(-2px);
+  border-color: #f0dda9;
+  background: #e1cb92;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button:focus-visible {
+  outline: 3px solid #fffdf6;
+  outline-offset: 4px;
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1.02 / 1;
+  border: 1px solid rgb(255 253 246 / .48);
+  border-radius: .3rem;
+  background: #d9d8cb;
+  box-shadow:
+    0 24px 56px rgb(4 28 38 / .3),
+    inset 0 0 0 5px rgb(255 253 246 / .11);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait::after {
+  inset: 68% 0 0;
+  background: linear-gradient(0deg, rgb(12 45 55 / .14), transparent);
+}
+body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait img {
+  aspect-ratio: 1.02 / 1;
+  object-position: center 14%;
+  transition: transform 280ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait:hover img {
+    transform: scale(1.018);
+  }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) .home-copy-section.home-copy-section--doctor {
+    padding-block: 2rem 2.25rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.45rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy {
+    grid-column: 1;
+    grid-row: 1;
+    padding-block: 0;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy::before {
+    margin-bottom: 1rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-copy > h2 {
+    max-width: 19ch;
+    margin-bottom: .85rem;
+    font-size: clamp(1.85rem, 7.2vw, 2.45rem);
+    line-height: 1.08;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-body {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: none;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-description {
+    margin-bottom: 1.2rem;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button {
+    justify-content: flex-start;
+    padding: .68rem .8rem;
+    font-size: .88rem;
+    text-align: left;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait {
+    grid-column: 1;
+    grid-row: 3;
+    width: min(100%, 34rem);
+    margin-inline: auto;
+    aspect-ratio: 1.16 / 1;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait img {
+    height: 100%;
+    aspect-ratio: 1.16 / 1;
+    object-position: center 14%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button,
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait img {
+    transition: none;
+    animation: none;
+  }
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-cta-row .button:hover,
+  body:has(main > .home-hero) .home-copy-section--doctor .home-copy-doctor-portrait:hover img {
+    transform: none;
+  }
+}
+
+/* The cornea + retina safety check: a quiet editorial pairing, kept distinct
+   from the document's other card-based sections. */
+body:has(main > .home-hero) #two-surgeon-check.home-copy-section--team {
+  overflow: clip;
+  background:
+    radial-gradient(ellipse at 8% 58%, rgb(218 233 225 / .52), transparent 42%),
+    linear-gradient(112deg, #e8f0eb 0%, #f6f6ef 58%, #edf3ed 100%);
+}
+body:has(main > .home-hero) #two-surgeon-check.home-copy-section--team .home-copy-layout {
+  grid-template-columns: minmax(13rem, .78fr) minmax(0, 1.22fr);
+  align-items: center;
+  column-gap: clamp(1.5rem, 4.25vw, 3.75rem);
+  row-gap: clamp(1.35rem, 2.3vw, 1.9rem);
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-content > h2 {
+  max-width: none;
+  margin: 0;
+  color: #173f50;
+  font-size: clamp(1.95rem, 2.6vw, 2.55rem);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(.55rem, 1.1vw, .85rem);
+  overflow: visible;
+  margin: 0;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: .82 / 1;
+  border: 1px solid rgb(255 255 255 / .88);
+  border-radius: 1.05rem;
+  background: #dce8e1;
+  box-shadow: 0 12px 28px rgb(24 66 76 / .13), 0 2px 6px rgb(24 66 76 / .07);
+  object-fit: cover;
+  object-position: center 13%;
+  transition: transform 320ms cubic-bezier(.2, .7, .25, 1), box-shadow 320ms ease;
+  will-change: transform;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:nth-child(2) {
+  transform: translateY(.55rem);
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-body {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+  max-width: 62ch;
+  margin: 0;
+  color: #314d55;
+  font-size: clamp(.98rem, 1.13vw, 1.075rem);
+  line-height: 1.72;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-body > p {
+  margin: 0 0 1rem;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-body > p:last-of-type {
+  margin-bottom: 1.25rem;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row .button {
+  display: inline-flex;
+  min-height: 3.1rem;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  padding: .76rem 1.05rem;
+  border: 1px solid #2c7775;
+  border-radius: .7rem;
+  background: #347f7c;
+  box-shadow: 0 7px 18px rgb(32 92 88 / .16);
+  color: #fffefa;
+  font-size: .96rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  transition: transform 220ms ease, background-color 220ms ease, box-shadow 220ms ease;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row .button:focus-visible {
+  outline: 3px solid #b99a61;
+  outline-offset: 4px;
+}
+@keyframes two-surgeon-arrive {
+  from { opacity: .78; transform: translateY(.55rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes two-surgeon-photo-arrive {
+  from { opacity: .76; }
+  to { opacity: 1; }
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-content > h2 {
+  animation: two-surgeon-arrive 620ms cubic-bezier(.2, .72, .25, 1) both;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:first-child {
+  animation: two-surgeon-photo-arrive 700ms 90ms ease both;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:nth-child(2) {
+  animation: two-surgeon-photo-arrive 700ms 170ms ease both;
+}
+body:has(main > .home-hero) #two-surgeon-check .home-copy-body {
+  animation: two-surgeon-arrive 700ms 140ms cubic-bezier(.2, .72, .25, 1) both;
+}
+@media (hover: hover) and (pointer: fine) {
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:first-child:hover {
+    transform: translateY(-.22rem) scale(1.012);
+    box-shadow: 0 16px 32px rgb(24 66 76 / .18), 0 3px 8px rgb(24 66 76 / .08);
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:nth-child(2):hover {
+    transform: translateY(.32rem) scale(1.012);
+    box-shadow: 0 16px 32px rgb(24 66 76 / .18), 0 3px 8px rgb(24 66 76 / .08);
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row .button:hover {
+    transform: translateY(-2px);
+    background: #286f6d;
+    box-shadow: 0 10px 22px rgb(32 92 88 / .22);
+  }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #two-surgeon-check.home-copy-section--team {
+    padding-block: clamp(1.8rem, 6vw, 2.4rem);
+  }
+  body:has(main > .home-hero) #two-surgeon-check.home-copy-section--team .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.1rem;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-content > h2 {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 24ch;
+    font-size: clamp(1.85rem, 7.4vw, 2.45rem);
+    line-height: 1.1;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits {
+    grid-column: 1;
+    grid-row: 2;
+    width: min(100%, 31rem);
+    gap: clamp(.55rem, 2.4vw, .9rem);
+    margin-inline: auto;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img {
+    aspect-ratio: .96 / 1;
+    border-radius: .9rem;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:nth-child(2) {
+    transform: translateY(.3rem);
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-body {
+    grid-column: 1;
+    grid-row: 3;
+    width: 100%;
+    max-width: 66ch;
+    margin-inline: auto;
+    font-size: 1rem;
+    line-height: 1.68;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-body > p { margin-bottom: .8rem; }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-body > p:last-of-type { margin-bottom: 1rem; }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row {
+    width: 100%;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row .button {
+    width: 100%;
+    min-height: 3.25rem;
+    padding: .78rem .9rem;
+    font-size: .94rem;
+  }
+}
+@media (max-width: 22rem) {
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-layout { gap: .9rem; }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-content > h2 {
+    font-size: clamp(1.7rem, 8vw, 1.95rem);
+    letter-spacing: -.03em;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits { gap: .45rem; }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img { border-radius: .72rem; }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-body { font-size: .96rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-content > h2,
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img,
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-body {
+    animation: none !important;
+    transition: none !important;
+    will-change: auto;
+  }
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img,
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:nth-child(2),
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:hover,
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-team-portraits img:nth-child(2):hover,
+  body:has(main > .home-hero) #two-surgeon-check .home-copy-cta-row .button:hover {
+    transform: none !important;
+  }
+}
+
+/* Home journey — a clear six-step sequence with the diagnostic image as a quiet aside. */
+body:has(main > .home-hero) #home-journey.home-copy-section--journey {
+  overflow: clip;
+  padding-block: clamp(2.8rem, 5.3vw, 4.8rem);
+  background: #e8f0eb;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, .37fr);
+  align-items: center;
+  gap: clamp(1.4rem, 3.8vw, 3.5rem);
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-journey-copy {
+  min-width: 0;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-content > h2 {
+  max-width: 32ch;
+  margin-bottom: clamp(1.15rem, 2vw, 1.65rem);
+  font-size: clamp(2rem, 3.35vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -.04em;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .8rem;
+  margin-bottom: 1.1rem;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li {
+  min-height: 7.6rem;
+  padding: 2.55rem 1rem 1rem;
+  border: 1px solid #d2dfd8;
+  border-top: 2px solid #b99a61;
+  border-radius: .65rem;
+  background: #f9faf5;
+  box-shadow: 0 3px 10px rgb(23 63 80 / .035);
+  line-height: 1.52;
+  transition: transform 220ms cubic-bezier(.2, .7, .25, 1), box-shadow 220ms ease, border-color 220ms ease;
+  animation: home-journey-arrive 540ms cubic-bezier(.2, .72, .25, 1) both;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:nth-child(2) { animation-delay: 55ms; }
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:nth-child(3) { animation-delay: 110ms; }
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:nth-child(4) { animation-delay: 165ms; }
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:nth-child(5) { animation-delay: 220ms; }
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:nth-child(6) { animation-delay: 275ms; }
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li::before {
+  top: .82rem;
+  left: 1rem;
+  width: 1.3rem;
+  height: 1.3rem;
+  background: #dceae3;
+  color: #347f7c;
+  font-size: .68rem;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-body > p {
+  margin-top: .7rem;
+  line-height: 1.65;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row .button {
+  border-radius: .55rem;
+  transition: transform 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual {
+  align-self: center;
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 4 / 5;
+  border: .35rem solid #f8f8f1;
+  border-radius: .85rem;
+  box-shadow: 0 12px 28px rgb(23 63 80 / .12), 0 0 0 1px rgb(23 63 80 / .08);
+  transition: transform 220ms cubic-bezier(.2, .7, .25, 1);
+  animation: home-journey-photo-arrive 700ms 160ms ease both;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual img {
+  min-height: 0;
+  object-position: 48% center;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual figcaption {
+  right: .55rem;
+  bottom: .55rem;
+  padding: .32rem .55rem;
+  font-size: .68rem;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-content > h2 {
+  animation: home-journey-arrive 600ms cubic-bezier(.2, .72, .25, 1) both;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-body > p,
+body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row {
+  animation: home-journey-arrive 600ms 300ms cubic-bezier(.2, .72, .25, 1) both;
+}
+body:has(main > .home-hero) #home-journey.home-copy-section--journey :focus-visible {
+  outline: 3px solid #347f7c;
+  outline-offset: 4px;
+}
+@keyframes home-journey-arrive {
+  from { opacity: .72; transform: translateY(.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes home-journey-photo-arrive {
+  from { opacity: .72; }
+  to { opacity: 1; }
+}
+@media (hover: hover) and (pointer: fine) {
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:hover {
+    transform: translateY(-3px);
+    border-color: #bfd2c9;
+    box-shadow: 0 9px 20px rgb(23 63 80 / .09);
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row .button:hover {
+    transform: translateY(-2px);
+    background: #c8ad7d;
+    box-shadow: 0 7px 16px rgb(23 63 80 / .12);
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual:hover {
+    transform: translateY(-2px);
+  }
+}
+@media (max-width: 65rem) and (min-width: 48.001rem) {
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(11rem, .34fr);
+    gap: 1.25rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual {
+    aspect-ratio: 3 / 4;
+  }
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey {
+    padding-block: clamp(2rem, 7vw, 2.8rem);
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-content > h2 {
+    max-width: 27ch;
+    margin-bottom: 1rem;
+    font-size: clamp(1.85rem, 7vw, 2.5rem);
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .55rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li {
+    min-height: 0;
+    padding: 2.15rem .9rem .8rem;
+    font-size: .94rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li::before {
+    left: .8rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual {
+    width: min(100%, 32rem);
+    aspect-ratio: 16 / 9;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 22rem) {
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .5rem;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li {
+    min-height: 0;
+    padding: 2.15rem .85rem .75rem;
+    font-size: .92rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey *,
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey *::before,
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-steps li:hover,
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-copy-cta-row .button:hover,
+  body:has(main > .home-hero) #home-journey.home-copy-section--journey .home-journey-visual:hover {
+    transform: none !important;
+  }
+}
+
+/* The procedure comparison is the working centerpiece of this section: give
+   it the full measure, then let the explainer sit quietly beneath it. */
+body:has(main > .home-hero) #treatment-options .home-treatment-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, .55fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-footer > .home-copy-body {
+  grid-column: 1;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #treatment-options .home-treatment-footer {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .65rem;
+  }
+}
+body:has(main > .home-hero) #treatment-options.home-copy-section--treatments .home-copy-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: .8rem;
+}
+body:has(main > .home-hero) #treatment-options .home-copy-content {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+body:has(main > .home-hero) #treatment-options .home-copy-content > h2 {
+  width: 100%;
+  margin: 0 0 .75rem;
+}
+body:has(main > .home-hero) #treatment-options .home-copy-body {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table-wrap {
+  width: 100%;
+  margin: .95rem 0 0;
+  overflow-x: auto;
+  border: 1px solid rgb(238 242 232 / .38);
+  border-radius: .65rem;
+  background: #faf9f4;
+  color: #173f50;
+  -webkit-overflow-scrolling: touch;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: .88rem;
+  line-height: 1.45;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table caption.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table th,
+body:has(main > .home-hero) #treatment-options .home-treatment-table td {
+  padding: .7rem .85rem;
+  border: 0;
+  border-bottom: 1px solid #dce6df;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table thead th {
+  background: #dceae3;
+  color: #173f50;
+  font-size: .75rem;
+  font-weight: 750;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table thead th:first-child { width: 22%; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table thead th:nth-child(2) { width: 36%; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table thead th:nth-child(3) { width: 20%; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table thead th:nth-child(4) { width: 22%; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr {
+  background: #faf9f4;
+  transition: background-color 160ms ease;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr:nth-child(even) { background: #f0f4ef; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr:hover { background: #e7f0eb; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr:last-child th,
+body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr:last-child td { border-bottom: 0; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table tbody th {
+  color: #173f50;
+  font-weight: 700;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-table td { color: #38545d; }
+body:has(main > .home-hero) #treatment-options .home-treatment-table a {
+  color: #216865;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .14em;
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-video {
+  width: min(100%, 27rem);
+  margin: .3rem 0 0 auto;
+  padding: .35rem;
+  border: 1px solid rgb(235 241 235 / .3);
+  border-top: 2px solid var(--home-brass);
+  border-radius: .55rem;
+  background: rgb(8 34 45 / .24);
+  box-shadow: 0 8px 20px rgb(5 25 34 / .14);
+}
+body:has(main > .home-hero) #treatment-options .home-treatment-video figcaption {
+  padding: .48rem .35rem .15rem;
+  color: #d5e1dc;
+  font-size: .72rem;
+  line-height: 1.4;
+}
+@media (max-width: 48rem) {
+  body:has(main > .home-hero) #treatment-options .home-copy-content > h2 { margin-bottom: .65rem; }
+  body:has(main > .home-hero) #treatment-options .home-copy-body { margin-bottom: .75rem; }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table-wrap {
+    overflow: visible;
+    border-radius: .55rem;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table,
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody {
+    display: block;
+    width: 100%;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: .3rem .75rem .55rem;
+    border-bottom: 1px solid #dce6df;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr:last-child { border-bottom: 0; }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table th,
+  body:has(main > .home-hero) #treatment-options .home-treatment-table td {
+    min-width: 0;
+    padding: .42rem 0;
+    border: 0;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody th {
+    padding: .65rem 0 .4rem;
+    color: #173f50;
+    font-size: .98rem;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody td {
+    display: grid;
+    grid-template-columns: minmax(6.8rem, .7fr) minmax(0, 1.3fr);
+    gap: .65rem;
+    border-top: 1px solid #e5ebe5;
+    font-size: .83rem;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody td::before {
+    color: #56716f;
+    content: attr(data-label);
+    font-size: .69rem;
+    font-weight: 750;
+    letter-spacing: .045em;
+    line-height: 1.45;
+    text-transform: uppercase;
+  }
+  body:has(main > .home-hero) #treatment-options .home-treatment-video {
+    width: min(100%, 27rem);
+    margin: .25rem 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .home-hero) #treatment-options .home-treatment-table tbody tr { transition: none; }
+}

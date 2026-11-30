@@ -1,0 +1,2354 @@
+@media (max-width: 74rem) {
+  .desktop-nav,.header-cta { display: none; }
+  .header-inner { justify-content: space-between; }
+  .mobile-menu { position: relative; display: block; }
+  .mobile-menu > summary { display: flex; min-width: 5.2rem; min-height: 2.75rem; padding: .65rem 1rem; align-items: center; justify-content: center; gap: .6rem; border: 1px solid var(--brand-deep); border-radius: 999px; background: var(--brand-deep); color: var(--white); font-weight: 750; cursor: pointer; list-style: none; transition: background 180ms var(--ease), transform 180ms var(--ease); }
+  .mobile-menu > summary:hover { background: var(--brand); transform: translateY(-1px); }
+  .mobile-menu > summary:focus-visible { outline: 3px solid var(--home-brass, #c6a56a); outline-offset: 3px; }
+  .menu-lines,.menu-lines::before,.menu-lines::after { display: block; width: 1rem; height: 1px; background: var(--white); content: ""; }
+  .menu-lines { position: relative; } .menu-lines::before { position: absolute; top: -.3rem; } .menu-lines::after { position: absolute; top: .3rem; }
+  .mobile-menu[open] > summary { background: var(--brand); }
+  .mobile-menu > nav { position: absolute; z-index: 40; top: 3.3rem; right: 0; display: grid; width: min(22rem,calc(100vw - 2rem)); max-height: 75dvh; padding: .75rem; overflow-y: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow); }
+  .mobile-menu > nav a:not(.button) { min-height: 2.75rem; padding: .65rem .75rem; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .mobile-menu > nav .button { margin-top: .75rem; }
+  .treatment-grid { grid-template-columns: repeat(2,1fr); }
+  .treatment-card,.treatment-card:nth-child(4),.treatment-card:nth-child(5) { grid-column: auto; }
+  .treatment-card { min-height: 21rem; }
+  .footer-cta { align-items: flex-start; flex-direction: column; gap: 1rem; }
+  .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; } .footer-contact { grid-column: 1/-1; }
+}
+@media (max-width: 62rem) {
+  .hero-grid,.inner-hero-grid { grid-template-columns: 1fr; }
+  .home-hero { min-height: auto; }
+  .home-hero h1 { max-width: 15ch; }
+  .hero-copy { max-width: 48rem; }
+  .hero-visual { width: min(100%,40rem); margin: 1rem auto 0; }
+  .hero-background-video { object-position: 58% center; }
+  .inner-hero-image { grid-row: 1; } .inner-hero-image img { max-height: 25rem; }
+  .inner-hero-grid > div { grid-row: 2; }
+  .content-layout { grid-template-columns: minmax(0,1fr); }
+  .content-aside { position: static; grid-template-columns: repeat(2,1fr); }
+  .lifestyle-grid { grid-template-columns: repeat(2,1fr); }
+  .lifestyle-grid img { aspect-ratio: 4/3; }
+  body:has(main > .home-hero) .lifestyle-section .section-heading { grid-template-columns: 1fr; align-items: start; gap: .7rem; margin-bottom: 1rem; }
+  body:has(main > .home-hero) .lifestyle-section .section-heading h2 { max-width: none; font-size: clamp(1.9rem, 6vw, 2.5rem); }
+  body:has(main > .home-hero) .lifestyle-section .section-heading > p { padding: .8rem 1rem; }
+  body:has(main > .home-hero) .doctor-feature-section .section-heading,
+  body:has(main > .home-hero) .visual-guide-section .section-heading { grid-template-columns: 1fr; align-items: start; gap: .7rem; margin-bottom: 1rem; }
+  body:has(main > .home-hero) .suitability-section .split,
+  body:has(main > .home-hero) .cost-teaser .split,
+  body:has(main > .home-hero) .service-area-section .split { grid-template-columns: 1fr; gap: 1rem; }
+  body:has(main > .home-hero) .journey-section .journey-grid,
+  body:has(main > .home-hero) .recovery-preview .recovery-timeline { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .journey-grid { grid-template-columns: repeat(2,1fr); gap: 2rem 0; }
+  .doctor-card { grid-template-columns: 1fr; } .doctor-photo img { aspect-ratio: 4/3; object-position: center 25%; }
+  .cta-inner { align-items: start; flex-direction: column; } .cta-actions { flex-direction: row; }
+  .gallery-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 62rem) {
+  body:has(main > .home-hero) .comparison-section .section-heading { grid-template-columns: 1fr; align-items: start; gap: .75rem; margin-bottom: 1rem; }
+  body:has(main > .home-hero) .comparison-section .section-heading h2 { max-width: none; font-size: clamp(1.9rem, 6vw, 2.5rem); }
+  body:has(main > .home-hero) .comparison-section .section-heading > p { padding: .8rem 1rem; }
+  body:has(main > .home-hero) .home-faq-section .faq-layout { grid-template-columns: 1fr; gap: 1rem; }
+  body:has(main > .home-hero) .home-faq-section .faq-intro { padding: 1.2rem; }
+  body:has(main > .home-hero) .home-faq-section .faq-intro h2 { max-width: none; font-size: clamp(1.9rem, 6vw, 2.5rem); }
+}
+@media (max-width: 48rem) {
+  .container { width: min(calc(100% - 2rem),var(--container)); }
+  .section { padding-block: 4rem; }
+  .utility-inner { min-height: 2.5rem; justify-content: center; text-align: center; } .utility-inner > span { display: none; } .utility-contact { gap: .55rem; font-size: .72rem; } .utility a { margin: 0; }
+  .header-inner { min-height: 4.5rem; } .brand img { width: 2.8rem; height: 2.4rem; } .brand strong { font-size: .9rem; } .brand small { font-size: .6rem; }
+  main [id] { scroll-margin-top: 5.25rem; }
+  .breadcrumbs { padding-top: 1rem; }
+  .home-hero { padding-block: 2.8rem 4.25rem; }
+  .home-hero h1 { max-width: 17ch; font-size: clamp(2.35rem,9.5vw,3.05rem); }
+  .hero-lead { font-size: 1.02rem; }
+  .hero-doctor-gallery { gap: .65rem; }
+  .hero-doctor-caption { padding: 2rem .7rem .7rem; }
+  .hero-doctor-caption span { font-size: .55rem; }
+  .hero-doctor-caption strong { font-size: .82rem; }
+  .hero-visual-card { grid-template-columns: 1fr; align-items: start; gap: .5rem; padding: 1rem; }
+  .hero-visual-card .eyebrow { grid-column: auto; }
+  .hero-visual-card > p { font-size: .84rem; }
+  .hero-location { min-width: 0; }
+  .hero-actions,.button-row { align-items: stretch; flex-direction: column; } .hero-actions .button,.button-row .button { width: 100%; }
+  .credibility-grid { grid-template-columns: repeat(2,1fr); } .credibility-grid span { min-height: 4.5rem; padding: .75rem; font-size: .78rem; } .credibility-grid span:nth-child(odd) { border-left: 1px solid var(--line); }
+  .split,.split-wide,.form-page-grid,.contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .reverse-mobile .split-copy { order: 2; } .reverse-mobile .lasik-explainer-video { order: 1; }
+  .hassle-row,.condition-grid,.concern-grid { grid-template-columns: 1fr; gap: 1.25rem; } .hassle-row { margin-top: 2.5rem; }
+  .section-heading { align-items: start; flex-direction: column; gap: .5rem; margin-bottom: 2rem; }
+  .treatment-grid,.doctors-grid,.article-grid,.article-grid.two { grid-template-columns: 1fr; }
+  .treatment-card { min-height: 0; } .treatment-index { margin-bottom: 1.5rem; }
+  .doctor-card { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); } .doctor-card > div { padding: 1.25rem; } .doctor-card .eyebrow { display: none; } .doctor-photo img { aspect-ratio: 1; }
+  .journey-grid { grid-template-columns: 1fr; gap: 0; } .journey-grid article { padding: 1.25rem 0; border-top: 1px solid oklch(1 0 0 / .2); border-left: 0; } .journey-grid article > span { margin-bottom: 1rem; }
+  .recovery-timeline { grid-template-columns: 1fr; gap: 1.5rem; } .recovery-timeline article { padding-top: 1rem; }
+  .gallery-strip { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; } .gallery-strip a { min-width: 82%; scroll-snap-align: start; }
+  .locality-links { grid-template-columns: 1fr 1fr; }
+  .faq-layout { grid-template-columns: 1fr; gap: 2rem; }
+  body:has(main > .home-hero) .everyday-section .hassle-row,
+  body:has(main > .home-hero) .explainer-section .condition-grid,
+  body:has(main > .home-hero) .journey-section .journey-grid,
+  body:has(main > .home-hero) .recovery-preview .recovery-timeline,
+  body:has(main > .home-hero) .patient-concerns .concern-grid,
+  body:has(main > .home-hero) .service-area-section .locality-links { grid-template-columns: 1fr; }
+  body:has(main > .home-hero) .journey-section .journey-grid { gap: .65rem; }
+  .quick-book-info { padding: 1.2rem; }
+  .quick-contact { grid-template-columns: 1fr; gap: .6rem; }
+  .quick-contact-card { min-height: 4.6rem; }
+  .quick-book .form-card { margin-inline: 0; padding: 1.2rem; }
+  .form-grid { grid-template-columns: 1fr; }
+  .inner-hero { padding-block: 2.5rem; } .inner-hero h1 { font-size: clamp(2.4rem,10vw,3.2rem); }
+  .content-aside { grid-template-columns: 1fr; }
+  .prose p { font-size: 1rem; }
+  .cta-actions { width: 100%; flex-direction: column; } .cta-actions .button { width: 100%; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .article-header { padding-top: 3rem; } .article-byline { align-items: center; flex-direction: column; }
+  .footer-cta { margin-bottom: 1.75rem; padding: 1.2rem; }
+  .footer-cta-actions { width: 100%; align-items: stretch; flex-direction: column; gap: .8rem; }
+  .footer-cta-actions .button { width: 100%; }
+  .footer-call-link { text-align: center; }
+  .footer-grid { grid-template-columns: repeat(2,1fr); gap: 1.5rem; } .footer-brand,.footer-contact { grid-column: 1/-1; }
+  .footer-contact { padding: 1rem; }
+  .footer-bottom { align-items: start; flex-direction: column; gap: .8rem; padding-bottom: 5.5rem; }
+  .footer-bottom div { justify-content: flex-start; gap: .55rem .9rem; }
+  body { padding-bottom: 4.25rem; }
+  .mobile-action-bar { position: fixed; z-index: 50; right: 0; bottom: 0; left: 0; display: grid; grid-template-columns: .7fr .9fr 1.4fr; padding: .5rem max(.5rem,env(safe-area-inset-right)) max(.5rem,env(safe-area-inset-bottom)) max(.5rem,env(safe-area-inset-left)); border-top: 1px solid var(--line); background: var(--white); box-shadow: 0 -8px 25px oklch(0.29 0.065 240 / .08); }
+  .mobile-action-bar a { display: grid; min-height: 2.9rem; place-items: center; color: var(--brand-deep); font-size: .76rem; font-weight: 800; text-decoration: none; } .mobile-action-bar a:last-child { border-radius: 999px; background: var(--brand); color: var(--white); }
+}
+@media (max-width: 62rem) {
+  .quick-book .quick-book-layout { gap: 1.5rem; }
+}
+@media (max-width: 25rem) {
+  .brand small { display: none; } .brand strong { max-width: 7rem; }
+  .doctor-card { grid-template-columns: 1fr; } .doctor-photo img { aspect-ratio: 4/3; }
+  .lifestyle-grid { grid-template-columns: 1fr; }
+  .locality-links { grid-template-columns: 1fr; }
+  .blog-search > div { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 62rem) {
+  .lasik-guide-hero { padding-block: 2.75rem; }
+  .lasik-guide-hero .inner-hero-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .lasik-guide-hero .inner-hero-grid > div { grid-row: 1; }
+  .lasik-guide-hero .inner-hero-image { grid-row: 2; }
+  .lasik-guide-hero h1 { max-width: 19ch; font-size: clamp(2.45rem, 7vw, 3.35rem); }
+  .lasik-guide-content .content-layout { grid-template-columns: 1fr; gap: 1.25rem; }
+  .lasik-guide-content .content-aside { position: static; }
+  .lasik-guide-content .related-nav { max-height: none; overflow: visible; }
+}
+@media (max-width: 48rem) {
+  .lasik-guide-hero { padding-block: 2rem; }
+  .lasik-guide-hero .hero-actions { align-items: stretch; flex-direction: column; }
+  .lasik-guide-hero .hero-actions .button { width: 100%; }
+  .lasik-guide-hero .inner-hero-image img { max-height: none; aspect-ratio: 4/3; }
+  .guide-topic-links { gap: .4rem; }
+  .guide-topic-links a { padding: .42rem .58rem; font-size: .71rem; }
+  .guide-image-note { bottom: 2.35rem; left: .75rem; max-width: calc(100% - 1.5rem); }
+  .lasik-guide-content { padding-block: 1.6rem; }
+  .lasik-guide-content .content-layout { gap: 1rem; }
+  .lasik-guide-content .prose > section { padding: 1rem; }
+  .lasik-guide-content .prose > section > h2:first-child { font-size: 1.45rem; }
+}
+@media (max-width: 62rem) {
+  .cost-guide-hero .inner-hero-grid,
+  .faq-guide-hero .inner-hero-grid { grid-template-columns: 1fr; gap: 1.3rem; }
+  .cost-guide-hero .inner-hero-grid > div,
+  .faq-guide-hero .inner-hero-grid > div { grid-row: 1; }
+  .cost-guide-hero .inner-hero-image,
+  .faq-guide-hero .inner-hero-image { grid-row: 2; }
+  .cost-guide-body .content-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .cost-question-panel .split,
+  .doctor-consultation-section .split { grid-template-columns: 1fr; gap: 1rem; }
+  .blog-index-content .article-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .blog-index-content .blog-search { grid-template-columns: 1fr minmax(0,1.2fr); }
+}
+@media (max-width: 48rem) {
+  .cost-guide-hero,
+  .faq-guide-hero { padding-block: 2rem; }
+  .cost-guide-body { padding-block: 1.5rem 2.5rem; }
+  .doctor-directory-section { padding-block: 1.5rem 2.5rem; }
+  .faq-guide-content,
+  .blog-index-content { padding-block: 1.25rem 2rem; }
+  .cost-guide-hero h1,
+  .faq-guide-hero h1,
+  .doctor-directory-hero h1,
+  .blog-index-hero h1 { font-size: clamp(2.2rem,9vw,2.8rem); }
+  .cost-hero-signals { grid-template-columns: 1fr; }
+  .cost-hero-signals span { min-height: auto; }
+  .cost-guide-image img,
+  .faq-guide-image img { max-height: none; aspect-ratio: 4/3; }
+  .cost-image-note { top: .7rem; left: .7rem; max-width: calc(100% - 1.4rem); font-size: .56rem; }
+  .cost-price-panel table { min-width: 39rem; }
+  .cost-question-panel .split,
+  .doctor-consultation-section .split { grid-template-columns: 1fr; gap: .75rem; }
+  .doctor-directory-note { width: 100%; }
+  .faq-guide-content .faq-page { gap: .75rem; }
+  .faq-guide-content .faq-group { padding: .85rem; }
+  .faq-image-note { bottom: 2.25rem; left: .7rem; max-width: calc(100% - 1.4rem); padding: .65rem .8rem; font-size: .8rem; }
+  .blog-index-content .blog-search { grid-template-columns: 1fr; gap: .5rem; padding: .85rem; }
+  .blog-index-content .blog-search > div { flex-direction: row; }
+  .blog-index-content .article-grid { grid-template-columns: 1fr; }
+  .blog-article-header { padding-top: 2rem; }
+  .blog-article-header .article-byline { width: 100%; }
+  .blog-article-cover img { max-height: 18rem; aspect-ratio: 4/3; }
+  .blog-article-cover > span { right: .65rem; bottom: .65rem; font-size: .62rem; }
+  .blog-article-body { padding: 1rem; }
+}
+
+/* Compact doctor and education index layouts, without affecting other page families */
+@media (max-width: 62rem) {
+  .doctor-directory-hero { padding-block: 1.6rem; }
+  .doctor-directory-section .doctors-grid { grid-template-columns: 1fr; gap: .85rem; }
+  .doctor-consultation-section { padding-block: 1.5rem; }
+  .blog-index-hero { padding-block: 1.6rem; }
+  .blog-index-content { padding-block: 1.35rem 1.8rem; }
+}
+@media (max-width: 48rem) {
+  .doctor-directory-hero { padding-block: 1.25rem 1.45rem; }
+  .doctor-directory-hero h1,.blog-index-hero h1 { margin-bottom: .55rem; }
+  .doctor-directory-hero .button { margin-top: .9rem; }
+  .doctor-directory-note { margin: .7rem 0 0; }
+  .doctor-directory-section .doctor-card > div { padding: .85rem; }
+  .doctor-directory-section .doctor-card h3 { margin-bottom: .45rem; font-size: 1.08rem; }
+  .doctor-directory-section .doctor-card p { margin-bottom: .55rem; font-size: .82rem; }
+  .doctor-directory-section .doctor-card .text-link { font-size: .82rem; }
+  .doctor-consultation-section { padding-block: 1.25rem 1.65rem; }
+  .doctor-info-card { padding: 1rem; }
+  .doctor-info-card h2 { font-size: 1.35rem; }
+  .blog-index-hero { padding-block: 1.25rem 1.45rem; }
+  .blog-index-content { padding-block: 1rem 1.6rem; }
+  .blog-index-content .blog-search { margin-bottom: .85rem; }
+  .blog-index-content .article-grid { gap: .8rem; }
+}
+@media (max-width: 25rem) {
+  .doctor-directory-section .doctor-card > div { padding: 1rem; }
+}
+
+@media (max-width: 62rem) {
+  .treatment-hero .inner-hero-grid,
+  .treatment-comparison-hero .inner-hero-grid { grid-template-columns: 1fr; gap: 1.15rem; }
+  .treatment-hero .inner-hero-grid > div { grid-row: 1; }
+  .treatment-hero .inner-hero-image { grid-row: 2; width: min(100%, 42rem); }
+  .treatment-hero .inner-hero-image img { max-height: 22rem; aspect-ratio: 16 / 9; }
+  .treatment-content .content-layout,
+  .treatment-comparison-content .content-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .treatment-content .content-aside { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .treatment-content .related-nav { max-height: 26rem; }
+}
+@media (max-width: 48rem) {
+  .treatment-hero { padding-block: 1.55rem 1.8rem; }
+  .treatment-hero h1 { max-width: 23ch; font-size: clamp(2.05rem, 8.8vw, 2.85rem); }
+  .treatment-hero .hero-lead { font-size: .98rem; line-height: 1.6; }
+  .treatment-hero .hero-actions { margin-block: 1rem .65rem; }
+  .treatment-hero .inner-hero-image { width: 100%; }
+  .treatment-hero .inner-hero-image img { max-height: none; aspect-ratio: 4 / 3; }
+  .treatment-content { padding-block: 1.4rem 2rem; }
+  .treatment-content .content-layout { gap: .8rem; }
+  .treatment-guide-content .prose > section { margin-bottom: .65rem; padding: .9rem 1rem; }
+  .treatment-content .prose > section > h2:first-child { font-size: 1.3rem; }
+  .treatment-content .prose > section p { font-size: .94rem; line-height: 1.65; }
+  .treatment-content .content-aside { grid-template-columns: 1fr; }
+  .treatment-content .related-nav { max-height: none; }
+  .treatment-content .table-wrap { margin-inline: -.15rem; border-radius: .7rem; }
+  .treatment-content table { min-width: 40rem; }
+  .treatment-content th,
+  .treatment-content td { padding: .7rem .75rem; font-size: .8rem; }
+  .treatment-comparison-content .prose > section {
+    grid-template-columns: 1fr;
+    gap: .35rem;
+    padding: .95rem 0;
+  }
+  .treatment-comparison-content .prose > section::before,
+  .treatment-comparison-content .prose > section > h2:first-child,
+  .treatment-comparison-content .prose > section p { grid-column: 1; grid-row: auto; }
+  .treatment-comparison-content .prose > section > h2:first-child { margin: 0 0 .35rem; font-size: 1.22rem; }
+}
+
+@media (max-width: 62rem) {
+  .patient-guide-hero { padding-block: 1.7rem; }
+  .patient-guide-hero .inner-hero-grid,
+  .patient-guide-comparison .inner-hero-grid { grid-template-columns: 1fr; gap: 1.15rem; }
+  .patient-guide-hero .inner-hero-grid > div { grid-row: 1; }
+  .patient-guide-hero .inner-hero-image { grid-row: 2; width: min(100%, 42rem); }
+  .patient-guide-hero .inner-hero-image img { max-height: 22rem; aspect-ratio: 16 / 9; }
+  .patient-guide-content .content-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .patient-guide-content .content-aside { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .patient-guide-content .related-nav { max-height: 25rem; }
+}
+@media (max-width: 48rem) {
+  .patient-guide-hero { padding-block: 1.35rem 1.6rem; }
+  .patient-guide-hero h1 { max-width: 24ch; font-size: clamp(2rem, 8.6vw, 2.8rem); }
+  .patient-guide-hero .hero-lead { font-size: .97rem; line-height: 1.58; }
+  .patient-guide-hero .hero-actions { margin-block: .9rem .55rem; }
+  .patient-guide-hero .inner-hero-image { width: 100%; }
+  .patient-guide-hero .inner-hero-image img { max-height: none; aspect-ratio: 4 / 3; }
+  .patient-guide-index { grid-template-columns: 1fr; gap: .35rem; margin-top: .8rem; padding-top: .65rem; }
+  .patient-guide-index-label { padding: 0; }
+  .patient-guide-index ol { gap: .28rem; }
+  .patient-guide-index a { min-height: 1.9rem; padding: .35rem .55rem; font-size: .69rem; }
+  .patient-guide-content { padding-block: 1.25rem 1.8rem; }
+  .patient-guide-content .content-layout { gap: .75rem; }
+  .patient-guide-content .prose > section { margin-bottom: .6rem; padding: .9rem 1rem; }
+  .patient-guide-content .prose > section > h2:first-child { font-size: 1.25rem; }
+  .patient-guide-content .prose > section p { font-size: .93rem; line-height: 1.65; }
+  .patient-guide-content .content-aside { grid-template-columns: 1fr; }
+  .patient-guide-content .related-nav { max-height: none; }
+  .patient-guide-content .table-wrap { margin-inline: -.12rem; border-radius: .65rem; }
+  .patient-guide-content table { min-width: 39rem; }
+  .patient-guide-content th,
+  .patient-guide-content td { padding: .65rem .72rem; font-size: .78rem; }
+  .patient-guide-comparison .prose > section {
+    grid-template-columns: 1fr;
+    gap: .35rem;
+    padding: .85rem 0;
+  }
+  .patient-guide-comparison .prose > section > h2:first-child,
+  .patient-guide-comparison .prose > section p { grid-column: 1; grid-row: auto; }
+  .patient-guide-comparison .prose > section > h2:first-child { margin-bottom: .15rem; font-size: 1.18rem; }
+}
+
+@media (max-width: 48rem) {
+  .doctor-directory-hero .doctor-directory-copy h1 { font-size: clamp(2.2rem,9vw,2.8rem); }
+  .doctor-directory-hero .doctor-directory-copy .button { margin-top: .8rem; }
+}
+
+/* Shared phone-first polish for all patient education and service pages. */
+@media (max-width: 62rem) {
+  .header-inner { gap: .75rem; }
+  .desktop-nav { display: none; }
+  .mobile-menu { display: block; }
+  .clinical-content .content-layout,
+  .cost-guide-body .content-layout { grid-template-columns: minmax(0, 1fr); }
+  .clinical-content .content-aside { position: static; }
+  .doc-copy-content > .container.prose { width: min(calc(100% - 2.5rem), 54rem); }
+  .doc-copy-section { margin-bottom: .85rem; }
+  .doc-copy-section .table-wrap,
+  .treatment-content .table-wrap,
+  .patient-guide-content .table-wrap { max-width: 100%; overscroll-behavior-inline: contain; }
+  .doctor-directory-section .doctor-card { grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); }
+}
+@media (max-width: 48rem) {
+  .section { padding-block: 2.7rem; }
+  .container { width: min(calc(100% - 2rem), var(--container)); }
+  .utility-inner { min-height: 2.65rem; }
+  .site-header { position: sticky; }
+  .header-inner { min-height: 4.35rem; }
+  .brand { gap: .45rem; }
+  .brand img { width: 2.55rem; height: 2.25rem; }
+  .brand strong { font-size: .86rem; }
+  .brand small { font-size: .58rem; }
+  .mobile-menu > summary { min-width: 5.5rem; min-height: 2.8rem; }
+  .mobile-menu > nav { top: 3.15rem; right: -.25rem; width: min(23rem, calc(100vw - 1.25rem)); padding: .75rem; border-radius: 1rem; }
+  .breadcrumbs { gap: .4rem; font-size: .74rem; }
+  .inner-hero { padding-block: 1.75rem; }
+  .inner-hero h1 { font-size: clamp(2.15rem, 9vw, 3rem); }
+  .hero-lead { font-size: .98rem; line-height: 1.62; }
+  .inner-hero-image { border-radius: .9rem; }
+  .hero-actions { gap: .6rem; }
+  .button { min-height: 3.15rem; }
+  .clinical-content,.cost-guide-body { padding-block: 1.35rem 2rem; }
+  .clinical-content .prose > section,
+  .cost-guide-body .prose > section,
+  .doc-copy-section { margin-bottom: .7rem; padding: 1rem; }
+  .clinical-content .prose > section h2,
+  .cost-guide-body .prose > section h2,
+  .doc-copy-section h2 { font-size: 1.38rem; line-height: 1.2; }
+  .clinical-content .prose > section p,
+  .cost-guide-body .prose > section p,
+  .doc-copy-section p { font-size: .94rem; line-height: 1.68; }
+  .doc-copy-content > .container.prose { width: min(calc(100% - 2rem), 48rem); }
+  .doc-copy-section { border-radius: .2rem .8rem .8rem .2rem; }
+  .doc-copy-section h3 { margin-top: 1rem; }
+  .doc-copy-related { margin-top: 1.25rem; padding: 1rem; }
+  .doc-copy-related ul { gap: .45rem; }
+  .doc-copy-related a,.doc-copy-actions a { min-height: 2.75rem; padding: .55rem .7rem; font-size: .86rem; }
+  .content-aside { gap: .7rem; }
+  .content-aside .aside-card { padding: 1rem; }
+  .treatment-content .prose > section,
+  .patient-guide-content .prose > section { padding: 1rem; }
+  .treatment-content .prose > section > h2:first-child,
+  .patient-guide-content .prose > section > h2:first-child { font-size: 1.28rem; }
+  .patient-guide-index ol { gap: .35rem; }
+  .patient-guide-index a { min-height: 2.25rem; padding: .45rem .62rem; }
+  .faq-tools { margin-bottom: 1rem; padding: 1rem; }
+  .faq-filter-list { gap: .4rem; }
+  .faq-filter-list button { min-height: 2.7rem; padding: .52rem .68rem; font-size: .82rem; }
+  .faq-guide-content .faq-group { padding: .95rem; }
+  .faq-guide-content .faq-item summary { min-height: 3.2rem; padding: .65rem .7rem; font-size: .92rem; }
+  .blog-index-content .blog-search { padding: .9rem; }
+  .blog-index-content .blog-search > div { gap: .5rem; }
+  .blog-index-content .blog-search input { min-width: 0; }
+  .blog-article-header { padding-top: 1.8rem; }
+  .blog-article-cover { margin-bottom: 1rem; border-radius: .85rem; }
+  .blog-article-body { padding: 1rem; border-radius: .9rem; }
+  .blog-article-body p { font-size: .96rem; line-height: 1.75; }
+  .doctor-directory-section .doctor-card { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); }
+  .doctor-directory-section .doctor-card > div { padding: 1rem; }
+  .footer-grid { gap: 1.3rem 1rem; }
+  .footer-bottom { padding-bottom: 6rem; }
+  .mobile-action-bar { grid-template-columns: .7fr .95fr 1.45fr; padding-top: .45rem; }
+  .mobile-action-bar a { font-size: .73rem; }
+}
+@media (max-width: 58rem) {
+  .doc-copy-content > .container.prose,
+  .home-document-copy .container.prose,
+  .faq-copy-content .container.prose { grid-template-columns: 1fr; }
+}
+@media (max-width: 25rem) {
+  .brand small { display: none; }
+  .doctor-directory-section .doctor-card { grid-template-columns: 1fr; }
+  .doctor-directory-section .doctor-photo img { aspect-ratio: 4 / 3; }
+  .doc-copy-related ul { display: grid; grid-template-columns: 1fr; }
+  .doc-copy-related a { width: 100%; border-radius: .65rem; }
+  .mobile-action-bar a { font-size: .68rem; }
+}
+
+/* Distinct home modules and semantic guide sections collapse without reverting
+   to a stack of identical cards. */
+@media (max-width: 62rem) {
+  .home-copy-lead-inner,
+  .home-copy-section--proof .home-copy-layout,
+  .home-copy-section--treatments .home-copy-layout,
+  .home-copy-section--doctor .home-copy-layout,
+  .home-copy-section--team .home-copy-layout,
+  .home-copy-section--eligibility .home-copy-layout,
+  .home-copy-section--cost .home-copy-layout,
+  .home-copy-section--stories .home-copy-layout,
+  .home-copy-section--comparison .home-copy-layout,
+  .home-copy-section--locality .home-copy-layout,
+  .home-copy-section--faq .home-copy-layout,
+  .home-copy-section--final .home-copy-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-copy-section--proof .home-copy-content,
+  .home-copy-section--treatments .home-copy-content,
+  .home-copy-section--eligibility .home-copy-content,
+  .home-copy-section--cost .home-copy-content,
+  .home-copy-section--stories .home-copy-content,
+  .home-copy-section--comparison .home-copy-content,
+  .home-copy-section--locality .home-copy-content,
+  .home-copy-section--faq .home-copy-content,
+  .home-copy-section--final .home-copy-content { grid-template-columns: minmax(0, 1fr); }
+  .home-copy-section--proof .home-copy-content > h2,
+  .home-copy-section--treatments .home-copy-content > h2,
+  .home-copy-section--eligibility .home-copy-content > h2,
+  .home-copy-section--cost .home-copy-content > h2,
+  .home-copy-section--stories .home-copy-content > h2,
+  .home-copy-section--comparison .home-copy-content > h2,
+  .home-copy-section--locality .home-copy-content > h2,
+  .home-copy-section--faq .home-copy-content > h2,
+  .home-copy-section--final .home-copy-content > h2,
+  .home-copy-section--proof .home-copy-body,
+  .home-copy-section--treatments .home-copy-body,
+  .home-copy-section--eligibility .home-copy-body,
+  .home-copy-section--cost .home-copy-body,
+  .home-copy-section--stories .home-copy-body,
+  .home-copy-section--comparison .home-copy-body,
+  .home-copy-section--locality .home-copy-body,
+  .home-copy-section--faq .home-copy-body,
+  .home-copy-section--final .home-copy-body { grid-column: 1; }
+  .home-copy-section--treatments .home-copy-body { padding: 1rem 0 0; border-top: 1px solid #b8975c; border-left: 0; }
+  .home-copy-section--doctor .home-copy-portrait { width: min(100%, 22rem); }
+  .home-copy-section--team .home-copy-team-portraits { width: min(100%, 31rem); }
+  .home-copy-section--journey .home-copy-body ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .doc-copy-content .prose > .doc-copy-section { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .doc-copy-content .prose > .doc-copy-section > h2:first-child { grid-column: 1; grid-row: auto; }
+  .doc-copy-content .prose > .doc-copy-section > :not(h2) { grid-column: 1; }
+  .doc-copy-content .prose > .doc-copy-section--feature > :not(h2) { grid-column: 1; }
+  .doc-copy-content .prose > .doc-copy-section--procedure { grid-template-columns: 2.5rem minmax(0, 1fr); }
+  .doc-copy-content .prose > .doc-copy-section--procedure::before { grid-column: 1; grid-row: 1 / span 2; }
+  .doc-copy-content .prose > .doc-copy-section--procedure > h2:first-child { grid-column: 2; grid-row: 1; }
+  .doc-copy-content .prose > .doc-copy-section--procedure > :not(h2) { grid-column: 2; }
+}
+@media (max-width: 48rem) {
+  .home-copy-lead { padding-block: 1.5rem; }
+  .home-copy-section { padding-block: 2.5rem; }
+  .home-copy-content > h2 { margin-bottom: .8rem; font-size: clamp(1.75rem, 7vw, 2.35rem); }
+  .home-copy-section--proof .home-copy-content > h2 { white-space: normal; }
+  .home-copy-cta-row .button { width: 100%; justify-content: center; }
+  .home-copy-section--proof .home-copy-body ol,
+  .home-copy-section--journey .home-copy-body ol { grid-template-columns: 1fr; }
+  .home-copy-section--journey .home-copy-body li { min-height: 0; padding-block: 2.8rem 1.2rem; }
+  .home-copy-team-portraits { gap: .45rem; }
+  .home-copy-team-portraits img { border-radius: .75rem; }
+  .home-copy-section--eligibility .home-copy-body { padding: 1rem; }
+  .doc-copy-content .prose > .doc-copy-section { padding-block: 1.45rem; }
+  .doc-copy-content .prose > .doc-copy-section > h2:first-child { font-size: 1.55rem; }
+  .doc-copy-content .prose > .doc-copy-section--comparison,
+  .doc-copy-content .prose > .doc-copy-section--process,
+  .doc-copy-content .prose > .doc-copy-section--screening,
+  .doc-copy-content .prose > .doc-copy-section--caution,
+  .doc-copy-content .prose > .doc-copy-section--cost,
+  .doc-copy-content .prose > .doc-copy-section--people { padding: 1rem; }
+  .doc-copy-content .prose > .doc-copy-section--process ol,
+  .doc-copy-content .prose > .doc-copy-section--screening ol,
+  .doc-copy-content .prose > .doc-copy-section--screening ul { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-hero .hero-enter,
+  .home-hero .headline-line { animation: none; }
+}
+
+/* Mumbai patient education pages — distinct editorial treatments, shared clinical palette. */
+.lasik-guide-hero,
+.cost-guide-hero,
+.faq-guide-hero,
+.doctor-directory-hero,
+.blog-index-hero {
+  --page-ink: #173c49;
+  --page-muted: #536b70;
+  --page-teal: #397d78;
+  --page-brass: #b28b4d;
+}
+.lasik-guide-hero {
+  background:
+    radial-gradient(ellipse at 85% 12%, rgb(204 223 215 / .62), transparent 35%),
+    linear-gradient(118deg, #eaf2ee 0%, #f7f5ed 64%, #e7efeb 100%);
+}
+.lasik-guide-hero h1,
+.cost-guide-hero h1,
+.faq-guide-hero h1,
+.doctor-directory-hero h1,
+.blog-index-hero h1 { color: var(--page-ink); }
+.lasik-guide-hero .hero-lead,
+.cost-guide-hero .hero-lead,
+.faq-guide-hero .hero-lead,
+.doctor-directory-hero .hero-lead,
+.blog-index-hero .hero-lead { color: var(--page-muted); }
+.lasik-guide-hero .eyebrow,
+.cost-guide-hero .eyebrow,
+.faq-guide-hero .eyebrow,
+.doctor-directory-hero .eyebrow,
+.blog-index-hero .eyebrow { color: var(--page-teal); }
+.lasik-guide-hero .inner-hero-grid { gap: clamp(2.5rem, 6vw, 6rem); }
+.lasik-guide-hero .inner-hero-image {
+  border: 1px solid rgb(23 60 73 / .12);
+  border-radius: 1.1rem 1.1rem 1.1rem .2rem;
+  box-shadow: 0 20px 55px rgb(23 60 73 / .13);
+}
+.lasik-guide-hero .guide-image-note {
+  border-left-color: var(--page-brass);
+  background: #fbf8ef;
+  color: var(--page-ink);
+}
+.guide-topic-links { border-color: rgb(57 125 120 / .24); }
+.guide-topic-links > span { color: var(--page-brass); }
+.guide-topic-links a {
+  border-color: rgb(57 125 120 / .2);
+  background: rgb(255 255 255 / .66);
+  color: #315d60;
+}
+.guide-topic-links a:hover { border-color: var(--page-teal); background: #fff; }
+
+/* The LASIK explainer is an editorial reading spread, not a stack of panels. */
+main:has(.lasik-guide-hero) .clinical-content {
+  padding-block: clamp(2rem, 4vw, 3.8rem);
+  background: #fbfaf6;
+}
+main:has(.lasik-guide-hero) .clinical-content .content-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 18rem);
+  gap: clamp(2rem, 5vw, 5rem);
+}
+main:has(.lasik-guide-hero) .clinical-content .prose > section {
+  margin: 0;
+  padding: clamp(1.1rem, 2.4vw, 1.8rem) 0;
+  border: 0;
+  border-bottom: 1px solid #dce4dc;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+main:has(.lasik-guide-hero) .clinical-content .prose > section:first-child { padding-top: 0; }
+main:has(.lasik-guide-hero) .clinical-content .prose > section > h2:first-child {
+  margin-bottom: .65rem;
+  color: var(--page-ink);
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+}
+main:has(.lasik-guide-hero) .clinical-content .prose > section p {
+  max-width: 72ch;
+  color: #4d6264;
+  font-size: .97rem;
+  line-height: 1.75;
+}
+main:has(.lasik-guide-hero) .clinical-content .content-aside { gap: .8rem; }
+main:has(.lasik-guide-hero) .clinical-content .aside-card {
+  border: 0;
+  border-top: 3px solid var(--page-brass);
+  border-radius: .2rem .8rem .8rem .8rem;
+  background: #f0f4ef;
+  box-shadow: none;
+}
+main:has(.lasik-guide-hero) .clinical-content .related-nav {
+  border: 0;
+  border-radius: .7rem;
+  background: #f4f1e7;
+  box-shadow: none;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section {
+  display: block;
+  margin: 0;
+  padding: clamp(1.15rem, 2.5vw, 1.9rem) 0;
+  border: 0;
+  border-bottom: 1px solid #dce4dc;
+  border-radius: 0;
+  background: transparent;
+  color: #4d6264;
+  box-shadow: none;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section h3 {
+  color: #173c49;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section li {
+  color: #4d6264;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--feature {
+  display: block;
+  padding: clamp(1.3rem, 2.5vw, 1.9rem) clamp(1rem, 2.2vw, 1.6rem);
+  border: 0;
+  border-left: 3px solid #397d78;
+  border-radius: 0 .7rem .7rem 0;
+  background: #edf3ef;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--feature > h2:first-child { margin-bottom: .8rem; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--feature > p:last-child { margin-bottom: 0; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure {
+  display: grid;
+  grid-template-columns: 3rem minmax(12rem, .72fr) minmax(0, 1.28fr);
+  align-items: start;
+  gap: .8rem 1.25rem;
+  padding-block: clamp(1.4rem, 2.8vw, 2.25rem);
+  counter-increment: lasik-procedure;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure::before {
+  grid-column: 1;
+  grid-row: 1;
+  color: #a17e48;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure > h2:first-child { grid-column: 2; grid-row: 1; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure > :not(h2) { grid-column: 3; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process {
+  display: block;
+  padding: clamp(1.15rem, 2.5vw, 1.9rem) 0;
+  border: 0;
+  border-bottom: 1px solid #dce4dc;
+  border-radius: 0;
+  background: transparent;
+  color: #4d6264;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > h2:first-child,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process h3 { color: #173c49; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > h2:first-child { color: #173c49; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > :not(h2) { color: #4d6264; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process li { border-top-color: #d5e2de; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process:nth-of-type(3) {
+  padding: clamp(1.3rem, 2.5vw, 1.9rem);
+  border: 0;
+  border-radius: .75rem .2rem .75rem .75rem;
+  background: #214c53;
+  color: #edf3ef;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process:nth-of-type(3) > h2:first-child { color: #f5f4ec; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process:nth-of-type(3) h3 { color: #f0dba9; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process:nth-of-type(3) > :not(h2) { color: #e0ece7; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process:nth-of-type(3) li { border-top-color: rgb(255 255 255 / .2); }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--screening {
+  padding: clamp(1.1rem, 2vw, 1.55rem) 0 clamp(1.1rem, 2vw, 1.55rem) 1.1rem;
+  border-left: 3px solid #397d78;
+  border-bottom: 1px solid #dce4dc;
+  border-radius: 0;
+  background: transparent;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--screening > h2:first-child { color: #173c49; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--caution {
+  padding: clamp(1.15rem, 2.5vw, 1.8rem);
+  border-left: 3px solid #b28b4d;
+  border-radius: 0 .8rem .8rem 0;
+  background: #f5f0e4;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--cost {
+  padding: clamp(1.25rem, 2.7vw, 2rem);
+  border-top: 3px solid #b28b4d;
+  border-bottom: 0;
+  border-radius: .75rem;
+  background: #f0f3ec;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--questions {
+  padding-block: clamp(1.6rem, 3vw, 2.5rem);
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison {
+  display: grid;
+  grid-template-columns: minmax(12rem, .42fr) minmax(0, .58fr);
+  gap: .65rem 1.5rem;
+  padding-block: 1.35rem;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison > h2:first-child { grid-column: 1; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison > :not(h2) { grid-column: 2; }
+
+/* Cost: clear estimate hierarchy and a deliberately tabular, horizontal comparison. */
+.cost-guide-hero {
+  background: linear-gradient(112deg, #f2eee2 0%, #f8f7f1 58%, #e8efea 100%);
+}
+.cost-guide-hero .inner-hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(19rem, .8fr); }
+.cost-hero-signals {
+  display: flex;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+.cost-hero-signals span {
+  min-height: 0;
+  padding: .45rem .7rem;
+  border: 1px solid #d8dfd4;
+  border-radius: .25rem;
+  background: rgb(255 255 255 / .66);
+  color: #526967;
+  font-size: .77rem;
+}
+.cost-guide-image {
+  border-radius: 1rem .2rem 1rem 1rem;
+  box-shadow: 0 18px 45px rgb(37 67 64 / .12);
+}
+.cost-guide-image .cost-image-note { background: #f8f3e7; color: #705b36; }
+.cost-guide-body { background: #fcfbf7; }
+.cost-guide-body .prose > section {
+  margin-bottom: 1.35rem;
+  padding: 0 0 1.25rem;
+  border: 0;
+  border-bottom: 1px solid #e0e2d8;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section {
+  display: block;
+  margin: 0;
+  padding: clamp(1.1rem, 2.5vw, 1.8rem) 0;
+  border: 0;
+  border-bottom: 1px solid #e0e2d8;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section > h2:first-child { color: #244b50; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section p,
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section li { color: #526563; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--cost {
+  padding: clamp(1.1rem, 2.3vw, 1.55rem) 0;
+  border: 0;
+  border-bottom: 1px solid #e0e2d8;
+  border-radius: 0;
+  background: transparent;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--caution {
+  padding: clamp(1.15rem, 2.5vw, 1.8rem);
+  border: 0;
+  border-left: 3px solid #b28b4d;
+  border-radius: 0 .8rem .8rem 0;
+  background: #f5f0e4;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--screening {
+  padding: clamp(1.2rem, 2.5vw, 1.8rem);
+  border: 0;
+  border-left: 3px solid #397d78;
+  border-radius: 0 .8rem .8rem 0;
+  background: #edf3ef;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--questions { padding-block: 1.5rem; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--feature {
+  display: block;
+  padding: 1.25rem 1.4rem;
+  border: 0;
+  border-left: 3px solid #397d78;
+  border-radius: 0 .65rem .65rem 0;
+  background: #edf3ef;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--feature > h2:first-child { margin-bottom: .7rem; }
+.cost-guide-body .prose > section h2 { color: #244b50; }
+.cost-guide-body .content-aside .aside-card,
+.cost-guide-body .cost-checklist .aside-card {
+  border: 0;
+  border-radius: .15rem .85rem .85rem .85rem;
+  background: #234b53;
+  color: #f6f4eb;
+}
+.cost-guide-body .aside-card h2 { color: #f6f4eb; }
+.cost-price-panel { background: #edf3ef; }
+.cost-price-panel > .container > .eyebrow { color: #397d78; }
+.cost-price-panel h2 { margin-bottom: .45rem; }
+.cost-price-panel .table-wrap {
+  margin-block: 1.4rem 1rem;
+  border: 1px solid #d5e1d9;
+  border-radius: .3rem .9rem .9rem .9rem;
+  box-shadow: 0 12px 30px rgb(23 60 73 / .07);
+}
+.cost-price-panel thead th { background: #214a53; }
+.cost-price-panel tbody tr:nth-child(even) { background: #f3f6f2; }
+.cost-price-panel > .container > p:last-child { font-size: .87rem; color: #5b6e6b; }
+.cost-question-panel { background: #fbfaf6; }
+.cost-question-panel .split { align-items: stretch; gap: clamp(1rem, 3vw, 2.5rem); }
+.cost-question-card {
+  padding: clamp(1.3rem, 3vw, 2.2rem);
+  border-left: 3px solid #b28b4d;
+  background: #f2efe4;
+}
+.cost-related-card { padding: clamp(1.3rem, 3vw, 2.2rem) 0; border-top: 1px solid #d9e1d9; }
+.cost-question-card h2,.cost-related-card h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.cost-question-card .check-list { color: #4d6264; }
+.cost-related-card p { margin-bottom: .65rem; }
+
+/* Doctor directory: portraits lead; credentials and consultation notes stay quiet. */
+.doctor-directory-hero {
+  padding-block: clamp(2.7rem, 5vw, 4.4rem);
+  background:
+    linear-gradient(90deg, #edf3ef 0 66%, #e6eee9 66% 100%);
+}
+.doctor-directory-layout { width: min(calc(100% - 3rem), 76rem); }
+.doctor-directory-copy { max-width: 57rem; }
+.doctor-directory-copy h1 { max-width: 19ch; }
+.doctor-directory-section {
+  padding-block: clamp(2.8rem, 5vw, 4.6rem);
+  background: #f7f7f1;
+}
+.doctor-directory-section .doctors-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.8rem);
+}
+.doctor-directory-section .doctor-card {
+  grid-template-columns: minmax(10rem, .76fr) minmax(0, 1.24fr);
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid #dbe3dc;
+  border-radius: .25rem 1rem 1rem 1rem;
+  background: #fffefa;
+  box-shadow: 0 10px 30px rgb(31 66 63 / .06);
+}
+.doctor-directory-section .doctor-photo { overflow: hidden; background: #e1e9e4; }
+.doctor-directory-section .doctor-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 18rem;
+  object-fit: cover;
+}
+.doctor-directory-section .doctor-card > div { padding: clamp(1.15rem, 2.2vw, 1.8rem); }
+.doctor-directory-section .doctor-card .eyebrow { color: #8a7146; font-size: .64rem; }
+.doctor-directory-section .doctor-card h3 { font-size: clamp(1.2rem, 2vw, 1.55rem); }
+.doctor-directory-section .doctor-specialty { color: #397d78; font-weight: 750; }
+.doctor-directory-section .doctor-card p { color: #596d6d; font-size: .91rem; line-height: 1.62; }
+.doctor-consultation-section { padding-block: clamp(2.5rem, 5vw, 4.2rem); background: #fffefa; }
+.doctor-consultation-section .split { align-items: stretch; }
+.doctor-info-card { padding: 0 0 0 1.2rem; border-left: 2px solid #b28b4d; }
+.doctor-info-card + .doctor-info-card { border-left-color: #397d78; }
+.doctor-info-card .eyebrow { color: #397d78; }
+.doctor-info-card h2 { max-width: 19ch; font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.doctor-info-card p { color: #596b6b; }
+
+/* FAQs: search/filter controls have a strong anchor; answer groups read as an index. */
+.faq-guide-hero {
+  background: linear-gradient(115deg, #e9f1ed 0%, #f7f5ec 68%, #e6efeb 100%);
+}
+.faq-guide-hero .inner-hero-grid { grid-template-columns: minmax(0, 1.1fr) minmax(18rem, .78fr); }
+.faq-guide-image { border-radius: .25rem 1rem 1rem 1rem; }
+.faq-image-note { border-left-color: #b28b4d; }
+.faq-search-section { padding-block: clamp(1.5rem, 3vw, 2.4rem); background: #f7f7f1; }
+.faq-search-section .faq-page { display: block; }
+.faq-tools {
+  display: grid;
+  grid-template-columns: minmax(15rem, .78fr) minmax(0, 1.5fr);
+  align-items: end;
+  gap: .8rem 1.5rem;
+  margin: 0;
+  padding: clamp(1rem, 2.2vw, 1.55rem);
+  border: 1px solid #d9e3dc;
+  border-left: 4px solid #397d78;
+  border-radius: .15rem .85rem .85rem .15rem;
+  background: #fffefa;
+  box-shadow: 0 10px 28px rgb(23 60 73 / .055);
+}
+.faq-search-label { color: #244b50; font-weight: 750; }
+.faq-search-label input {
+  width: 100%;
+  min-height: 3.1rem;
+  margin-top: .4rem;
+  padding: .7rem .85rem;
+  border: 1px solid #cbd9d2;
+  border-radius: .35rem;
+  background: #fbfcf8;
+  color: #173c49;
+}
+.faq-filter-list { align-content: end; gap: .4rem; }
+.faq-filter-list button {
+  min-height: 2.45rem;
+  padding: .45rem .75rem;
+  border: 1px solid #d1ded7;
+  border-radius: 999px;
+  background: #f4f7f2;
+  color: #426263;
+  font-size: .8rem;
+}
+.faq-filter-list button[aria-pressed="true"] { border-color: #285f61; background: #285f61; color: #fff; }
+.faq-result-count { grid-column: 1 / -1; margin: -.25rem 0 0; color: #687b78; font-size: .8rem; }
+.faq-guide-content { padding-block: clamp(2rem, 4vw, 3.5rem); background: #fbfaf6; }
+.faq-guide-content .faq-page { display: grid; gap: 2rem; }
+.faq-guide-content .faq-group { padding: 0; }
+.faq-guide-content .faq-group > h2 {
+  margin-bottom: .45rem;
+  padding-bottom: .7rem;
+  border-bottom: 1px solid #d9e2da;
+  color: #244b50;
+  font-size: clamp(1.55rem, 2.5vw, 2rem);
+}
+.faq-guide-content .faq-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+.faq-guide-content .faq-item {
+  align-self: start;
+  border: 0;
+  border-bottom: 1px solid #dfe5dd;
+  border-radius: 0;
+  background: transparent;
+}
+.faq-guide-content .faq-item summary {
+  min-height: 4rem;
+  padding: .85rem .1rem;
+  color: #284e53;
+  font-size: .96rem;
+  font-weight: 750;
+}
+.faq-guide-content .faq-item summary span { color: #a1804a; }
+.faq-guide-content .faq-answer { padding: 0 .2rem .8rem; color: #586b69; }
+.faq-guide-content .faq-answer p { font-size: .92rem; line-height: 1.7; }
+.faq-guide-content .faq-item[hidden],
+.faq-guide-content .faq-group[hidden] { display: none; }
+.faq-followup-panel { background: #edf3ef; }
+
+/* Blog library: an editorial index with a quiet search rail and image-forward stories. */
+.blog-index-hero {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+  background: linear-gradient(112deg, #f1eee2 0%, #f8f7f1 70%, #e8efea 100%);
+}
+.blog-index-hero .container.narrow { max-width: 67rem; }
+.blog-index-hero h1 { max-width: 20ch; }
+.blog-index-hero .hero-lead { max-width: 65ch; }
+.blog-index-topics { display: flex; flex-wrap: wrap; gap: .5rem; }
+.blog-index-topics span {
+  padding: .42rem .68rem;
+  border-bottom: 1px solid #b7c9bf;
+  color: #536b68;
+  font-size: .8rem;
+}
+.blog-index-content { padding-block: clamp(2rem, 4vw, 3.5rem); background: #fbfaf6; }
+.blog-index-content > .container { max-width: 78rem; }
+.blog-index-content .blog-search {
+  grid-template-columns: minmax(10rem, .55fr) minmax(0, 1.45fr);
+  gap: 1rem;
+  margin: 0 0 clamp(1.5rem, 3vw, 2.5rem);
+  padding: 1rem 1.2rem;
+  border: 0;
+  border-left: 3px solid #397d78;
+  border-radius: 0 .65rem .65rem 0;
+  background: #edf3ef;
+  box-shadow: none;
+}
+.blog-index-content .blog-search label { color: #244b50; }
+.blog-index-content .blog-search > div { gap: .6rem; }
+.blog-index-content .blog-search input {
+  min-width: 0;
+  border-color: #cedbd3;
+  border-radius: .3rem;
+  background: #fffefa;
+}
+.blog-index-content .article-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.blog-index-content .article-card {
+  overflow: hidden;
+  border: 1px solid #dce3dc;
+  border-radius: .2rem .85rem .85rem .85rem;
+  background: #fffefa;
+  box-shadow: 0 8px 22px rgb(23 60 73 / .045);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.blog-index-content .article-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgb(23 60 73 / .1); }
+.blog-index-content .article-image { display: block; overflow: hidden; background: #e1e9e4; }
+.blog-index-content .article-image img { width: 100%; aspect-ratio: 1.52 / 1; object-fit: cover; }
+.blog-index-content .article-card-body { padding: 1.1rem 1.15rem 1.25rem; }
+.blog-index-content .article-meta { color: #647775; font-size: .73rem; }
+.blog-index-content .article-meta span { color: #397d78; font-weight: 800; }
+.blog-index-content .article-card h3 { margin-block: .6rem; font-size: 1.24rem; }
+.blog-index-content .article-card p { color: #596d6b; font-size: .9rem; line-height: 1.65; }
+.blog-index-content .pagination { margin-top: 2rem; }
+.blog-index-content .pagination a { border-radius: .25rem; }
+.blog-index-content .pagination a[aria-current="page"] { background: #285f61; color: #fff; }
+.blog-index-content .empty-state {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px dashed #bdcec4;
+  border-radius: .2rem .9rem .9rem .9rem;
+  background: #f3f5ef;
+}
+
+@media (max-width: 62rem) {
+  .cost-guide-hero .inner-hero-grid,
+  .faq-guide-hero .inner-hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .doctor-directory-section .doctors-grid { grid-template-columns: 1fr; }
+  .blog-index-content .article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .faq-tools { grid-template-columns: 1fr; }
+  .faq-result-count { grid-column: 1; }
+  main:has(.lasik-guide-hero) .clinical-content .content-layout { grid-template-columns: 1fr; }
+  main:has(.lasik-guide-hero) .doc-copy-content .doc-copy-section--comparison { grid-template-columns: minmax(0, 1fr); }
+  main:has(.lasik-guide-hero) .doc-copy-content .doc-copy-section--comparison > :not(h2) { grid-column: 1; }
+}
+@media (max-width: 48rem) {
+  .lasik-guide-hero .inner-hero-grid,
+  .cost-guide-hero .inner-hero-grid,
+  .faq-guide-hero .inner-hero-grid { gap: 1.1rem; }
+  .lasik-guide-hero .inner-hero-grid > div,
+  .cost-guide-hero .inner-hero-grid > div,
+  .faq-guide-hero .inner-hero-grid > div { grid-row: 1; }
+  .lasik-guide-hero .inner-hero-image,
+  .cost-guide-hero .inner-hero-image,
+  .faq-guide-hero .inner-hero-image { grid-row: 2; }
+  main:has(.lasik-guide-hero) .clinical-content .content-layout { gap: 1rem; }
+  main:has(.lasik-guide-hero) .clinical-content .content-aside { grid-template-columns: 1fr; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure { grid-template-columns: 2.5rem minmax(0, 1fr); }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure::before { grid-column: 1; grid-row: 1 / span 2; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure > h2:first-child { grid-column: 2; grid-row: 1; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--procedure > :not(h2) { grid-column: 2; }
+  .cost-guide-body .prose > section { padding-bottom: .9rem; }
+  .cost-question-card,.cost-related-card { padding: 1rem; }
+  .cost-related-card { border: 1px solid #d9e1d9; }
+  .doctor-directory-hero { background: linear-gradient(155deg, #edf3ef, #f7f5ec); }
+  .doctor-directory-section .doctor-card { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
+  .doctor-directory-section .doctor-photo img { min-height: 0; aspect-ratio: 4 / 5; }
+  .doctor-consultation-section .split { gap: 1.4rem; }
+  .faq-guide-content .faq-list { grid-template-columns: 1fr; }
+  .faq-guide-content .faq-page { gap: 1.5rem; }
+  .faq-filter-list { flex-wrap: nowrap; overflow-x: auto; padding: .15rem .1rem .4rem; overscroll-behavior-inline: contain; }
+  .faq-filter-list button { flex: 0 0 auto; }
+  .blog-index-content .blog-search { grid-template-columns: 1fr; gap: .5rem; }
+  .blog-index-content .article-grid { grid-template-columns: 1fr; }
+  .blog-index-content .article-card { display: grid; grid-template-columns: minmax(7.5rem, .72fr) minmax(0, 1.28fr); }
+  .blog-index-content .article-image { min-height: 100%; }
+  .blog-index-content .article-image img { height: 100%; min-height: 10rem; aspect-ratio: auto; }
+  .blog-index-content .article-card-body { padding: .9rem; }
+}
+@media (max-width: 25rem) {
+  .doctor-directory-section .doctor-card,
+  .blog-index-content .article-card { grid-template-columns: 1fr; }
+  .doctor-directory-section .doctor-photo img { aspect-ratio: 4 / 3; }
+  .blog-index-content .article-image img { min-height: 0; aspect-ratio: 1.6 / 1; }
+  .faq-tools { padding: .85rem; }
+}
+
+/* Keep long guides wide enough to use the page, with headings aligned to their copy. */
+@media (min-width: 62.01rem) {
+  main:has(.lasik-guide-hero) .clinical-content .content-layout { grid-template-columns: minmax(0, 1fr); }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose,
+  .cost-guide-body.doc-copy-content .prose { width: 100%; max-width: none; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section {
+    display: grid;
+    grid-template-columns: minmax(14rem, .72fr) minmax(0, 1.28fr);
+    align-items: start;
+    column-gap: clamp(1.5rem, 4vw, 4rem);
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section > h2:first-child { grid-column: 1; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > :not(h2),
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section > :not(h2) { grid-column: 2; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section--process { grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison .table-wrap,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section--comparison .table-wrap { grid-column: 1 / -1; }
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section--questions > :not(h2) { grid-column: 1 / -1; }
+}
+@media (max-width: 62rem) {
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section { grid-template-columns: minmax(0, 1fr); }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > :not(h2),
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section > :not(h2) { grid-column: 1; }
+}
+
+/* Illustrated article artwork contains its own labels, so retain the full composition. */
+.blog-index-content .article-image img { object-fit: contain; }
+
+/* Sentra patient education: a stronger, more compact clinical editorial system. */
+.lasik-guide-hero,
+.cost-guide-hero,
+.faq-guide-hero,
+.doctor-directory-hero,
+.blog-index-hero {
+  --sentra-deep: #153f49;
+  --sentra-pine: #276b66;
+  --sentra-paper: #f7f4eb;
+  --sentra-brass: #d2a552;
+}
+
+.inner-hero.lasik-guide-hero.patient-guide-hero,
+.inner-hero.cost-guide-hero,
+.inner-hero.faq-guide-hero,
+.inner-hero.simple.doctor-directory-hero,
+.inner-hero.simple.blog-index-hero {
+  background-color: #153f49;
+  background-image:
+    radial-gradient(ellipse at 91% 10%, rgb(210 165 82 / .15), transparent 29%),
+    linear-gradient(115deg, #153f49 0%, #1c5158 62%, #214e52 100%);
+}
+.inner-hero.lasik-guide-hero.patient-guide-hero,
+.inner-hero.simple.doctor-directory-hero,
+.inner-hero.simple.blog-index-hero {
+  background: linear-gradient(115deg, #153f49 0%, #1c5158 62%, #214e52 100%) !important;
+}
+body main > .inner-hero.lasik-guide-hero {
+  background: linear-gradient(115deg, #153f49 0%, #1c5158 62%, #214e52 100%) !important;
+}
+.inner-hero.simple.doctor-directory-hero { text-align: left !important; }
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy { margin-inline: 0; text-align: left !important; }
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy h1 {
+  margin-inline: 0;
+  text-align: left;
+}
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy .hero-lead { margin-inline: 0; text-align: left; }
+.inner-hero.simple.blog-index-hero h1 { margin-left: 0; }
+
+.lasik-guide-hero,
+.cost-guide-hero,
+.faq-guide-hero,
+.doctor-directory-hero,
+.blog-index-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(2rem, 3.6vw, 3.1rem);
+  background-color: var(--sentra-deep);
+  background-image:
+    radial-gradient(ellipse at 91% 10%, rgb(210 165 82 / .15), transparent 29%),
+    linear-gradient(115deg, #153f49 0%, #1c5158 62%, #214e52 100%);
+}
+.lasik-guide-hero::before,
+.cost-guide-hero::before,
+.faq-guide-hero::before,
+.doctor-directory-hero::before,
+.blog-index-hero::before {
+  position: absolute;
+  z-index: -1;
+  right: -7rem;
+  bottom: -14rem;
+  width: 34rem;
+  aspect-ratio: 1;
+  border: 1px solid rgb(239 224 185 / .16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3rem rgb(239 224 185 / .025), 0 0 0 6rem rgb(239 224 185 / .02);
+  content: "";
+  pointer-events: none;
+}
+.lasik-guide-hero .inner-hero-grid,
+.cost-guide-hero .inner-hero-grid,
+.faq-guide-hero .inner-hero-grid { gap: clamp(1.6rem, 3.8vw, 3.8rem); }
+.lasik-guide-hero h1,
+.cost-guide-hero h1,
+.faq-guide-hero h1,
+.doctor-directory-hero h1,
+.blog-index-hero h1 { color: #f7f4ea; }
+.lasik-guide-hero .hero-lead,
+.cost-guide-hero .hero-lead,
+.faq-guide-hero .hero-lead,
+.doctor-directory-hero .hero-lead,
+.blog-index-hero .hero-lead { color: #dce9e4; }
+.lasik-guide-hero .eyebrow,
+.cost-guide-hero .eyebrow,
+.faq-guide-hero .eyebrow,
+.doctor-directory-hero .eyebrow,
+.blog-index-hero .eyebrow { color: #e0bd72; }
+.lasik-guide-hero .button,
+.cost-guide-hero .button,
+.faq-guide-hero .button,
+.doctor-directory-hero .button,
+.blog-index-hero .button {
+  border-color: #e2bf75;
+  background: #e2bf75;
+  color: #183f47;
+  box-shadow: 0 8px 20px rgb(10 34 38 / .16);
+}
+.lasik-guide-hero .button:hover,
+.cost-guide-hero .button:hover,
+.faq-guide-hero .button:hover,
+.doctor-directory-hero .button:hover,
+.blog-index-hero .button:hover { border-color: #efd08e; background: #efd08e; color: #183f47; }
+.lasik-guide-hero .button-outline {
+  border-color: rgb(247 244 234 / .55);
+  background: transparent;
+  color: #f7f4ea;
+}
+.lasik-guide-hero .button-outline:hover { background: rgb(247 244 234 / .12); color: #fff; }
+.lasik-guide-hero .inner-hero-image,
+.cost-guide-hero .inner-hero-image,
+.faq-guide-hero .inner-hero-image {
+  border: 5px solid rgb(250 248 241 / .18);
+  border-radius: .35rem 1rem .35rem 1rem;
+  box-shadow: 0 24px 50px rgb(8 31 36 / .28);
+}
+.lasik-guide-hero .inner-hero-image figcaption,
+.cost-guide-hero .inner-hero-image figcaption,
+.faq-guide-hero .inner-hero-image figcaption { background: #f7f4eb; color: #536b6b; }
+.lasik-guide-hero .guide-image-note,
+.cost-guide-hero .cost-image-note,
+.faq-guide-hero .faq-image-note {
+  border-left: 3px solid #d2a552;
+  background: #f7f4eb;
+  color: #173f49;
+  box-shadow: 0 8px 24px rgb(8 31 36 / .16);
+}
+.guide-topic-links { border-top-color: rgb(245 240 225 / .25); }
+.guide-topic-links > span { color: #e0bd72; }
+.guide-topic-links a {
+  border-color: rgb(245 240 225 / .26);
+  background: rgb(247 244 234 / .08);
+  color: #f4f3e9;
+}
+.guide-topic-links a:hover { border-color: #e2bf75; background: rgb(247 244 234 / .16); color: #fff; }
+.cost-hero-signals span,
+.faq-hero-topics span {
+  border-color: rgb(244 240 226 / .22);
+  background: rgb(244 240 226 / .08);
+  color: #eef0e8;
+}
+
+/* Long-form LASIK guidance becomes a field guide: one-column stories, tight chapters. */
+main:has(.lasik-guide-hero) .clinical-content {
+  padding-block: clamp(1.6rem, 3vw, 2.8rem);
+  background: #f5f2e9;
+}
+main:has(.lasik-guide-hero) .clinical-content .content-layout {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose {
+  width: 100%;
+  max-width: none;
+  counter-reset: guide-chapter;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section {
+  display: block;
+  margin: 0;
+  padding: clamp(1.1rem, 2.1vw, 1.7rem) 0;
+  border: 0;
+  border-bottom: 1px solid #d7d7cc;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  counter-increment: guide-chapter;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child {
+  display: flex;
+  margin: 0 0 .75rem;
+  align-items: baseline;
+  gap: .75rem;
+  color: #183f49;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.45vw, 2rem);
+  line-height: 1.12;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child::before {
+  flex: 0 0 auto;
+  color: #a67f39;
+  content: counter(guide-chapter, decimal-leading-zero);
+  font: 800 .7rem/1.2 var(--font-body);
+  letter-spacing: .08em;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section li {
+  color: #465d60;
+  font-size: .96rem;
+  line-height: 1.67;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p { max-width: 76ch; margin-bottom: .7rem; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p:last-child { margin-bottom: 0; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) {
+  column-count: 2;
+  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  column-rule: 1px solid #deddd2;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > h2:first-child { column-span: all; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > p { break-inside: avoid; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process {
+  display: block;
+  padding: clamp(1.2rem, 2.3vw, 1.8rem);
+  border: 0;
+  border-radius: .3rem 1rem .3rem 1rem;
+  background: #214d54;
+  color: #edf2e9;
+  column-count: 2;
+  column-gap: 2rem;
+  column-rule-color: rgb(255 255 255 / .2);
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > h2:first-child {
+  color: #fff9e9;
+  column-span: all;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process p,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process li { color: #e4eee7; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--screening {
+  padding: 1.15rem 1.3rem;
+  border: 0;
+  border-left: 4px solid #4c8e81;
+  border-radius: 0 .55rem .55rem 0;
+  background: #e5eee7;
+  column-count: 1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--caution {
+  padding: 1.15rem 1.3rem;
+  border: 0;
+  border-left: 4px solid #bd9149;
+  border-radius: 0 .55rem .55rem 0;
+  background: #f1ead9;
+  column-count: 1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--cost {
+  padding: 1.2rem 1.35rem;
+  border: 1px solid #d3d8cc;
+  border-top: 3px solid #bd9149;
+  border-radius: .4rem;
+  background: #ecefe6;
+  column-count: 1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--questions {
+  padding-block: 1.3rem;
+  border-bottom: 0;
+  column-count: 1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--questions li {
+  padding: .55rem 0;
+  border-bottom: 1px solid #d7d7cc;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison {
+  display: block;
+  padding: 1.3rem;
+  border: 0;
+  border-top: 3px solid #4c8e81;
+  background: #e5eee7;
+  column-count: 1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison > h2:first-child { column-span: none; }
+main:has(.lasik-guide-hero) .clinical-content .content-aside {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  gap: 1rem;
+}
+main:has(.lasik-guide-hero) .clinical-content .aside-card,
+main:has(.lasik-guide-hero) .clinical-content .related-nav {
+  padding: 1.1rem 1.25rem;
+  border: 1px solid #d9d7ca;
+  border-radius: .45rem;
+  background: #e9eee8;
+  box-shadow: none;
+}
+main:has(.lasik-guide-hero) .clinical-content .related-nav {
+  display: flex;
+  max-height: none;
+  flex-wrap: wrap;
+  gap: .3rem .55rem;
+  overflow: visible;
+}
+main:has(.lasik-guide-hero) .clinical-content .related-nav h2 { flex: 0 0 100%; }
+main:has(.lasik-guide-hero) .clinical-content .related-nav a {
+  width: auto;
+  padding: .38rem .6rem;
+  border: 1px solid #cedbd2;
+  border-radius: 999px;
+  background: #f8f7f0;
+  font-size: .77rem;
+}
+
+/* Cost is an estimate briefing: compact numbers, contrast bands, and clear scope. */
+.cost-guide-hero .inner-hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(19rem, .8fr); }
+.cost-hero-signals { gap: .4rem; }
+.cost-hero-signals span { min-height: auto; padding: .4rem .65rem; }
+.cost-guide-image { border-radius: .35rem 1rem .35rem 1rem; }
+.cost-guide-body.doc-copy-content {
+  padding-block: clamp(1.6rem, 3vw, 2.8rem);
+  background: #f5f2e9;
+}
+.cost-guide-body.doc-copy-content .prose {
+  width: min(calc(100% - 3rem), 78rem);
+  max-width: 78rem;
+  counter-reset: cost-chapter;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section {
+  display: block;
+  margin: 0;
+  padding: clamp(1rem, 2vw, 1.5rem) 0;
+  border: 0;
+  border-bottom: 1px solid #d8d7ca;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  counter-increment: cost-chapter;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section > h2:first-child {
+  display: flex;
+  margin: 0 0 .7rem;
+  align-items: baseline;
+  gap: .7rem;
+  color: #173f49;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  line-height: 1.12;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section > h2:first-child::before {
+  flex: 0 0 auto;
+  color: #a67f39;
+  content: counter(cost-chapter, decimal-leading-zero);
+  font: 800 .68rem/1.2 var(--font-body);
+  letter-spacing: .08em;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section p,
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section li {
+  color: #465d60;
+  font-size: .94rem;
+  line-height: 1.64;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) {
+  column-count: 2;
+  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  column-rule: 1px solid #deddd2;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > h2:first-child { column-span: all; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > p { break-inside: avoid; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--cost { border-top: 0; border-radius: 0; background: transparent; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--cost > h2:first-child { margin-bottom: .7rem; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--caution {
+  padding: 1.15rem 1.3rem;
+  border: 0;
+  border-left: 4px solid #bd9149;
+  border-radius: 0 .55rem .55rem 0;
+  background: #f1ead9;
+  column-count: 1;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--screening {
+  padding: 1.15rem 1.3rem;
+  border: 0;
+  border-left: 4px solid #4c8e81;
+  border-radius: 0 .55rem .55rem 0;
+  background: #e5eee7;
+  column-count: 1;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--feature {
+  padding: 1.2rem 1.35rem;
+  border: 1px solid #d3d8cc;
+  border-top: 3px solid #4c8e81;
+  border-radius: .35rem;
+  background: #e9eee8;
+  column-count: 1;
+}
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--questions { column-count: 1; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--comparison { column-count: 1; }
+.cost-guide-body.doc-copy-content .prose > .doc-copy-section--comparison .table-wrap { margin-top: .8rem; }
+.cost-guide-body.doc-copy-content .prose > p:first-child {
+  margin: 0 0 .6rem;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid #bd9149;
+  border-radius: 0 .6rem .6rem 0;
+  background: #e7eee8;
+  color: #173f49;
+  font-size: 1rem;
+}
+.cost-price-panel { padding-block: 2rem; }
+.cost-price-panel h2 { color: #173f49; font-family: Georgia, "Times New Roman", serif; }
+.cost-question-panel { padding-block: 2.2rem; }
+
+/* Doctors: put the real clinicians in the first visual beat; no extra hero art. */
+.doctor-directory-hero {
+  padding-block: clamp(1.8rem, 3vw, 2.5rem) clamp(3rem, 4.5vw, 4rem);
+  background-color: #153f49;
+  background-image: radial-gradient(ellipse at 86% 15%, rgb(210 165 82 / .16), transparent 34%), linear-gradient(115deg, #153f49, #1c5158);
+}
+.doctor-directory-hero .doctor-directory-layout { width: min(calc(100% - 3rem), 76rem); }
+.doctor-directory-hero .doctor-directory-copy {
+  max-width: 56rem;
+  margin: 0;
+  text-align: left;
+}
+.doctor-directory-hero .doctor-directory-copy h1 { max-width: 19ch; }
+.doctor-directory-hero .doctor-directory-copy .hero-lead { max-width: 55ch; }
+.doctor-directory-section {
+  position: relative;
+  z-index: 2;
+  margin-top: -1.7rem;
+  padding-block: 0 clamp(2rem, 4vw, 3.5rem);
+  background: transparent;
+}
+.doctor-directory-section .doctors-grid { gap: clamp(1rem, 2vw, 1.6rem); }
+.doctor-directory-section .doctor-card {
+  border: 1px solid #d5d8cc;
+  border-top: 3px solid #c79b4d;
+  border-radius: .35rem .9rem .35rem .9rem;
+  background: #f8f6ee;
+  box-shadow: 0 12px 28px rgb(27 58 60 / .1);
+  transition: transform 220ms var(--ease), box-shadow 220ms var(--ease);
+}
+.doctor-directory-section .doctor-card:hover { transform: translateY(-3px); box-shadow: 0 18px 34px rgb(27 58 60 / .14); }
+.doctor-directory-section .doctor-card > div { padding: clamp(1.2rem, 2.1vw, 1.7rem); }
+.doctor-directory-section .doctor-card h3 { font-family: Georgia, "Times New Roman", serif; }
+.doctor-directory-section .doctor-card .text-link { color: #246b66; }
+.doctor-consultation-section { padding-block: clamp(1.8rem, 3.5vw, 3rem); background: #e9eee8; }
+.doctor-consultation-section .split { gap: clamp(1.5rem, 4vw, 3rem); }
+.doctor-info-card { padding: 1.2rem 1.4rem; border: 0; border-left: 3px solid #c79b4d; background: #f8f6ee; }
+.doctor-info-card + .doctor-info-card { border-left-color: #397d78; }
+.doctor-info-card h2 { font-family: Georgia, "Times New Roman", serif; }
+
+/* FAQs: search-led controls and compact topic chapters, not an article stack. */
+.faq-guide-hero { padding-block: clamp(1.8rem, 3vw, 2.6rem); }
+.faq-guide-hero .inner-hero-grid { grid-template-columns: minmax(0, 1.1fr) minmax(18rem, .78fr); }
+.faq-review-section { padding-block: 1.25rem; background: #f5f2e9; }
+.faq-review-section .review-box {
+  padding: .9rem 1.1rem;
+  border: 0;
+  border-left: 4px solid #bd9149;
+  border-radius: 0 .45rem .45rem 0;
+  background: #f1ead9;
+}
+.faq-review-section .review-box p { margin: .25rem 0 0; font-size: .88rem; }
+.faq-search-section { padding-block: 1.2rem; background: #214d54; }
+.faq-tools {
+  grid-template-columns: minmax(15rem, .72fr) minmax(0, 1.8fr);
+  gap: .5rem 1.2rem;
+  margin: 0;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgb(255 255 255 / .16);
+  border-left: 4px solid #d2a552;
+  border-radius: .25rem .65rem .25rem .65rem;
+  background: #173f49;
+  box-shadow: 0 10px 22px rgb(8 31 36 / .12);
+}
+.faq-search-label { color: #f5f2e9; font-size: .88rem; }
+.faq-search-label input {
+  min-height: 2.8rem;
+  border-color: #b8c9c1;
+  border-radius: .25rem;
+  background: #fffdf6;
+}
+.faq-filter-list { gap: .35rem; }
+.faq-filter-list button {
+  min-height: 2.35rem;
+  padding: .4rem .7rem;
+  border-color: rgb(242 239 225 / .28);
+  border-radius: .25rem;
+  background: transparent;
+  color: #f2efe1;
+  transition: color 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+.faq-filter-list button:hover { border-color: #e2bf75; }
+.faq-filter-list button[aria-pressed="true"] { border-color: #e2bf75; background: #e2bf75; color: #173f49; }
+.faq-result-count { margin: .15rem 0 0; color: #dce9e4; }
+.faq-guide-content { padding-block: clamp(1.4rem, 2.5vw, 2.2rem); background: #f7f4eb; }
+.faq-guide-content .faq-page { gap: 1.25rem; }
+.faq-guide-content .faq-group > h2 {
+  position: relative;
+  margin-bottom: .25rem;
+  padding: .65rem .9rem;
+  border: 0;
+  border-left: 3px solid #d2a552;
+  background: #214d54;
+  color: #f8f5ec;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.45rem;
+}
+.faq-guide-content .faq-list { gap: 0 clamp(1rem, 2.5vw, 2.4rem); }
+.faq-guide-content .faq-item { border-bottom-color: #d7d8ce; }
+.faq-guide-content .faq-item summary {
+  min-height: 3.4rem;
+  padding: .65rem .15rem;
+  color: #173f49;
+  font-size: .91rem;
+  transition: color 180ms ease;
+}
+.faq-guide-content .faq-item summary:hover { color: #276b66; }
+.faq-guide-content .faq-item summary span {
+  display: grid;
+  flex: 0 0 1.65rem;
+  width: 1.65rem;
+  height: 1.65rem;
+  place-items: center;
+  border: 1px solid #c9d4ca;
+  border-radius: 50%;
+  color: #a67f39;
+  font-size: 1.2rem;
+}
+.faq-guide-content .faq-item[open] summary span { transform: rotate(45deg); background: #276b66; color: #fff; }
+.faq-guide-content .faq-answer { padding: 0 .2rem .65rem; }
+.faq-guide-content .faq-answer p { margin-bottom: 0; color: #4a6264; }
+.faq-followup-panel { padding-block: 2rem; background: #e4ece5; }
+
+/* Blog becomes a magazine index with one lead story and a compact search rail. */
+.blog-index-hero { padding-block: clamp(1.8rem, 3vw, 2.7rem); }
+.blog-index-hero .container.narrow { max-width: 78rem; }
+.blog-index-hero h1 { max-width: 21ch; }
+.blog-index-topics { margin-top: .7rem; gap: .4rem; }
+.blog-index-topics span {
+  padding: .36rem .6rem;
+  border: 1px solid rgb(244 240 226 / .24);
+  border-radius: 999px;
+  background: #efe5cb;
+  color: #173f49;
+}
+.blog-index-content { padding-block: clamp(1.3rem, 2.4vw, 2.2rem); background: #f5f2e9; }
+.blog-index-content > .container { max-width: 78rem; }
+.blog-index-content .blog-search {
+  grid-template-columns: minmax(12rem, .6fr) minmax(0, 1.4fr);
+  gap: .8rem 1.2rem;
+  margin-bottom: 1.25rem;
+  padding: .8rem 1rem;
+  border: 0;
+  border-left: 4px solid #d2a552;
+  border-radius: 0 .4rem .4rem 0;
+  background: #e5ece5;
+}
+.blog-index-content .blog-search label { color: #173f49; }
+.blog-index-content .blog-search > div { gap: .55rem; }
+.blog-index-content .blog-search input { min-height: 2.8rem; border-radius: .25rem; }
+.blog-index-content .blog-search .button { min-height: 2.8rem; border-radius: .25rem; }
+.blog-index-content .article-grid { gap: 1rem; align-items: stretch; }
+.blog-index-content .article-card {
+  border: 1px solid #d5d8cc;
+  border-radius: .25rem .75rem .25rem .75rem;
+  background: #fffdf6;
+  box-shadow: 0 5px 16px rgb(27 58 60 / .06);
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease);
+}
+.blog-index-content .article-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgb(27 58 60 / .12); }
+.blog-index-content .article-image { background: #e4ece5; }
+.blog-index-content .article-image img { aspect-ratio: 1.7 / 1; }
+.blog-index-content .article-card-body { padding: 1rem; }
+.blog-index-content .article-meta { padding-bottom: .45rem; border-bottom: 1px solid #e0e1d8; }
+.blog-index-content .article-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.22rem; line-height: 1.16; }
+.blog-index-content .article-card p { font-size: .87rem; line-height: 1.55; }
+.blog-index-content .article-card .text-link { font-size: .86rem; }
+.blog-index-content .article-grid .article-card:first-child {
+  display: grid;
+  grid-column: span 2;
+  grid-template-columns: minmax(0, 1.25fr) minmax(15rem, .75fr);
+  align-items: stretch;
+}
+.blog-index-content .article-grid .article-card:first-child .article-image { min-height: 100%; }
+.blog-index-content .article-grid .article-card:first-child .article-image img {
+  height: 100%;
+  min-height: 15rem;
+  aspect-ratio: auto;
+  object-position: center top;
+}
+.blog-index-content .article-grid .article-card:first-child .article-card-body { display: flex; padding: clamp(1.1rem, 2vw, 1.7rem); flex-direction: column; align-items: flex-start; }
+.blog-index-content .article-grid .article-card:first-child h3 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
+.blog-index-content .article-grid .article-card:first-child .text-link { margin-top: auto; }
+.blog-index-content .pagination { gap: .35rem; margin-top: 1.4rem; }
+.blog-index-content .empty-state { border-radius: .25rem .75rem .25rem .75rem; background: #e5ece5; }
+
+@media (max-width: 62rem) {
+  .doctor-directory-section .doctor-card { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .blog-index-content .article-grid .article-card:first-child { grid-column: span 2; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)),
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) { column-count: 1; }
+}
+@media (max-width: 48rem) {
+  .lasik-guide-hero,
+  .cost-guide-hero,
+  .faq-guide-hero,
+  .doctor-directory-hero,
+  .blog-index-hero { padding-block: 1.45rem 1.8rem; }
+  .lasik-guide-hero h1,
+  .cost-guide-hero h1,
+  .faq-guide-hero h1,
+  .doctor-directory-hero h1,
+  .blog-index-hero h1 { font-size: clamp(2.05rem, 8vw, 2.8rem); line-height: 1.02; }
+  .lasik-guide-hero .hero-lead,
+  .cost-guide-hero .hero-lead,
+  .faq-guide-hero .hero-lead,
+  .doctor-directory-hero .hero-lead,
+  .blog-index-hero .hero-lead { font-size: .94rem; line-height: 1.55; }
+  .lasik-guide-hero .inner-hero-grid,
+  .cost-guide-hero .inner-hero-grid,
+  .faq-guide-hero .inner-hero-grid { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
+  .lasik-guide-hero .inner-hero-grid > div,
+  .cost-guide-hero .inner-hero-grid > div,
+  .faq-guide-hero .inner-hero-grid > div { grid-row: 1; }
+  .lasik-guide-hero .inner-hero-image,
+  .cost-guide-hero .inner-hero-image,
+  .faq-guide-hero .inner-hero-image { grid-row: 2; }
+  .lasik-guide-hero .inner-hero-image img,
+  .cost-guide-hero .inner-hero-image img,
+  .faq-guide-hero .inner-hero-image img { max-height: none; aspect-ratio: 16 / 10; }
+  .lasik-guide-hero .hero-actions { margin-block: .9rem .55rem; }
+  .lasik-guide-hero .guide-topic-links { gap: .35rem; }
+  .guide-topic-links a { padding: .36rem .5rem; font-size: .69rem; }
+  main:has(.lasik-guide-hero) .clinical-content { padding-block: 1rem 1.5rem; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section { padding-block: 1rem; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)),
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) { column-count: 1; }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process { column-count: 1; }
+  main:has(.lasik-guide-hero) .clinical-content .content-aside { grid-template-columns: 1fr; }
+  main:has(.lasik-guide-hero) .clinical-content .related-nav { gap: .3rem; }
+  .cost-guide-body.doc-copy-content .prose { width: min(calc(100% - 2rem), 48rem); }
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section--feature,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section--screening,
+  .cost-guide-body.doc-copy-content .prose > .doc-copy-section--caution { padding: .9rem; }
+  .cost-price-panel .table-wrap { margin-inline: -.1rem; }
+  .cost-price-panel table { min-width: 39rem; }
+  .doctor-directory-hero { padding-block: 1.35rem 2.6rem; }
+  .doctor-directory-hero .doctor-directory-copy { max-width: none; }
+  .doctor-directory-hero .doctor-directory-copy h1 { max-width: 15ch; }
+  .doctor-directory-section { margin-top: -1.1rem; padding-bottom: 1.5rem; }
+  .doctor-directory-section .doctors-grid { gap: .8rem; }
+  .doctor-directory-section .doctor-card > div { padding: .95rem; }
+  .doctor-directory-section .doctor-card h3 { font-size: 1.12rem; }
+  .doctor-directory-section .doctor-card p { margin-bottom: .5rem; font-size: .82rem; line-height: 1.5; }
+  .doctor-consultation-section { padding-block: 1.5rem; }
+  .doctor-info-card { padding: .95rem; }
+  .faq-guide-hero { padding-block: 1.25rem 1.5rem; }
+  .faq-review-section { padding-block: .75rem; }
+  .faq-search-section { padding-block: .8rem; }
+  .faq-tools { gap: .6rem; padding: .8rem; }
+  .faq-search-label input { min-height: 2.65rem; }
+  .faq-filter-list { padding-bottom: .15rem; }
+  .faq-filter-list button { min-height: 2.2rem; padding: .35rem .58rem; font-size: .76rem; }
+  .faq-guide-content { padding-block: 1.1rem 1.5rem; }
+  .faq-guide-content .faq-page { gap: 1rem; }
+  .faq-guide-content .faq-list { grid-template-columns: minmax(0, 1fr); }
+  .faq-guide-content .faq-group > h2 { font-size: 1.25rem; }
+  .faq-guide-content .faq-item summary { min-height: 3.05rem; font-size: .86rem; }
+  .faq-followup-panel { padding-block: 1.4rem; }
+  .blog-index-hero { padding-block: 1.25rem 1.45rem; }
+  .blog-index-hero .hero-lead { margin-bottom: .5rem; }
+  .blog-index-topics { gap: .3rem; }
+  .blog-index-topics span { padding: .3rem .5rem; font-size: .72rem; }
+  .blog-index-content { padding-block: .85rem 1.4rem; }
+  .blog-index-content .blog-search { grid-template-columns: 1fr; gap: .4rem; margin-bottom: .8rem; padding: .75rem; }
+  .blog-index-content .blog-search > div { flex-direction: row; }
+  .blog-index-content .article-grid { gap: .7rem; }
+  .blog-index-content .article-grid .article-card:first-child {
+    grid-column: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .blog-index-content .article-grid .article-card:first-child .article-image img { min-height: 0; aspect-ratio: 1.65 / 1; }
+  .blog-index-content .article-grid .article-card:first-child .article-card-body { padding: .85rem; }
+  .blog-index-content .article-grid .article-card:first-child h3 { font-size: 1.25rem; }
+  .blog-index-content .article-card { grid-template-columns: minmax(6.5rem, .7fr) minmax(0, 1.3fr); }
+  .blog-index-content .article-card-body { padding: .75rem; }
+  .blog-index-content .article-card h3 { font-size: 1.05rem; }
+  .blog-index-content .article-card p { font-size: .8rem; }
+}
+@media (max-width: 25rem) {
+  .doctor-directory-section .doctor-card { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); }
+  .blog-index-content .article-card { grid-template-columns: 1fr; }
+  .blog-index-content .article-image img { min-height: 0; aspect-ratio: 1.7 / 1; }
+}
+
+/* Distinct identities for the five patient destinations. */
+.inner-hero.lasik-guide-hero {
+  background: radial-gradient(circle at 92% 12%, rgb(65 126 111 / .12), transparent 24rem), #e5efea !important;
+  border-bottom: 1px solid #c9d9d1;
+}
+.inner-hero.lasik-guide-hero h1 { color: #183f49; }
+.inner-hero.lasik-guide-hero .hero-lead { color: #405d5e; }
+.inner-hero.lasik-guide-hero .eyebrow,
+.inner-hero.lasik-guide-hero .guide-topic-links > span { color: #31776e; }
+.inner-hero.lasik-guide-hero .button {
+  border-color: #276b66; background: #276b66; color: #f8f6ee;
+}
+.inner-hero.lasik-guide-hero .button-outline {
+  border-color: #7c9a90; background: transparent; color: #183f49;
+}
+.inner-hero.lasik-guide-hero .guide-topic-links a {
+  border-color: #bfd2c9; background: #f6f5ec; color: #244f50;
+}
+.inner-hero.lasik-guide-hero .inner-hero-image {
+  border-color: #f8f6ee; box-shadow: 0 18px 36px rgb(29 67 63 / .14);
+}
+body main > .inner-hero.lasik-guide-hero {
+  background: radial-gradient(circle at 92% 12%, rgb(65 126 111 / .12), transparent 24rem), #e5efea !important;
+}
+main:has(.lasik-guide-hero) .clinical-content > .container.prose {
+  width: min(calc(100% - 3rem), 78rem); max-width: 78rem; margin-inline: auto;
+}
+
+/* Cost keeps the single dark, high-contrast estimate hero. */
+.inner-hero.cost-guide-hero {
+  background: radial-gradient(ellipse at 91% 10%, rgb(210 165 82 / .17), transparent 29%), linear-gradient(118deg, #123c46, #1b5759 70%, #286861) !important;
+}
+
+/* The directory uses an open sage canvas and a subtle optical-ring motif. */
+.inner-hero.simple.doctor-directory-hero {
+  position: relative;
+  background: linear-gradient(112deg, #e5efea 0%, #f2f3e9 62%, #dce9e3 100%) !important;
+  color: #183f49;
+}
+.inner-hero.simple.doctor-directory-hero::before {
+  z-index: 0; top: 50%; right: clamp(1rem, 9vw, 9rem); bottom: auto;
+  width: clamp(17rem, 28vw, 26rem); border-color: rgb(49 119 110 / .19);
+  box-shadow: 0 0 0 2.25rem rgb(49 119 110 / .055), 0 0 0 4.5rem rgb(49 119 110 / .035), 0 0 0 6.75rem rgb(49 119 110 / .025);
+  transform: translateY(-50%);
+}
+.inner-hero.simple.doctor-directory-hero::after {
+  position: absolute;
+  top: 50%;
+  right: clamp(5rem, 14vw, 14rem);
+  width: clamp(9rem, 16vw, 14rem);
+  aspect-ratio: 1;
+  border: 1px solid rgb(49 119 110 / .18);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(49 119 110 / .24) 0 1.2rem, transparent 1.25rem 2rem, rgb(49 119 110 / .12) 2.05rem 2.1rem, transparent 2.15rem);
+  content: "";
+  transform: translateY(-50%);
+}
+.inner-hero.simple.doctor-directory-hero .doctor-directory-layout,
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy { position: relative; z-index: 1; }
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy { max-width: 64rem; }
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy h1 { max-width: 23ch; color: #183f49; }
+.inner-hero.simple.doctor-directory-hero .doctor-directory-copy .hero-lead { color: #496364; }
+.inner-hero.simple.doctor-directory-hero .eyebrow { color: #32776d; }
+.inner-hero.simple.doctor-directory-hero .button { border-color: #276b66; background: #276b66; color: #f8f6ee; }
+.doctor-directory-section { background: linear-gradient(180deg, #f7f5ec, #edf2eb 30rem); }
+
+/* FAQs switch to warm paper; search and notice compress into a short preface. */
+.inner-hero.faq-guide-hero {
+  background: linear-gradient(115deg, #f1ead9 0%, #f7f4eb 58%, #e7eee7 100%) !important;
+  border-bottom: 1px solid #ded7c4;
+}
+.inner-hero.faq-guide-hero h1 { color: #183f49; }
+.inner-hero.faq-guide-hero .hero-lead { color: #4b6260; }
+.inner-hero.faq-guide-hero .eyebrow { color: #9a7334; }
+.inner-hero.faq-guide-hero .button { border-color: #276b66; background: #276b66; color: #f8f6ee; }
+.inner-hero.faq-guide-hero .faq-hero-topics { margin-top: .65rem; gap: .3rem; }
+.inner-hero.faq-guide-hero .faq-hero-topics span {
+  padding: .3rem .55rem;
+  border-color: #d1d8c9;
+  background: #e5e9dc;
+  color: #365a55;
+}
+.inner-hero.faq-guide-hero .inner-hero-image {
+  border-color: #fffdf7; box-shadow: 0 16px 32px rgb(45 68 57 / .12);
+}
+.inner-hero.faq-guide-hero .faq-guide-image img { max-height: 18rem; }
+.inner-hero.faq-guide-hero .faq-image-note { border-left-color: #b98d46; }
+.faq-review-section { padding-block: .55rem; }
+.faq-review-section .review-box {
+  display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline;
+  gap: .25rem 1rem; padding: .65rem .9rem;
+}
+.faq-review-section .review-box p { margin: 0; }
+.faq-search-section { padding-block: .65rem; }
+.faq-tools { padding: .75rem 1rem; gap: .4rem 1rem; }
+.faq-search-label input { min-height: 2.55rem; }
+.faq-filter-list button { min-height: 2.15rem; padding: .32rem .62rem; }
+.faq-copy-content { padding-block: .65rem; }
+.faq-copy-content .prose > .doc-copy-section {
+  margin: 0;
+  padding: .75rem 0;
+  border: 0;
+  border-top: 1px solid #d8d7ca;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.faq-copy-content .prose > .doc-copy-section h2 { margin-bottom: .4rem; font-size: 1.18rem; }
+.faq-copy-content .prose > .doc-copy-section p,
+.faq-copy-content .prose > .doc-copy-section li { margin-bottom: .45rem; font-size: .84rem; line-height: 1.5; }
+.faq-copy-content .doc-copy-related { margin-top: .5rem; padding: .8rem; }
+
+/* The article index is a light reading surface, not another dark banner. */
+.inner-hero.simple.blog-index-hero {
+  background: radial-gradient(ellipse at 91% 6%, rgb(94 128 140 / .14), transparent 25rem), #e4e9e8 !important;
+  border-bottom: 1px solid #cbd6d6;
+}
+.inner-hero.simple.blog-index-hero h1 { color: #183f49; }
+.inner-hero.simple.blog-index-hero .hero-lead { color: #496364; }
+.inner-hero.simple.blog-index-hero .eyebrow { color: #31776e; }
+.inner-hero.simple.blog-index-hero .blog-index-topics span {
+  border-color: #c7d7ce; background: #f8f6ee; color: #244f50;
+}
+
+@media (max-width: 48rem) {
+  main:has(.lasik-guide-hero) .clinical-content > .container.prose {
+    width: min(calc(100% - 2rem), 78rem);
+  }
+  .inner-hero.simple.doctor-directory-hero::before { right: -8rem; width: 18rem; opacity: .7; }
+  .inner-hero.simple.doctor-directory-hero::after { display: none; }
+  .faq-review-section .review-box { display: block; padding: .55rem .75rem; }
+  .faq-review-section .review-box p { margin-top: .15rem; font-size: .8rem; line-height: 1.45; }
+  .faq-review-section .review-box strong { font-size: .86rem; }
+  .faq-copy-content { padding-block: .35rem; }
+  .faq-copy-content .prose > .doc-copy-section { padding-block: .5rem; }
+  .faq-copy-content .prose > .doc-copy-section h2 { margin-bottom: .25rem; font-size: 1.05rem; }
+  .faq-copy-content .prose > .doc-copy-section p,
+  .faq-copy-content .prose > .doc-copy-section li { margin-bottom: .3rem; font-size: .78rem; line-height: 1.45; }
+  .faq-search-section { padding-block: .45rem; }
+  .faq-tools { padding: .62rem .72rem; gap: .45rem; }
+  .faq-search-label input { min-height: 2.35rem; }
+  .faq-filter-list { gap: .28rem; flex-wrap: nowrap; overflow-x: auto; padding-bottom: .25rem; }
+  .faq-filter-list button { min-height: 2rem; padding: .28rem .5rem; }
+  .faq-guide-hero .inner-hero-image img { aspect-ratio: 16 / 9; }
+  .faq-guide-hero .inner-hero-image figcaption { margin-top: .25rem; padding: .35rem .55rem; font-size: .65rem; line-height: 1.35; }
+  .inner-hero.faq-guide-hero { padding-block: .9rem 1rem; }
+  .inner-hero.faq-guide-hero .eyebrow { margin-bottom: .5rem; }
+  .inner-hero.faq-guide-hero h1 { margin-bottom: .55rem; }
+  .inner-hero.faq-guide-hero .hero-lead { margin-bottom: .75rem; font-size: .9rem; line-height: 1.45; }
+  .inner-hero.faq-guide-hero .hero-actions { margin-top: .6rem; }
+  .inner-hero.faq-guide-hero .faq-hero-topics { margin-top: .4rem; gap: .25rem; }
+  .inner-hero.faq-guide-hero .faq-hero-topics span { padding: .24rem .42rem; font-size: .58rem; }
+  .faq-guide-hero .inner-hero-image img { aspect-ratio: 2.1 / 1; }
+}
+
+/* FAQ directory: broad reading measure, clear topic breaks, native disclosure rows. */
+.faq-guide-content .container.faq-page {
+  width: min(calc(100% - 3rem), 76rem);
+  max-width: 76rem;
+  margin-inline: auto;
+}
+.faq-guide-content .faq-page {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.25rem);
+}
+.faq-guide-content .faq-group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.faq-guide-content .faq-group > h2 {
+  position: relative;
+  margin: 0 0 .45rem;
+  padding: 0 0 .7rem .9rem;
+  border: 0;
+  border-bottom: 1px solid #d8d9ce;
+  background: transparent;
+  color: #183f49;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  line-height: 1.2;
+}
+.faq-guide-content .faq-group > h2::before {
+  position: absolute;
+  inset: .1rem auto .75rem 0;
+  width: 3px;
+  border-radius: 2px;
+  background: #b98d46;
+  content: "";
+}
+.faq-guide-content .faq-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  border: 0;
+}
+.faq-guide-content .faq-item {
+  min-width: 0;
+  overflow: visible;
+  border: 0;
+  border-bottom: 1px solid #d9ddd4;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transition: background-color 160ms ease;
+}
+.faq-guide-content .faq-item:first-child { border-top: 1px solid #d9ddd4; }
+.faq-guide-content .faq-item:hover,
+.faq-guide-content .faq-item[open] {
+  border-color: #d9ddd4;
+  background: #eef3ed;
+  box-shadow: none;
+}
+.faq-guide-content .faq-item summary {
+  min-height: 3.5rem;
+  padding: .82rem .95rem;
+  align-items: center;
+  color: #23474d;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.faq-guide-content .faq-item summary:hover { color: #236b65; }
+.faq-guide-content .faq-item summary:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 3px solid #b98d46;
+  outline-offset: -3px;
+}
+.faq-guide-content .faq-item summary span {
+  flex: 0 0 1.8rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 1px solid #c9d6ce;
+  border-radius: 50%;
+  background: #f8f6ee;
+  color: #32776d;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+.faq-guide-content .faq-item[open] summary span {
+  transform: rotate(45deg);
+  border-color: #32776d;
+  background: #32776d;
+  color: #fffdf6;
+}
+.faq-guide-content .faq-answer {
+  padding: .1rem 3.7rem 1rem .95rem;
+  border: 0;
+  color: #4b6260;
+  font-size: .98rem;
+  line-height: 1.7;
+}
+.faq-guide-content .faq-answer p {
+  max-width: 78ch;
+  margin: .1rem 0 0;
+  color: inherit;
+}
+
+@media (max-width: 48rem) {
+  .faq-guide-content .container.faq-page {
+    width: min(calc(100% - 2rem), 76rem);
+  }
+  .faq-guide-content .faq-page { gap: 1.7rem; }
+  .faq-guide-content .faq-group > h2 {
+    margin-bottom: .35rem;
+    padding: 0 0 .58rem .75rem;
+    font-size: 1.25rem;
+  }
+  .faq-guide-content .faq-item summary {
+    min-height: 3.25rem;
+    padding: .72rem .7rem;
+    font-size: .92rem;
+  }
+  .faq-guide-content .faq-item summary span {
+    flex-basis: 1.65rem;
+    width: 1.65rem;
+    height: 1.65rem;
+  }
+  .faq-guide-content .faq-answer {
+    padding: .05rem .75rem .85rem;
+    font-size: .9rem;
+    line-height: 1.65;
+  }
+}
+
+/* The introductory FAQ material is a compact guide, not another long article. */
+.faq-copy-content {
+  padding-block: clamp(1.2rem, 2.5vw, 2rem);
+  background: #fffdf8;
+}
+.faq-copy-content > .container.prose {
+  display: grid;
+  width: min(calc(100% - 3rem), 76rem);
+  max-width: 76rem;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  align-items: start;
+  gap: 1rem 1.5rem;
+}
+.faq-copy-content .prose > .doc-copy-section {
+  margin: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 0;
+  border-radius: .65rem;
+  box-shadow: none;
+}
+.faq-copy-content .prose > .doc-copy-section:first-of-type {
+  grid-column: 1;
+  border-left: 3px solid #b98d46;
+  background: #edf3ee;
+}
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(2) {
+  grid-column: 2;
+  border: 1px solid #dce4dc;
+  background: #fff;
+}
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(2) ol {
+  margin: .7rem 0 0;
+  padding-left: 1.35rem;
+}
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(2) li {
+  margin: 0;
+  padding: .58rem .2rem;
+  border-bottom: 1px solid #e6e9e2;
+}
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(2) li:last-child { border-bottom: 0; }
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(3) {
+  grid-column: 1 / -1;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  background: #173f49;
+  color: #fffdf6;
+}
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(3) h2,
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(3) p { color: #fffdf6; }
+.faq-copy-content .prose > .doc-copy-section:nth-of-type(3) .text-link {
+  border-color: #e4c37e;
+  background: #e4c37e;
+  color: #173f49;
+}
+.faq-copy-content .doc-copy-related {
+  grid-column: 1 / -1;
+  margin: .3rem 0 0;
+  padding: clamp(1rem, 2.5vw, 1.8rem);
+  border: 1px solid #d9e4dc;
+  border-radius: .65rem;
+  background: #edf3ee;
+}
+.faq-copy-content .doc-copy-related h2 { margin-bottom: .85rem; }
+.faq-copy-content .doc-copy-related ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .2rem 1.25rem;
+}
+.faq-copy-content .doc-copy-related a {
+  display: flex;
+  min-height: 3rem;
+  padding: .45rem .1rem;
+  align-items: center;
+  border: 0;
+  border-bottom: 1px solid #cedbd2;
+  border-radius: 0;
+  background: transparent;
+  color: #173f49;
+  font-size: .88rem;
+  line-height: 1.4;
+}
+.faq-copy-content .doc-copy-related a:hover { color: #287a73; }
+@media (max-width: 62rem) {
+  .faq-copy-content > .container.prose {
+    width: min(calc(100% - 2rem), 76rem);
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .faq-copy-content .prose > .doc-copy-section:first-of-type,
+  .faq-copy-content .prose > .doc-copy-section:nth-of-type(2),
+  .faq-copy-content .prose > .doc-copy-section:nth-of-type(3) { grid-column: 1; }
+  .faq-copy-content .doc-copy-related { grid-column: 1; }
+  .faq-copy-content .doc-copy-related ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 48rem) {
+  .faq-copy-content > .container.prose { gap: .7rem; }
+  .faq-copy-content .prose > .doc-copy-section,
+  .faq-copy-content .doc-copy-related { padding: .9rem; }
+  .faq-copy-content .doc-copy-related ul { grid-template-columns: minmax(0, 1fr); }
+  .faq-copy-content .doc-copy-related a { min-height: 2.7rem; font-size: .84rem; }
+}
+
+/* LASIK guide chapters: use the wide editorial canvas instead of leaving a
+   narrow text measure stranded at the left of the article. */
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section {
+  display: grid;
+  grid-template-columns: minmax(13rem, .72fr) minmax(0, 1.28fr);
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: start;
+  padding: clamp(1.5rem, 3vw, 2.35rem) clamp(.2rem, 1vw, .8rem);
+  border-bottom: 1px solid #d7d7cc;
+  column-count: initial;
+  column-rule: 0;
+  overflow-wrap: anywhere;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child {
+  grid-column: 1;
+  margin: .15rem 0 0;
+  padding-right: .5rem;
+  align-self: start;
+  font-size: clamp(1.6rem, 2.7vw, 2.25rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > :not(h2:first-child) {
+  grid-column: 2;
+  min-width: 0;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p {
+  max-width: 68ch;
+  margin: 0 0 .8rem;
+  line-height: 1.72;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p:last-child { margin-bottom: 0; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h3 {
+  margin: .25rem 0 .55rem;
+  color: #183f49;
+  font-size: 1.08rem;
+  line-height: 1.3;
+}
+
+/* Longer chapters return to a full reading measure; paragraph copy can use
+   the whole editorial canvas without being forced into newspaper columns. */
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ol),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ul),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> .table-wrap) {
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 0;
+  padding-inline: clamp(.2rem, 1vw, .8rem);
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > h2:first-child,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ol) > h2:first-child,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ul) > h2:first-child,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> .table-wrap) > h2:first-child {
+  grid-column: 1;
+  margin-bottom: 1rem;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > :not(h2:first-child),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ol) > :not(h2:first-child),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ul) > :not(h2:first-child),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> .table-wrap) > :not(h2:first-child) {
+  grid-column: 1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.5rem, 4vw, 3.25rem);
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > h2:first-child {
+  grid-column: 1 / -1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > :not(h2:first-child) {
+  grid-column: auto;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > ol,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > ul,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > .table-wrap {
+  grid-column: 1 / -1;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > p,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ol) > p,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> ul) > p,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> .table-wrap) > p {
+  max-width: 78ch;
+}
+
+/* Category-specific structures retain the existing clinic palette while
+   keeping each kind of guidance visually recognizable. */
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--screening {
+  margin-block: .35rem;
+  padding: clamp(1.25rem, 2.5vw, 1.8rem);
+  border: 1px solid #d4e1d7;
+  border-left: 4px solid #4c8e81;
+  border-radius: .15rem .8rem .15rem .8rem;
+  background: #e8f0e9;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--caution {
+  margin-block: .35rem;
+  padding: clamp(1.25rem, 2.5vw, 1.8rem);
+  border: 1px solid #e4d8bb;
+  border-left: 4px solid #bd9149;
+  border-radius: .8rem .15rem .8rem .15rem;
+  background: #f3eddf;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process {
+  margin-block: .55rem;
+  padding: clamp(1.4rem, 3vw, 2.15rem);
+  border: 0;
+  border-top: 3px solid #bd9149;
+  border-radius: .15rem .75rem .15rem .75rem;
+  background: #214d54;
+  color: #edf2e9;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > h2:first-child {
+  color: #fff9e9;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > :not(h2:first-child) { color: #e4eee7; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > h3 { color: #fff9e9; }
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--cost {
+  margin-block: .55rem;
+  padding: clamp(1.35rem, 2.8vw, 2rem);
+  border: 1px solid #d3d8cc;
+  border-top: 3px solid #bd9149;
+  border-radius: .25rem;
+  background: #ecefe6;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--questions {
+  border-bottom: 0;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--questions li {
+  padding: .65rem .15rem;
+  border-bottom: 1px solid #d7d7cc;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison {
+  margin-block: .55rem;
+  padding: clamp(1.25rem, 2.5vw, 1.8rem);
+  border: 0;
+  border-top: 3px solid #4c8e81;
+  background: #e5eee7;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section ol,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section ul {
+  margin-block: .25rem .8rem;
+  padding-left: 1.35rem;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section li {
+  padding: .2rem 0;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose .table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Short process and comparison chapters share the wide canvas instead of
+   leaving their heading and link stranded at one edge. */
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison {
+  display: grid;
+  grid-template-columns: minmax(13rem, .72fr) minmax(0, 1.28fr);
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+  column-count: initial;
+  align-items: start;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > h2:first-child,
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison > h2:first-child {
+  grid-column: 1;
+  margin-bottom: 0;
+}
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process > :not(h2:first-child),
+main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison > :not(h2:first-child) {
+  grid-column: 2;
+}
+
+@media (max-width: 48rem) {
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+    padding: 1.25rem 0;
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > :not(h2:first-child) {
+    grid-column: 1;
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section > h2:first-child {
+    margin: 0;
+    padding: 0;
+    font-size: clamp(1.45rem, 7vw, 1.8rem);
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > h2:first-child,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section:has(> p:nth-of-type(3)) > :not(h2:first-child) {
+    grid-column: 1;
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--screening,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--caution,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--process,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--cost,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section--comparison {
+    padding: 1rem;
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section p,
+  main:has(.lasik-guide-hero) .doc-copy-content .prose > .doc-copy-section li {
+    font-size: .93rem;
+    line-height: 1.68;
+  }
+  main:has(.lasik-guide-hero) .doc-copy-content .prose table {
+    min-width: 34rem;
+  }
+  main:has(.lasik-guide-hero) .clinical-content .content-aside {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

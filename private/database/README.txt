@@ -1,0 +1,1 @@
+For a new, empty Hostinger database, import hostinger-fresh-db.sql exactly once. For an existing database of this same application, back it up and use hostinger-existing-db.sql. Never import both files.

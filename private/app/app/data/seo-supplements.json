@@ -1,0 +1,2254 @@
+{
+  "version": 1,
+  "source": "Original page-specific educational additions informed by FDA and AAO patient guidance; no clinic credentials, prices, equipment, or patient stories are inferred.",
+  "pages": {
+    "lasik-types": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to compare recommendations without choosing by label"
+      },
+      {
+        "type": "paragraph",
+        "text": "Procedure names can sound like a ranking, but they describe different approaches rather than a universal order from basic to best. A short name on a brochure does not tell you whether the treatment fits your corneal shape, prescription, tear film, age, occupation or eye health. Ask the surgeon to connect the recommendation to your examination findings. If the explanation relies only on price, popularity or a promise of faster recovery, ask for a more specific clinical reason."
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful comparison is personal: which options are medically reasonable for your eyes, which findings support or rule out each one, what trade-offs matter for your daily life, and what would happen if you chose glasses or contact lenses instead. The answer may be that more testing is needed, that another procedure deserves discussion, or that surgery should wait. Those are valid outcomes of a careful consultation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions to bring to the appointment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Write down the names of the procedures discussed and ask what each one changes in the eye. Ask whether the procedure treats the cornea or uses an implanted lens, what part of your prescription it is intended to address, and what limitations remain. Ask whether the clinic currently offers the exact procedure and platform described; availability is a separate question from whether a procedure exists in general."
+      },
+      {
+        "type": "paragraph",
+        "text": "Request a plain-language explanation of the expected recovery plan, follow-up schedule, possible need for glasses, and risks relevant to your measurements. If two surgeons recommend different options, ask what assumptions or measurements differ and whether the scans can be reviewed together. You can take time to consider the information, ask for written details, or seek another qualified ophthalmic opinion. A decision made after understanding alternatives is more useful than trying to select a procedure from a comparison table alone."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Do not rank procedures by marketing shorthand"
+      },
+      {
+        "type": "paragraph",
+        "text": "Labels such as bladeless, customised, keyhole or implantable describe only part of a treatment conversation. Ask what anatomy the procedure changes, what measurements guide it, what other options were considered and what limitations may remain. Ask whether the clinic currently provides the exact platform named and who would perform the procedure. A familiar brand name does not establish local availability or suitability for your eyes."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the recommendation depends on a particular corneal pattern or prescription, ask to see the result and hear the explanation in plain language. A comparison chart is a starting point for questions; it cannot interpret scans, determine risks or choose between procedures for you."
+      }
+    ],
+    "femto-lasik": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to clarify about the laser-created flap"
+      },
+      {
+        "type": "paragraph",
+        "text": "The word bladeless describes how the flap is created; it does not mean that no tissue is changed or that the procedure is risk-free. Ask the surgeon to explain each step, what the flap is for, how the rest of the correction is planned, and what findings from your corneal mapping and thickness assessment support this approach. The exact platform and settings are clinic-specific. A page cannot establish which device is currently installed or which settings will be used for an individual patient."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what the surgeon would recommend if your corneal measurements do not support a flap-based procedure. A responsible consultation should include alternatives, including delaying treatment or continuing with glasses or contact lenses, not only a description of the preferred technique. If an alternative is mentioned, ask why it may fit your eye better and what additional tests or follow-up it would require."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Comparing a recommendation with your own priorities"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before comparing Femto-LASIK with another procedure, identify what matters most to you: avoiding a flap, addressing a particular corneal pattern, returning to a specific activity, managing dry-eye concerns, or understanding the total cost. Then ask the clinician which of those preferences can be accommodated safely and which cannot. A preference is important, but it does not replace suitability testing."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring recent prescriptions, previous corneal scans if available, a list of eye drops and medications, and a short summary of relevant eye or general health history. Tell the surgeon about contact lens use and any symptoms such as dryness, irritation, glare or fluctuating vision. These details help the team decide whether measurements need to be repeated or the plan should change. Do not stop a prescribed medication or change eye care on the basis of website information; ask the treating team for instructions."
+      },
+      {
+        "type": "external_link",
+        "text": "Questions about recovery and follow-up",
+        "url": "Ask for written aftercare instructions specific to the procedure and the clinic. Confirm when the first review is scheduled, whom to contact if a symptom concerns you, and which activities should wait for the surgeon's clearance. The timeline can vary between people and between procedures; a general recovery estimate is not an individual clearance to drive, work, swim or exercise.\n\nAsk what vision changes are expected during early healing, what symptoms should prompt a call, and how the team will assess healing at follow-up. Confirm whether the quoted package includes scheduled reviews and medicines, and request a written list of exclusions. If the plan changes after testing, ask how that affects the fee and whether you can take time to reconsider before proceeding.\n\nFor general background, read the American Academy of Ophthalmology guide to LASIK and the FDA's information on what to expect before, during and after refractive surgery. Neither source can determine your individual suitability; use them to prepare questions for an ophthalmologist."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: What to expect before, during, and after surgery",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-should-i-expect-during-and-after-surgery"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understanding a technique description"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon to separate the steps that are standard for the procedure from the choices made for your eyes. Which measurements determine the planned correction? Which parts of the plan depend on the surgeon's judgment? What would change if your cornea is thinner than expected or the map is irregular? A clear answer should help you understand why this method is being discussed, not merely repeat a product name."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a clinic describes the technique as more precise or more comfortable, ask what evidence supports that statement and whether it applies to your particular findings. Ask what uncertainty remains and whether the team can show you a patient-information source for the exact platform. You can ask the surgeon to explain the procedure without marketing terms and to compare it with a reasonable non-surgical option."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Consent and practical planning"
+      },
+      {
+        "type": "paragraph",
+        "text": "Consent should describe the procedure, expected benefit, alternatives, material risks, aftercare and who is responsible for follow-up. Ask for the information before the day of treatment so you have time to read it. Confirm who will answer questions if the surgeon is unavailable and where to seek help outside clinic hours. If you have a health condition, take medicines or use eye drops, ask whether the team needs more information before measurements or treatment."
+      },
+      {
+        "type": "paragraph",
+        "text": "The FDA advises patients to discuss expectations with their doctor and notes that preparation and recovery vary. Use its patient guide as a checklist, then confirm the details that apply to you with the surgeon who examines your eyes."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Make a written question list"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before the consultation ends, ask the surgeon to summarize the recommendation, the main alternative and the reason for preferring one. Write down unfamiliar terms and ask for definitions. If a device name, price or credential is not verified on the website, request the clinic's current information rather than assuming. You can take the summary home and decide after reviewing the consent material."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Review the consent information before scheduling"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the clinic for patient information specific to the laser and procedure being discussed. Read the possible benefits, limitations, risks and alternatives before the day of treatment. Ask what would happen if the surgeon finds a concern during final checks, whether the plan could change, and whether you can reconsider without pressure. Confirm the written follow-up and after-hours contact plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a device or surgeon credential is important to your decision, ask for current verified details. A brochure or page title is not proof of the specific equipment installed or the person's current qualifications. The clinic should supply the information directly."
+      }
+    ],
+    "contoura-vision": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Reading a topography-guided recommendation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A corneal map is one part of a full eye assessment, not a standalone verdict. Ask the surgeon to show you which features of the map matter, whether the measurements are repeatable, and how they relate to your spectacle prescription and symptoms. If the plan uses topography-guided treatment, ask what is being customised and what the treatment cannot change. Avoid relying on a single promotional number or device name as proof that the procedure is appropriate for every eye."
+      },
+      {
+        "type": "paragraph",
+        "text": "A map may prompt a different conversation if it shows an irregular pattern, a measurement that needs repeating, or a reason to consider another approach. The page cannot interpret a scan and the same pattern may have different implications depending on thickness, stability, tear film and other findings. Ask for the result in plain language and for the written plan to name any uncertainty that remains."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to compare before deciding"
+      },
+      {
+        "type": "paragraph",
+        "text": "When comparing Contoura Vision with Femto-LASIK, SMILE or another option, separate the planning method from the way the procedure is performed. Ask whether a flap is involved, which diagnostic measurements guide treatment, which prescription range and eye conditions are within the surgeon's assessed scope, and what alternatives remain. These questions are more useful than treating procedure names as interchangeable or assuming a newer label is automatically better."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether the clinic currently provides the exact platform described and whether the quoted price is a clinic tariff or a general estimate. Confirm the price for one or both eyes, which tests and follow-up visits are included, and what happens if the final measurements lead to another recommendation. Get the details in writing. This page's price references are not an individual quote, and the source document marks some package terms for confirmation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Night-vision concerns and realistic expectations"
+      },
+      {
+        "type": "paragraph",
+        "text": "If glare, halos or difficulty seeing at night are part of your concern, describe when they occur and whether they are new, persistent or associated with contact lens wear. Ask the clinician whether the symptoms could relate to the prescription, ocular surface, pupil measurement or another eye condition, and whether any test is needed before discussing surgery. A procedure name cannot guarantee a particular night-vision result. The intended correction and the possible trade-offs should be discussed for your own eyes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what result the surgeon considers realistic, whether glasses may still be useful for some tasks, and how age-related near-vision changes could affect you later. If you expect complete freedom from glasses in every situation, say so; the clinician can explain what is and is not a reasonable expectation. You do not need to decide at the first appointment. Keep the scan report and written explanation so you can review them or seek another qualified opinion."
+      },
+      {
+        "type": "external_link",
+        "text": "A practical consultation checklist",
+        "url": "Before the visit, note your current prescription, contact lens type and how often you use lenses. Bring earlier prescriptions or scans if available. During the appointment, ask what the topography shows, whether the scan needs to be repeated, why the procedure is being recommended, what alternatives are reasonable, and which findings could rule it out. Ask how the proposed treatment addresses your specific prescription rather than only the procedure name.\n\nBefore booking surgery, confirm the platform and service availability, package inclusions, the billing unit, cancellation terms, expected follow-up, aftercare contact and how urgent symptoms are handled. If a field is marked Confirm on this site, it means the clinic has not supplied that detail here; it is not evidence that the detail has been verified.\n\nFor general patient information, consult the AAO LASIK guide and FDA pre- and post-surgery guidance. They describe general considerations, not the exact Contoura equipment or tariff at Sentra."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: What to expect before, during, and after surgery",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-should-i-expect-during-and-after-surgery"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about a scan report"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for a copy of the topography or tomography report and request that the clinician point out the measurements used in the recommendation. Ask whether the report describes the front surface only or additional surfaces, whether the eye was suitable for measurement that day, and whether the result is consistent with earlier records. Do not try to diagnose yourself from color bands on a map; the scale and context matter."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the clinician recommends repeating a scan, ask what could affect the measurement and whether you should follow any preparation instructions. If the map differs between eyes, ask whether that changes the plan for each eye separately. The correct answer may be different for the right and left eye. A general statement about topography-guided treatment cannot explain an individual pattern without the full examination."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "When the recommendation is not to proceed"
+      },
+      {
+        "type": "paragraph",
+        "text": "A recommendation to wait, repeat testing or avoid corneal surgery can be an important safety decision. Ask what finding led to it, whether the concern is expected to change, and what monitoring or alternative correction is appropriate. Ask whether you can still use glasses or contact lenses and whether any separate eye condition needs attention first. Do not treat an online eligibility checker or a single scan as permission to proceed."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want another opinion, request copies of the scans and bring them to a qualified ophthalmologist. Ask the second clinician to review the original data rather than relying only on a summary. If the recommendations differ, discuss which measurements or interpretation led to the difference. The clinic should confirm its exact device and treatment availability; the word Contoura on a page does not independently verify a currently installed platform."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A personalised plan still has limits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Customised planning does not mean that every irregularity can or should be treated. Ask which part of the measured pattern the surgeon intends to address and what parts are outside the treatment goal. Ask whether the plan has a safety margin and what alternative would be considered if the measurements do not support the proposed correction. The surgeon should describe uncertainty and explain how follow-up will check the result."
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not use a single device specification or number of mapped points as a measure of likely visual quality. The source marks the point-count claim for confirmation, so this page does not repeat it as fact. Ask the clinic to verify the exact model and explain how its measurements are used in your plan."
+      }
+    ],
+    "smile-eye-surgery": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about the procedure and local availability"
+      },
+      {
+        "type": "paragraph",
+        "text": "SMILE is a named procedure, but the label alone does not confirm which platform a clinic uses or whether the service is currently available at that clinic. Ask for the precise procedure and device name, who will perform it, which prescriptions and corneal findings are within the surgeon's assessed range, and whether the clinic has a written patient information booklet for that platform. Local service availability and individual suitability are separate questions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon to explain how the procedure differs from LASIK and from other lenticule procedures without relying on shorthand such as keyhole or flapless. Find out which parts of the cornea are changed, what testing is required first, and what alternatives would be considered if the map or other examination findings do not support SMILE. A comparison article cannot determine which procedure is appropriate for you."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Dry-eye questions need an individual assessment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some people ask about SMILE because they are concerned about dry eye. That concern should lead to an examination and a discussion, not a guarantee that one procedure will prevent symptoms. Tell the clinician about dryness, burning, contact lens discomfort, frequent use of lubricating drops, screen-related symptoms and any previous treatment. Ask whether the tear film or eyelid surface needs assessment or care before a refractive decision is made."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask how the surgeon compares the likely benefits and limitations of each option for your particular eyes. If you already have dry eye, ask whether treatment or a period of observation is appropriate before final measurements. Do not start, stop or borrow eye drops based on a comparison page; the product and plan should come from the treating clinician. If dry-eye symptoms worsen after a procedure, contact the clinical team rather than relying on an online checklist."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recovery planning without assuming a fixed timeline"
+      },
+      {
+        "type": "paragraph",
+        "text": "A general estimate for returning to screens or routine activities is not a clearance for a specific patient. Before choosing a date, ask when the first review takes place, what the clinic expects you to do immediately afterward, and which restrictions apply to work, driving, exercise, swimming and contact sports. Request written instructions for the exact procedure and the clinic's urgent contact method. If you need to travel, arrange help for the day of surgery and allow flexibility in case a follow-up or repeat measurement is advised."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what vision fluctuation may occur during recovery, how the team will check healing, and what changes should prompt a same-day call. Do not compare your day-by-day progress with another patient's story; healing and the details of each person's eyes are different. If instructions from a website conflict with the treating surgeon's plan, follow the clinician who examined you and clarify the difference directly."
+      },
+      {
+        "type": "external_link",
+        "text": "Compare costs and practical details",
+        "url": "Request a written estimate that states whether it covers one eye or both, the evaluation, diagnostic testing, procedure, medicines and scheduled reviews. Ask whether there are separate charges if the recommended procedure changes after testing, and how any later enhancement or additional care is handled. Confirm payment and financing options directly; no page can establish that a particular bank, card or insurance plan will approve a payment.\n\nBefore deciding, make sure you know the exact service being quoted and that it is currently offered at the clinic. Compare the complete scope of the written estimates rather than headline prices. If the service is not available or does not fit your examination, ask what alternatives the surgeon recommends and whether continuing with glasses or contact lenses is reasonable.\n\nFor broader background, the AAO LASIK guide and FDA refractive-surgery information explain why a clinician's evaluation and discussion of alternatives matter. They do not verify Sentra's SMILE platform or availability."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK and refractive surgery risks",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to assess a clinic's explanation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful explanation names the procedure and device, identifies the clinician responsible, explains the tests used for selection, and describes alternatives and follow-up. Ask whether the person discussing the procedure will also perform it and whom you will see at the postoperative review. If the answer is unclear, ask for the information in writing. Do not infer training, experience or patient volume from a brand logo or a treatment name; request the clinic's verified details."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether there are circumstances in which the surgeon would switch to another option or cancel treatment after reviewing the final measurements. Find out whether there is a charge if that happens and whether you can postpone while considering a different recommendation. A careful plan should leave room for the results of testing rather than making a procedure commitment before the evaluation is complete."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions for people with demanding visual routines"
+      },
+      {
+        "type": "paragraph",
+        "text": "If your work involves night driving, prolonged screen use, precise close work, outdoor exposure or contact sports, describe the routine in practical terms. Ask what visual demands the clinician thinks are relevant and what restrictions apply during recovery. Ask whether a test, protective equipment or a different timeline should be considered. A procedure cannot be selected only around a preferred recovery date if the examination does not support it."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you depend on glasses for reading or another task, discuss that separately from distance vision. Ask what needs the planned correction is intended to address and whether age-related changes may create new needs later. Do not assume that one procedure will eliminate every pair of glasses for every task. The plan should be based on the vision goals you share and what the eye examination can reasonably support."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Confirm the scope of a quote"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before comparing a SMILE quote with another procedure, ask whether the total includes pre-operative imaging, the procedure for each eye, medicines, scheduled reviews and any separate facility fee. Ask whether the amount changes if the surgeon recommends treating one eye at a time or postponing the second eye. Request the estimate with the procedure name and date, and confirm how long it remains valid. These are billing questions for the clinic; an online price range cannot resolve them."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Think through the full care pathway"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what preparation is required, how the procedure day is organised, when the first review happens, and which activities need clearance. Confirm whom to call if you have a question after leaving the clinic. These details can affect work and travel planning as much as a general estimate of visual recovery. Ask whether you need someone with you and what instructions apply to your own treatment."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a service is described as available at a clinic, confirm that it is currently offered and that the exact platform is suitable for your case. The general SMILE information on this page is educational; it is not proof of a local service, a particular device or an individual recommendation."
+      }
+    ],
+    "icl-surgery": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions to ask before considering an implanted lens"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon to explain why an implanted lens is being discussed instead of a corneal procedure, glasses or contact lenses. Request the specific findings that matter for your eye and ask which additional measurements are needed before a decision. A high prescription or a thin-cornea concern alone is not enough for an online page to recommend ICL; the clinician must assess the whole eye and discuss the limits of each option."
+      },
+      {
+        "type": "paragraph",
+        "text": "Confirm the exact lens type, whether it is intended to address your prescription, what procedure is involved, who performs it, and what follow-up is planned. Ask what risks and potential complications apply, what symptoms should prompt contact, and what care is required over time. The term reversible should not be understood as meaning that implantation or removal is trivial, risk-free or suitable for everyone. Discuss what could happen if the lens needs repositioning, removal or another intervention, and ask the surgeon to explain those possibilities in the context of your measurements."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understanding the consultation and written plan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before the consultation, bring your current and previous prescriptions, contact lens details, medication list and any prior eye-surgery or examination records. Tell the clinician about eye conditions, injuries, previous treatment, family history relevant to your eyes, and symptoms that affect day-to-day vision. Ask whether the examination includes measurements needed for the proposed lens and whether any result should be repeated."
+      },
+      {
+        "type": "paragraph",
+        "text": "After the visit, request a written summary of the recommendation, its alternatives, the tests that support it, and any question that remains unresolved. Make sure the plan identifies which details are clinic-specific and which are general education. A quoted range is not a final price: ask for the billing unit, whether the fee is per eye or for both eyes, which tests and reviews are included, and what charges may arise if the plan changes. Do not assume insurance or EMI coverage without written confirmation from the relevant provider."
+      },
+      {
+        "type": "external_link",
+        "text": "Follow-up is part of the decision",
+        "url": "Ask how often the surgeon expects to review you, which measurements or examinations will be repeated, and how long follow-up is planned. Confirm the clinic's contact route for questions and urgent symptoms before you leave. If you live outside Mumbai or have work or travel constraints, discuss how those affect the visit schedule before booking rather than assuming that a single appointment is enough.\n\nAsk what symptoms after the procedure need prompt assessment and what routine changes can wait for a scheduled review. Do not alter medication or eye-drop instructions on your own. If you receive conflicting advice from different sources, bring the written plan back to the treating ophthalmologist and ask them to clarify it.\n\nThe U.S. FDA's EVO ICL patient booklet and the AAO's patient materials describe general questions and risks. They do not establish that a specific lens, service or tariff is currently offered by Sentra; confirm those details with the clinic."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: EVO ICL patient information booklet",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030016S035D.pdf"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK and refractive surgery",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understand what follow-up can involve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before consenting, ask what the follow-up plan checks and whether future examinations are recommended after the initial recovery period. Ask which clinician will conduct those visits, how often they are planned, and whether the clinic can provide a copy of the findings. If you move or travel, ask how to obtain your records and what information another eye doctor would need. Follow-up should be discussed as part of the decision, not only after a procedure is booked."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon what symptoms should prompt immediate contact and whether a routine visit is appropriate for less urgent concerns. Confirm the clinic's after-hours pathway. Do not rely on a general ICL article to decide whether a particular symptom is urgent; use the instructions provided by the team that examined and treated you."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare options without assuming reversibility"
+      },
+      {
+        "type": "paragraph",
+        "text": "An implanted lens may be discussed as an alternative to reshaping the cornea, but that distinction does not make it suitable for every patient. Ask how the procedure affects the eye, what structures are involved and what checks are used to plan the lens. Ask about potential complications, monitoring and the circumstances in which a lens might need adjustment or removal. Any discussion of removal should include the risks and practical steps; reversibility is not the same as a simple undo button."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether the recommendation is based on a stable prescription, measurements of the eye and a review of its health. If you have had prior surgery or injury, make sure the clinician knows. Ask what alternatives remain if the measurements are outside the range the surgeon considers appropriate. The U.S. FDA booklet for a particular lens model is a useful source for questions, but it does not prove that Sentra offers that model or that you qualify for it."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep the device discussion specific"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for the exact lens model being considered and whether the FDA patient booklet or other regulator-issued information is available for that model. Read the limits and risks in the relevant booklet, and ask the surgeon to explain differences between the booklet's patient group and your own examination. Do not assume that approval for one lens or prescription applies to every model, country or patient. Confirm local availability and regulatory details with the treating clinician."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Discuss long-term questions before deciding"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what future check-ups the surgeon recommends, what they will assess, and how you can obtain copies of reports if you move or change clinics. Ask whom to contact if you notice a change in vision and whether a concern needs urgent review. The plan should explain how the lens will be monitored and what options exist if the result is not as expected."
+      },
+      {
+        "type": "paragraph",
+        "text": "The exact lens model and local service availability are marked Confirm. Do not assume that a named product in a general patient booklet is the one used by Sentra. Ask the surgeon for the model, its official patient information and the reason it is being considered for your examination."
+      }
+    ],
+    "keratoconus-c3r-treatment": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to ask about monitoring and progression"
+      },
+      {
+        "type": "paragraph",
+        "text": "A diagnosis and treatment plan depend on examination findings over time, not on a single symptom or online description. Ask the cornea specialist which scan findings support the diagnosis, whether previous measurements can be compared, and what change would count as progression in your case. If you have older topography or tomography reports, bring them; if not, ask whether the clinic can provide copies of new measurements for future comparison."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask how often the clinician recommends monitoring and what symptoms should lead you to seek assessment sooner. Do not assume that a change in spectacle power by itself confirms keratoconus or proves that the condition is progressing. Likewise, a period without noticeable change does not replace the clinician's planned follow-up. The goal of this conversation is to understand your own record and next step, not to decide treatment from a symptom list."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cross-linking and vision correction answer different questions"
+      },
+      {
+        "type": "paragraph",
+        "text": "The AAO describes corneal cross-linking as a procedure intended to strengthen corneal collagen in certain weakened or warped corneas. In a keratoconus discussion, ask whether cross-linking is being proposed to address progression, what findings support that choice, and what outcomes it is meant to target. It is not the same question as how to correct refractive blur, and it should not be presented as a promise of spectacle independence."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what vision correction may still be needed after disease management, including glasses, contact lenses or other options discussed by the clinician. If a combined or staged plan is proposed, request an explanation of why that sequence is recommended and what would prompt a change. The answer may depend on the measured shape, thickness, stability, visual needs and other eye findings. No website comparison can substitute for a cornea specialist's review of the scans."
+      },
+      {
+        "type": "external_link",
+        "text": "Planning a useful follow-up conversation",
+        "url": "Bring your current glasses or contact lens prescription, previous scans, a list of eye drops and a brief note about how your vision has changed. Mention eye rubbing, irritation or allergy symptoms so the clinician can discuss them in context. Ask for a copy of the measurement report and for the next review interval to be written down. If a child or teenager is being assessed, ask who should coordinate follow-up and how the family can keep records from different visits together.\n\nBefore leaving, repeat back the plan in your own words: what is being monitored, what treatment is being considered, what is not yet decided, and whom to contact if a symptom changes. Ask the clinic to clarify any abbreviation or technical term in the report. If a procedure is not advised now, ask what finding would need to change before the question is revisited; do not treat a temporary decision as either a guarantee of future eligibility or a permanent exclusion without the clinician's explanation.\n\nFor general background, see the AAO patient guide to corneal cross-linking and its information on keratoconus. These sources explain general concepts, not an individual diagnosis or treatment recommendation."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: Corneal cross-linking",
+        "url": "https://www.aao.org/eye-health/treatments/corneal-cross-linking-2"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: Diagnosis and management of keratoconus",
+        "url": "https://www.aao.org/eyenet/article/diagnosis-and-management-of-keratoconus"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about treatment goals"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the specialist to state the goal of each part of the plan. If cross-linking is proposed, ask whether the aim is to stabilize a progressive corneal condition and what evidence in your scans supports that goal. Ask what outcome is not being promised, including whether glasses or contact lenses may still be needed. If another treatment is discussed for vision, ask how it relates to the corneal condition and whether the procedures should be staged."
+      },
+      {
+        "type": "paragraph",
+        "text": "The AAO describes cross-linking as a way to strengthen corneal collagen in certain cases. That general description does not determine timing, protocol or suitability for an individual. Ask which technique is proposed, what preparation and follow-up it involves, and what risks or limitations apply. Confirm the exact procedure and clinic availability rather than inferring them from the abbreviation C3R or CXL."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep a measurement record"
+      },
+      {
+        "type": "paragraph",
+        "text": "A simple record can make future visits more useful. Keep the date of each scan, the clinic that performed it, the report, the prescription and any clinician's summary. Ask whether measurements are directly comparable if they were collected on different devices or under different conditions. Do not compare colored scan images yourself without confirming that the scale and orientation match."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a family member has keratoconus or another corneal condition, mention it and ask whether it changes the clinician's approach to monitoring. If you are unsure whether a symptom is related, describe it without trying to label it. The specialist can decide what information matters. A record of change over time may help inform a follow-up discussion, but the clinician must interpret it alongside the examination."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to prepare for a cornea review"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring all previous prescriptions, corneal maps and treatment records. If scans were taken at different clinics, tell the specialist where and when they were performed. Ask whether the measurements can be compared directly or whether a new baseline is needed. Describe changes in vision, discomfort or contact lens tolerance and when they began."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what the next appointment will decide and what you should do in the meantime. If the plan is monitoring, confirm the interval and what change should prompt earlier review. If a procedure is proposed, ask about preparation, risks, recovery and follow-up. This record-based discussion is more useful than trying to infer progression from symptoms alone."
+      }
+    ],
+    "specs-removal-surgery": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Start with the vision problem, not the procedure name"
+      },
+      {
+        "type": "paragraph",
+        "text": "People use the phrase specs removal for several different procedures, but the first question is what is causing the prescription and what options are reasonable for that eye. Ask whether your prescription is stable, whether the cornea is healthy and adequately measured, and whether the lens, retina or ocular surface affects the choice. A comparison table can help you prepare; it cannot tell you which option fits."
+      },
+      {
+        "type": "paragraph",
+        "text": "A clinician may discuss laser treatment, an implanted lens, continued glasses or contact lenses, or waiting for more information. Ask what each option would change, what it would not change, and what limitations might remain. If the recommendation is to avoid surgery, ask for the specific reason and whether it is temporary, permanent or needs follow-up. That explanation is more useful than assuming that every prescription has a surgical solution."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions that make a comparison personal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon to review the prescription, corneal map, thickness measurements, tear-film assessment and other findings that are relevant to your case. Ask which of these are normal, which are borderline, and which would rule out a particular procedure. If the plan involves an implanted lens, ask which eye measurements determine whether that approach is suitable. If the plan involves laser treatment, ask what the surgeon expects to change in the cornea and what alternatives remain."
+      },
+      {
+        "type": "paragraph",
+        "text": "Discuss your age and near-vision needs openly. Distance correction does not stop natural changes in the eye over time, and a person who reads or drives for work may have priorities different from someone else. Ask how each option relates to your everyday tasks and what glasses may still be useful for. Do not expect an online page to predict the exact prescription you will have later or promise that no glasses will ever be needed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare more than the initial price"
+      },
+      {
+        "type": "paragraph",
+        "text": "A fair comparison includes what happens before and after treatment. Ask whether the estimate is for one eye or both, whether diagnostic tests, medicines and planned follow-up are included, and how long the estimate is valid. Confirm what happens if the clinician recommends another procedure after reviewing the measurements. Ask whether there may be separate charges for additional tests or later care. Get the answer in writing."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider time away from work, travel for follow-up and the support you may need on the day of treatment. These are personal planning questions, not hidden claims about a particular clinic package. Do not rely on a headline discount, online calculator or another person's bill as your exact cost. Financing, insurance and payment approvals should be confirmed by the provider or insurer for your own plan."
+      },
+      {
+        "type": "external_link",
+        "text": "A decision checklist",
+        "url": "Before you consent, make sure you can explain in your own words why a procedure is being proposed, what findings support it, what alternatives exist, what the risks are, and what follow-up will involve. Ask what would make the surgeon change their recommendation. If a question is unanswered, request clarification rather than guessing from an advertisement or a social-media post. You may take time to compare written explanations or seek another qualified ophthalmic opinion.\n\nBring your prescription and prior eye records, and tell the clinician about contact lenses, past procedures, eye conditions and medications. Confirm who to contact after the visit and which symptoms require prompt assessment. A choice to continue with glasses or contact lenses is also a decision; it does not mean you have failed to find a surgical option.\n\nThe AAO and FDA patient guides explain general refractive-surgery questions, risks and expectations. Use them as a starting point for your appointment, not as a personalised recommendation."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK risks and choosing a doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Include daily vision needs in the plan"
+      },
+      {
+        "type": "paragraph",
+        "text": "A person's goals may include driving, reading, screens, sports, work safety or reduced dependence on contact lenses. Tell the clinician which tasks matter most and whether your current correction works well for them. Ask whether the proposed procedure is intended to improve distance vision, near vision or a defined range, and what limitations could remain. Do not let a broad phrase such as specs removal replace a precise conversation about what you want to see and in which situations."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you use contact lenses, describe comfort, wear time and any dryness or irritation. Ask whether the lenses should be stopped before measurements and for how long according to your lens type. If you wear glasses, bring the current pair and prior prescriptions. These details help the clinician compare the measured prescription with your history and identify whether additional testing is needed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Taking time between assessment and treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "An evaluation can result in a recommendation, but it does not require immediate consent. Ask for a copy of the results and the proposed plan. Review the risks, alternatives, recovery instructions, total price and follow-up schedule at home. If you have questions, make a list and book a discussion before deciding. You may ask another ophthalmologist to review the findings."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the clinician advises against surgery, ask whether there is a correctable reason, such as a measurement that should be repeated, or a finding that makes surgery unsuitable. Ask what non-surgical correction remains and whether monitoring is recommended. Avoid pressure from a limited-time offer or another person's outcome. A decision to delay is reasonable when you need more information or the clinician says the eye should be reassessed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about the day after a decision"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you decide to proceed, ask what needs to happen between signing consent and the procedure date. Confirm whether any medication should be started or paused, which contact lens restrictions apply, whether the prescription or scans will be checked again, and who to call if your health or vision changes. Only follow instructions given for your case. If the surgeon changes the plan after a new test, ask whether your consent and quote need updating."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Expectations should be specific"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before treatment, describe which activities you want to make easier and what you mean by removing dependence on glasses. Ask whether the proposed procedure addresses distance vision, near tasks or another defined need, and what situations may still require spectacles. Ask how age-related changes, work and current eye health fit into the discussion. A broad promise of permanent specs freedom is not a realistic substitute for an individual explanation."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the recommendation changes after testing, ask which finding led to the change and request the revised plan and quote. You can decide to continue with glasses or contacts while considering the options. The goal is an informed choice, not a procedure selected simply because it is available."
+      }
+    ],
+    "pre-lasik-evaluation": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preparing for measurements"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tell the clinic what type of contact lenses you use and when you last wore them. Contact lenses can affect corneal measurements for a period that depends on lens type and the individual eye, so the clinic may ask you to stop wearing them before testing or repeat measurements later. Follow the exact interval given by the examining team; do not substitute a generic number from a website. If a measurement changes when repeated, ask which result will guide the plan and why."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring glasses, recent prescriptions, previous scans and a list of eye drops and medications. Mention dryness, irritation, allergies, prior eye injury or surgery, and any systemic condition that could affect healing. If dilating drops are planned, ask whether they may blur near vision or affect driving, and arrange transportation if the clinic recommends it. The FDA's patient guide provides general preparation information, but the clinic's instructions should reflect your exam and lens history."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understanding test results as a group"
+      },
+      {
+        "type": "paragraph",
+        "text": "No single scan or number establishes candidacy on its own. Ask how the clinician interprets corneal shape, thickness, prescription stability, tear film, pupil measurements and the health of the rest of the eye together. If one result is borderline or unexpected, ask whether the test should be repeated, whether contact lens wear may have affected it, and whether another option should be discussed."
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful report should distinguish between findings that support a procedure, findings that need monitoring and findings that rule out an approach. Ask for plain-language definitions of technical terms and a copy of the reports. If a retina check is included, ask what it is intended to assess and whether any separate follow-up is needed. A normal test does not guarantee a particular outcome; it contributes to a decision that also considers your history and expectations."
+      },
+      {
+        "type": "external_link",
+        "text": "How to use the appointment",
+        "url": "Set aside enough time to complete the scheduled tests and ask questions. Do not plan a tight onward commitment until you know whether drops or additional measurements are part of the visit. If your eyes feel uncomfortable during testing, tell the staff. If a result is not clear, ask whether the team can explain it before discussing a treatment quote. You are not required to choose a procedure on the same day as an evaluation.\n\nBefore leaving, ask for the clinician's recommendation, alternatives, any tests that remain, the next appointment date and how to obtain copies of your records. If surgery is not recommended, ask what condition or measurement led to that conclusion and whether the answer could change over time. If it is recommended, ask what risks apply to you, what the preparation instructions are and who will answer questions between visits.\n\nFor general patient guidance, see the FDA's before, during and after surgery information and checklist. Its general lens-washout guidance is not a substitute for the interval your own ophthalmologist sets."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: What to expect before, during, and after surgery",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-should-i-expect-during-and-after-surgery"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK surgery checklist",
+        "url": "https://www.fda.gov/medical-devices/lasik/lasik-surgery-checklist"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a complete conversation should cover"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before leaving, make sure the clinician has heard your main vision goals and relevant history. Ask whether your prescription has been stable, what the corneal imaging shows, whether the surface of the eye needs treatment, and whether the rest of the eye is healthy for the proposed plan. Ask whether both eyes have the same findings or whether recommendations differ. If another specialist review is needed, ask who will arrange it and what question that review will answer."
+      },
+      {
+        "type": "paragraph",
+        "text": "Request an explanation of any measurement outside the expected range. Ask whether the result could reflect contact lens effects, dry eye, measurement variation or a genuine clinical concern. The clinician may recommend repeating a test after an interval; ask what to do before that repeat and when you should return. A repeated test is not a delay to work around but part of confirming that a plan is based on reliable measurements."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "After the appointment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Write down the recommendation, any alternative, unresolved question and next step. Keep the test reports with the date and the name of the clinic where they were performed. If you are considering another opinion, request the original report files rather than a verbal summary. Ask whether a quoted price expires and whether it is tied to the exact recommended procedure. Do not pay a procedure deposit until the evaluation and consent discussion are complete and you understand the terms."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the assessment finds a condition that needs treatment first, ask what that treatment is intended to do and whether refractive surgery should be revisited later. If the answer is that surgery is not suitable, ask for a plain-language explanation and the best continuing vision-correction option. The evaluation is valuable even when it does not lead to surgery because it can identify information needed for safer care."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "If the plan changes after testing"
+      },
+      {
+        "type": "paragraph",
+        "text": "An evaluation may reveal a reason to repeat a measurement, treat another eye condition first, consider a different procedure or stop the refractive-surgery discussion. Ask the clinician to explain what changed and whether the new recommendation affects one eye or both. Request the updated scan report and a revised written plan. If a prior quote or consent form described another procedure, ask for updated documents rather than assuming they still apply."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a test is repeated, ask what preparation is needed and when the result will be reviewed. Confirm whether a follow-up appointment is required and whether there is a separate charge. You can ask for time to consider the new plan before booking; an evaluation is not a commitment to undergo surgery."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep testing questions together"
+      },
+      {
+        "type": "paragraph",
+        "text": "If more than one test is scheduled, ask what each test measures, whether it requires preparation and when the result will be discussed. Ask which reports you can take home and whether the clinic can provide digital copies. Keeping the report dates together helps you and any future clinician distinguish a new finding from an older measurement."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Leave with a clear summary"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for a short written summary of the findings, recommended option, alternatives, unresolved tests and next appointment. Confirm whether the clinician needs any records from another doctor and how to send them. If the recommendation depends on a repeat measurement, write down the preparation instructions and the date by which you should return."
+      },
+      {
+        "type": "paragraph",
+        "text": "You can ask for the evaluation report and test images for your own records. If you seek another opinion, those materials help the next clinician understand what was measured. Do not rely only on a verbal statement such as suitable or not suitable; ask what evidence supports it and what it means for your options."
+      }
+    ],
+    "am-i-eligible-for-lasik": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to use the check responsibly"
+      },
+      {
+        "type": "paragraph",
+        "text": "Answer based on what you know today, not on a guess about what a scan might show. If you do not know your prescription, cylinder value or whether it has been stable, select the option that says you are unsure. An uncertain answer is useful because it tells you what information to bring to an appointment. Do not enter someone else's prescription or assume that a prior glasses test is enough to establish a surgical plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "The result is a prompt for discussion, not a medical decision. The questions do not examine corneal shape or thickness, measure the tear film, evaluate the retina, or review all of your medical history. A likely result cannot confirm eligibility, and a result that suggests further testing does not mean that you have a permanent problem. Only an ophthalmologist who examines you can interpret the tests and recommend a procedure or advise against one."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What each answer can and cannot tell you"
+      },
+      {
+        "type": "paragraph",
+        "text": "Age can help identify whether a consultation is appropriate, but age alone does not decide candidacy. Prescription range is only a broad starting point; the clinician must consider the exact prescription, stability and measurements. Astigmatism answers help identify what should be discussed but do not show the cornea's shape. A stable prescription is usually assessed from records over time, not from memory alone."
+      },
+      {
+        "type": "paragraph",
+        "text": "Contact lens use matters because the clinician may need a period without lenses before measuring the eye. Pregnancy or breastfeeding should be disclosed because it can affect the timing of an elective procedure discussion; ask the clinician when reassessment is appropriate. Medical conditions and dry-eye symptoms need context, including whether they are controlled and what treatment you use. Do not use a quiz response to stop medication, delay urgent care or decide that a symptom is harmless."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What happens after a result"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the result suggests that you may be a candidate, the next step is an examination, not a booking commitment. Bring recent prescriptions, contact lens details, eye records and a list of medications. Ask which tests are needed, what each one checks, and what findings could change the recommendation. If the clinician proposes an option other than LASIK, ask why it may fit better and what trade-offs it has. If the power is changing or the surface of the eye needs treatment, ask what should happen before any new measurements are taken."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you receive a result that says more testing is needed, ask which answer triggered it and whether the concern may be temporary or requires ongoing monitoring. If you are under 18 or pregnant or breastfeeding, the source instruction says the tool should explain the reason shown and invite you to discuss next steps at an appropriate time; it should not imply that the quiz has diagnosed you. For urgent symptoms such as sudden loss of vision or severe pain, use prompt medical care rather than this quiz."
+      },
+      {
+        "type": "external_link",
+        "text": "Privacy and contact details",
+        "url": "The quiz is an early information tool, not a channel for emergency care. Before sharing contact information, read the privacy notice and understand why a phone number or WhatsApp opt-in is requested, how the clinic will use it, and how you can decline or withdraw permission. Only submit details you are comfortable sharing through the form. Do not enter passwords, financial information or unrelated sensitive details.\n\nA WhatsApp summary should be treated as a convenience, not as a diagnosis or a confirmed appointment. Do not send clinical images or medical records through an unapproved channel unless the clinic has told you how to share them safely. If you have questions about data handling, contact the clinic using the site's contact page before submitting.\n\nThe AAO and FDA patient guides describe general candidacy and the importance of discussion with an ophthalmologist. They do not validate this self-reported quiz for an individual patient."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK surgery checklist",
+        "url": "https://www.fda.gov/medical-devices/lasik/lasik-surgery-checklist"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "When an answer should lead to a conversation"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you do not know an answer, do not select the most favorable option just to receive a positive result. Use the unsure response and bring the question to the clinician. A prescription may be written on an old glasses receipt, but it may not represent your current correction. If you have several prescriptions, bring them all so the clinician can assess whether the change is stable."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have eye symptoms, an eye condition, previous surgery, a general health condition or take medication, include it in the discussion even if the quiz does not ask. A short online form cannot cover every factor. A result that appears reassuring does not clear the retina, cornea or tear film, and it does not confirm that an advertised procedure is available. The form should be treated as a conversation starter, not a shortcut around testing."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Avoiding false certainty"
+      },
+      {
+        "type": "paragraph",
+        "text": "A screening tool can sort answers into a simple summary, but medical decisions are not always binary. A person may need more information, treatment of another eye condition, repeat testing after a period without contact lenses, or a different procedure. Another person with similar age or prescription may receive a different recommendation because their corneal measurements or health history differ."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the clinician which results are decisive and which are only part of the picture. If you are told that you are not a candidate, ask whether that applies to LASIK specifically or to all refractive procedures, and what alternatives are safe to discuss. If you are told that you might be eligible, ask what test could still change the answer. These questions help prevent a screening label from becoming a promise."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "If you are not ready to book"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can use the quiz without agreeing to surgery. If you prefer not to share a phone number or other contact detail, check whether the site allows you to receive a result without submitting it. If the clinic needs contact information to send a message, review the privacy notice and opt-in language first. A summary sent by WhatsApp should not include more health information than necessary, and it should not be mistaken for a confirmed appointment or diagnosis."
+      },
+      {
+        "type": "paragraph",
+        "text": "Keep a copy of the summary only if it helps you prepare questions. Bring it to an examination with your current prescription, prior scans and medication list. If you later change or correct an answer, tell the clinician; the earlier result may no longer reflect your situation. For urgent symptoms or sudden changes in vision, do not wait for a quiz response or callback; contact an appropriate eye-care service."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "If a tool result worries you"
+      },
+      {
+        "type": "paragraph",
+        "text": "A screening answer can be wrong because you misunderstood a question, used an outdated prescription or selected a value in the wrong unit. If the result surprises you, review your answers and ask the clinic what information it used. Do not repeat the quiz until it produces a more favorable answer. Bring your prescription and records so a clinician can assess the facts."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the result says to seek medical advice, treat that as a prompt to contact a qualified clinician, not as a diagnosis. If you have a new or urgent symptom, seek care based on the symptom rather than waiting for a refractive consultation. The quiz should not replace emergency services, a routine eye examination or a clinician's decision about treatment timing."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A screening result is not informed consent"
+      },
+      {
+        "type": "paragraph",
+        "text": "Even if a quiz suggests that an evaluation may be appropriate, consent requires discussion of the examination findings, options, limitations and risks. Ask the clinician to show which results support the plan and what could still change it. Do not treat a quiz summary as a booking confirmation, price quote or assurance that a procedure is suitable."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you decide not to share contact information, do not submit a form until you understand how it will be used. The quiz should not ask for passwords, financial account details or unrelated sensitive information. If you are unsure about privacy, contact the clinic through its published policy or choose an in-person discussion instead."
+      }
+    ],
+    "lasik-recovery-aftercare": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Follow the treating team's schedule"
+      },
+      {
+        "type": "paragraph",
+        "text": "The timeline on this page is general information, not a personal clearance or medication plan. Your treating surgeon should provide written instructions for the exact procedure, your examination findings and the clinic's follow-up arrangements. Keep that plan accessible at home and bring it to each review. If you are not sure whether an activity is allowed, ask before resuming it rather than using another patient's experience as a guide."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use only the eye drops and medicines prescribed for you, at the frequency and duration the clinician gave you. Do not restart a leftover bottle, share medication, change a taper or stop treatment because your eyes feel better. If a drop causes a reaction or you miss a dose, contact the clinic for instructions. The sample schedule in the source document is explicitly marked for treating-doctor confirmation; this page does not publish an unapproved schedule."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Plan support and follow-up"
+      },
+      {
+        "type": "paragraph",
+        "text": "Arrange for someone to accompany or drive you home if the clinic advises it, and avoid making a plan that depends on being able to drive immediately after treatment. Ask before surgery when the first review will happen, how long visits may take and how to reach the clinical team outside routine hours. Keep the phone number and written aftercare sheet together. If you live outside the area, discuss travel and follow-up before setting a surgery date."
+      },
+      {
+        "type": "paragraph",
+        "text": "At each visit, tell the clinician whether vision or discomfort is improving, stable or worsening. Mention any missed drops, accidental eye rubbing, water exposure, impact or other event that concerns you. Bring the names of all eye drops you are using. A follow-up is a chance to check healing and adjust care; it is not a formality that can be skipped because vision seems clearer."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Return to work and activity carefully"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon for an individual return-to-work plan based on your job, screen use, commute and treatment. A desk worker, driver, person working outdoors and contact-sport athlete may need different guidance. Confirm the point at which driving is permitted, whether the clinician needs to check vision first, and whether a follow-up is due before travel or work resumes. Do not infer clearance from a general range or from being able to read a phone screen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask separately about exercise, swimming, eye makeup, dusty environments and travel. The answer may depend on the procedure and how the eye is healing. If a schedule changes, confirm it with the treating team. Avoid rubbing or pressing on the eye and use protective items only as directed. If a splash, injury or new symptom occurs, contact the clinic rather than waiting for the next scheduled appointment."
+      },
+      {
+        "type": "external_link",
+        "text": "When to contact a clinician",
+        "url": "Follow the warning-sign instructions supplied by your surgeon. Sudden or marked vision change, severe or increasing pain, rapidly worsening redness, discharge or an injury warrants prompt clinical advice. Do not use an online symptom list to decide that an urgent change can wait. If you cannot reach the treating team, use an appropriate local urgent eye-care service.\n\nFor general information about preparation and recovery, see the FDA patient guidance. It stresses that plans vary between doctors and patients and that website material cannot replace discussion with your own clinician."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: What to expect before, during, and after surgery",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-should-i-expect-during-and-after-surgery"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep instructions tied to the procedure you had"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aftercare differs by procedure and by what the surgeon observes during treatment. Make sure the written sheet names the procedure and tells you which eye drops to use, how to use them, when the next review occurs, and whom to call with a concern. If instructions are updated at a follow-up, ask whether the previous sheet should be discarded and request the new plan in writing. Do not combine instructions from two websites or from another patient's treatment."
+      },
+      {
+        "type": "paragraph",
+        "text": "Keep bottles in their original packaging and check the label before each use. If you have trouble opening a bottle, remembering doses or applying a drop, ask the clinic or a caregiver to help using the clinician's directions. Do not touch the dropper tip to the eye or another surface. If you think a bottle is contaminated or expired, contact the clinic or pharmacy for advice rather than using it or substituting another bottle."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Make a follow-up plan before the procedure"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask how to contact the team during business hours and outside them, where an urgent examination can take place, and what information to provide during a call. Confirm the date and location of the first review before leaving the clinic. Arrange transport and time away from work as advised. If you cannot attend the planned review, call to reschedule rather than skipping it."
+      },
+      {
+        "type": "paragraph",
+        "text": "A follow-up visit helps the clinician assess healing and answer questions that are difficult to predict in advance. Bring all prescribed drops and describe any symptom change. If another health professional has given you eye medication, tell the surgeon before combining it with your postoperative plan. Do not rely on a pharmacist, friend or online forum to change a schedule that was prescribed for your eyes."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Make the plan usable at home"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before the procedure, ask the clinician to explain how to store and use each prescribed drop and what to do if a dose is missed. Ask whether the written plan changes at a follow-up and how you will receive an updated version. Keep the clinic's contact details nearby and tell a family member where the instructions are if they are helping you."
+      },
+      {
+        "type": "paragraph",
+        "text": "Plan for practical support with transport, meals, work and follow-up as recommended by the surgeon. If you cannot attend a review, call the clinic and arrange another time. Do not skip a visit because vision seems clear; the clinician may need to assess healing even when you feel well."
+      }
+    ],
+    "lasik-side-effects-risks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to use risk information"
+      },
+      {
+        "type": "paragraph",
+        "text": "A risk list is not a prediction of what will happen to one person. Ask the surgeon which risks are more relevant to your eyes, what examination findings affect them, and what steps are used to reduce them. Ask what problems may be temporary, what could persist, what may require treatment, and what signs need prompt assessment. The answer should include uncertainty rather than a promise that a complication cannot occur."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the clinician to explain how your prescription, corneal map, thickness, tear film, age, health history and expectations influence the discussion. If a risk is described as rare, ask what that means in the context of the source being cited and whether the number applies to the same procedure and patient group. A headline percentage without a source, denominator and follow-up period can be misleading. This page does not give an individual probability."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions to ask before consent"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before deciding, ask whether you are a suitable candidate, what alternatives exist, and what the consequences would be of waiting or continuing with glasses or contact lenses. Ask what result is realistic for your eyes and whether glasses may still be needed for some activities. Discuss what happens if the correction is incomplete, if vision changes later, or if an enhancement is not possible. Ask who will manage a concern after surgery and how quickly you can be examined."
+      },
+      {
+        "type": "paragraph",
+        "text": "Request written consent information and take time to read it. Make sure you understand the procedure, benefits, limitations, risks, recovery and follow-up. If you feel pressured to decide immediately, ask for time to review the information or obtain another qualified opinion. Tell the surgeon about dry eye, prior eye problems, medications and any detail that may affect healing. Do not omit a concern because it seems minor; it may change the discussion."
+      },
+      {
+        "type": "external_link",
+        "text": "After surgery: changes that should not be ignored",
+        "url": "Follow the treating team's aftercare instructions and use only medicines prescribed for you. If vision drops suddenly, pain is severe or increasing, redness worsens quickly, discharge appears, or an injury occurs, contact the clinical team promptly. These signs should not be managed by changing drops or waiting for a routine appointment without advice. If you cannot reach the surgeon, seek urgent eye care.\n\nFor general patient information on LASIK risks and selecting a doctor, review the FDA guidance and the AAO patient guide. These sources describe possible risks and the need for an informed conversation; they cannot determine your personal risk or replace an examination."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK risks and choosing a doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: Facts about LASIK complications",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/facts-about-lasik-complications"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to evaluate information you find online"
+      },
+      {
+        "type": "paragraph",
+        "text": "Look for the source, date, procedure, patient group and follow-up period behind a risk claim. A percentage without those details may not apply to your situation. A patient review can describe an experience but cannot establish how often a complication occurs. A clinic's own outcome figure needs a clear method and denominator before it can be compared with another source. Ask the surgeon to identify which information they use and what is uncertain."
+      },
+      {
+        "type": "paragraph",
+        "text": "Be cautious with absolute claims such as risk-free, guaranteed 20/20 or permanent freedom from glasses. Ask what the claim means and whether it is supported by the consent materials for your procedure. The FDA and AAO patient resources describe possible risks and limitations; no general source can predict your individual result. Take notes and ask the clinician to address any statement that conflicts with the explanation you receive."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ask about risks in terms you can use"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon to explain the chance and impact of outcomes that matter to you, such as persistent discomfort, glare, the need for glasses or additional treatment. Ask which risk factors your examination has identified and what can be done about them before deciding. If a statistic is quoted, ask for the source, the patient group and the length of follow-up. Do not compare percentages from different studies without checking those details."
+      },
+      {
+        "type": "paragraph",
+        "text": "A person can decide that the potential benefit is not worth the uncertainty. Ask what happens if you choose no surgery and whether another correction option is reasonable. The decision should reflect your own priorities, not a claim that a procedure is risk-free or that a particular result is guaranteed."
+      }
+    ],
+    "contoura-vision-cost-mumbai": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ask for an itemised written estimate"
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful estimate names the procedure and states whether it covers one eye or both. Ask whether the consultation, corneal imaging, thickness measurement, other pre-operative tests, procedure, prescribed medicines and scheduled follow-up are included. If any item is billed separately, ask for its amount and when it is due. Confirm whether the amount is a current Sentra tariff, an indicative planning range or an estimate that may change after examination."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask how long the quote remains valid, whether taxes or facility charges apply, and what happens if the surgeon recommends a different procedure after reviewing the scans. Request the clinic's written policy for cancellation, postponement and any later enhancement discussion. Do not assume an enhancement is included because another clinic's package includes it. The source document marks Sentra's exact enhancement policy and quote-validity period for confirmation, so those fields must remain Confirm until the clinic supplies its terms."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare the scope, not only the number"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two estimates can use similar procedure names while covering different services. Compare the billing unit, the tests, which eyes are included, medicines, follow-up visits, provider and exclusions. Ask whether the quote is conditional on test results and whether an evaluation fee is separate. If the plan changes after mapping, ask whether the earlier evaluation charge is adjusted or remains separate; do not rely on a general statement about what other clinics do."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the estimate lists Contoura and another laser procedure, ask the surgeon to explain why the added mapping or customised planning is relevant to your findings. A higher price does not establish that a procedure is medically better for you, and a lower price does not establish that the full package is comparable. Ask for the recommendation and cost explanation separately so the clinical choice is not reduced to a promotion."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "EMI, insurance and payment terms"
+      },
+      {
+        "type": "paragraph",
+        "text": "Confirm financing directly with the clinic and the bank or payment provider. Ask which card or lender is involved, whether the offer is actually available for your account, the repayment period, interest or processing fees, and what happens if you cancel or postpone. The source document marks Sentra's exact EMI partners and terms for confirmation, so this page should not imply a particular tie-up or no-cost offer before that information is supplied."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the insurer in writing whether the planned procedure is covered under your exact policy and what exclusions or waiting requirements apply. Do not assume that a medical procedure is cashless or reimbursable because a clinic mentions insurance generally. Keep the written clinic estimate and insurer response together before committing. A WhatsApp message or verbal estimate may help start a conversation, but it is not a final billing agreement."
+      },
+      {
+        "type": "external_link",
+        "text": "Questions to ask about a Contoura quote",
+        "url": "Ask the clinic to identify the exact treatment being priced, the scan or planning work included, and whether the quoted package covers one eye or both. Ask what would cause the recommendation to change after testing, how the price would change if that happens, and which follow-up visits are scheduled. Confirm who to contact with billing questions and how long the written estimate remains valid.\n\nThen compare the quote with the clinical explanation: which features in your examination support the recommendation, what alternatives were considered, and what limitations remain? Ask whether glasses may still be needed and what risks apply to your case. A cost page can explain questions to ask, but it cannot calculate an exact quote from an online prescription. The final recommendation and amount require the clinic's current, written confirmation."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: Questions and risks to discuss before refractive surgery",
+        "url": "https://www.fda.gov/medical-devices/lasik/lasik-surgery-checklist"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a price range can and cannot tell you"
+      },
+      {
+        "type": "paragraph",
+        "text": "A published range is not an individual quote and does not show whether a patient is medically suitable. The final amount can depend on which procedure is recommended, which tests are required and what is included in the written estimate. Ask the clinic to distinguish a planning range from the current tariff and to identify when the price becomes final. Do not assume that the high end or low end of a range applies to your case."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the page includes a price for another procedure, do not use it as a substitute for the Contoura quote. Ask for the exact procedure name, eye count, date, package items and exclusions. A discounted amount should be accompanied by the same information as a standard quote. If the clinic cannot confirm a package detail, it should be marked Confirm rather than presented as an included service."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Budget for the full care pathway"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask about charges at each stage: consultation, testing, procedure, medicines and follow-up. Confirm whether a separate evaluation fee is charged if the final recommendation is not Contoura. Ask what happens if a scan must be repeated or if the clinician asks you to wait before deciding. These are questions to obtain written answers to; the website does not define Sentra's policy unless it is listed as confirmed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider the time and travel needed for evaluation and follow-up in addition to the procedure price. If you are travelling from outside Malad, ask how many visits may be needed and whether another test could require a separate appointment. Do not treat travel or time costs as medical advice, but include them in your own planning. Ask whether a person accompanying you is needed and whether the appointment schedule is flexible."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Avoiding pressure in a cost decision"
+      },
+      {
+        "type": "paragraph",
+        "text": "You can request the written estimate and decide later. Ask whether a promotional amount has an expiry, whether the procedure must be booked by a particular date, and what happens to a deposit if the clinical plan changes. Read cancellation and refund terms before paying. If a financing offer is discussed, compare the full repayment amount, fees and cancellation terms rather than relying on the phrase no cost."
+      },
+      {
+        "type": "paragraph",
+        "text": "A lower price should not replace questions about the surgeon, examination, risks, service inclusions and follow-up. A higher price does not prove that a treatment is better for you. If affordability changes the options you are considering, tell the clinician and ask whether glasses, contacts or another safe approach is reasonable. A clinic should separate the medical recommendation from the commercial terms."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A checklist for the final quote"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before paying, confirm the patient name, procedure name, eye count, date, clinic location, total amount, payment schedule, included tests, medicines, follow-up visits and exclusions. Ask whether the quote includes both eyes if that is what you expect. Ask what may add cost, whether the amount changes if testing recommends another procedure, and how cancellation or postponement is handled. Keep a copy of the estimate and receipt."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a line item says package or all-inclusive, ask the clinic to define it. Confirm whether additional scans, repeat measurements, extra reviews, prescribed drops or later treatment are included. Ask which person can answer billing questions and whether a clinical change must be approved before a new charge is applied. These details should be stated clearly; the label Contoura or a promotional price is not enough to establish the total cost."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Get the recommendation and the estimate separately"
+      },
+      {
+        "type": "paragraph",
+        "text": "A written estimate answers what the clinic expects to charge; it does not explain whether Contoura is the right treatment. Ask the surgeon for the clinical reason and the billing team for the itemised amount. If one person gives both answers, make sure you understand which parts are medical advice and which are package terms. Ask whether all tests have been completed before the quote is final and what could change it."
+      },
+      {
+        "type": "paragraph",
+        "text": "If your measurements lead to a different recommendation, ask whether you may take the updated plan home before deciding. Confirm whether a deposit is refundable or transferable and whether the clinic has a written cancellation policy. Do not assume an earlier Contoura quote applies to SMILE, Femto-LASIK, PRK or another procedure. Keep the estimate, consent information and payment terms together so you can compare them without relying on memory."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep a record of what was quoted"
+      },
+      {
+        "type": "paragraph",
+        "text": "Save the dated estimate, any written package description and the name of the person who explained it. If a verbal offer differs from the document, ask the billing team to correct or clarify the written version before paying. A clear record helps you compare the final charge with the agreed scope and resolve questions if the clinical plan changes."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understand what is still uncertain"
+      },
+      {
+        "type": "paragraph",
+        "text": "The page distinguishes general market information from a clinic-confirmed price. Ask whether the displayed amount is current, whether it applies to one eye or both, and what tests, medicines and reviews it includes. If any service or price is not verified, the relevant field remains Confirm. Do not interpret a market estimate as a Sentra quote."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the billing team to state what would make the estimate change and whether the clinical recommendation could change after mapping. A written quote should identify its date, billing unit and exclusions. The surgeon's recommendation and the billing team's terms answer different questions; obtain both before deciding."
+      }
+    ],
+    "lasik-vs-smile": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare the procedures against your examination"
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful comparison starts with what the clinician knows about your eyes, then considers how each procedure differs. Ask whether a flap is involved, how the correction is planned, what measurements matter, and what would make the surgeon advise against either option. The same patient may receive different recommendations from different clinicians if their examination or interpretation differs; ask which findings explain the difference rather than trying to settle it with a general ranking."
+      },
+      {
+        "type": "paragraph",
+        "text": "Discuss your daily needs, such as work, sports, contact lens use, screen time and night driving. These preferences help frame the conversation but do not prove that a procedure is suitable. If a particular feature matters to you, ask the surgeon to explain its practical importance and the limits of the evidence for your eyes. A procedure should not be selected solely because it is described as flapless, bladeless, newer or faster."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understand recovery estimates in context"
+      },
+      {
+        "type": "paragraph",
+        "text": "Published recovery ranges are general descriptions, not a schedule for every person. Ask when the first examination will happen, what the team will check, when driving is permitted, and what restrictions apply to work, exercise, swimming and contact sports. Ask how the clinic handles a slower-than-expected recovery and which symptoms require urgent contact. Do not compare your vision on a particular day with another patient's timeline."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before booking, consider how you will get home and how much flexibility you can allow for follow-up. If your work involves driving, dust, physical contact or long screen sessions, tell the surgeon and ask for individual instructions. Request the plan in writing. If the surgeon changes the plan after the pre-operative tests, ask what new finding drove the change and whether you can take time to consider the revised option."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare costs using the same billing unit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask each clinic for a written quote that identifies whether the price is per eye or for both eyes and lists tests, medicines, follow-up and any possible extra charges. Confirm the procedure name and platform, because promotional labels can be used differently. Ask whether the estimate is current and how long it remains valid. Do not assume EMI, insurance or enhancement coverage without a written answer."
+      },
+      {
+        "type": "paragraph",
+        "text": "When comparing a Femto-LASIK or Contoura quote with SMILE, ask the clinician to separate the medical reason for the recommendation from the billing explanation. A different price does not establish a better result for you. If cost is a concern, ask which reasonable alternatives exist, whether the evaluation fee is separate, and whether it is appropriate to postpone treatment while you compare options. Do not feel obliged to choose a procedure simply because you have already paid for an assessment."
+      },
+      {
+        "type": "external_link",
+        "text": "A decision conversation, not a contest",
+        "url": "There is no need to declare one procedure the winner for all patients. Ask which options are medically reasonable for your eyes, what trade-offs each creates, and what the surgeon would recommend if you were a family member with the same findings. Ask what result is realistic, what could remain uncorrected, and what happens if you choose no surgery. If an answer is unclear, ask for plain language and a written summary.\n\nThe FDA and AAO patient information explain that suitability, expectations and risks require discussion with an ophthalmologist. Use those sources to prepare questions, not as a substitute for the measurements or the surgeon's advice."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK risks and choosing a doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Consider the alternatives outside surgery"
+      },
+      {
+        "type": "paragraph",
+        "text": "The comparison is not limited to LASIK versus SMILE. For some people, glasses or contact lenses remain reasonable options; for others, an ophthalmologist may discuss a different procedure or recommend waiting. Ask what the likely benefit of surgery would be compared with your current correction and whether that benefit is worth the risks and recovery in your circumstances."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you tolerate your current correction, ask whether there is a medical reason to change it or whether surgery is an elective preference. If contact lenses cause discomfort, ask whether the surface of the eye should be assessed before any refractive plan. The answer may identify a treatable issue that should be addressed first. A comparison chart should not imply that surgery is necessary simply because two procedures are available."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Discuss uncertainty in both options"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the surgeon what is known about each procedure for a patient with your measurements and what remains uncertain. Ask which outcomes are measured, how long follow-up lasts, and whether the evidence relates to the same procedure generation and patient group. The person treating you should explain how general research translates, or does not translate, to your eye."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a claim about recovery, dry eye or visual quality matters to you, ask for its source and for an explanation of the limitations. A clinician may not be able to provide a precise prediction; uncertainty is not a reason to assume the best-case result. Make your decision after understanding the range of possible outcomes and the plan for follow-up."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use the comparison as a starting point"
+      },
+      {
+        "type": "paragraph",
+        "text": "After reading, write down the three questions that matter most to you and bring them to the appointment. Ask the clinician to answer them using your scan results and goals. If a procedure is not offered at the clinic, ask whether another suitable option exists rather than treating availability as a medical recommendation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Include timing and personal priorities"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are comparing the procedures because of an upcoming trip, exam, sport season or work commitment, ask whether postponing surgery is safer than trying to meet a fixed date. Ask when the clinician expects to review healing and what must be true before you resume your usual activities. A general recovery range does not guarantee that you can meet a deadline."
+      },
+      {
+        "type": "paragraph",
+        "text": "Discuss how much you value each potential benefit and which trade-off you would find difficult. Ask whether that preference affects the recommendation or whether the scan results are more decisive. A comparison should help you decide what to ask, not push you toward the option with the most appealing headline."
+      }
+    ],
+    "contoura-vs-smile": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Start by separating technology from suitability"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contoura and SMILE are not simply two brands competing for the same patient. They use different approaches, and the examination determines which options are reasonable for a particular eye. Ask whether the surgeon is comparing a topography-guided plan with a lenticule procedure, which measurements matter to that comparison, and whether the clinic currently offers the exact procedure and platform discussed. Availability is not evidence of suitability."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask how the recommendation relates to your prescription, corneal map, thickness, tear film, pupil measurements and visual needs. If the map shows an irregularity or if a result is uncertain, ask whether it should be repeated or whether another procedure deserves consideration. A website cannot read your scan or tell you which result matters most. Request that the clinician explain the findings and the alternatives in plain language."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Discuss symptoms and priorities without assuming an outcome"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are concerned about glare, halos or dryness, describe when those symptoms happen, how often, and whether they have changed. Ask the clinician whether the symptoms may relate to your prescription, ocular surface or another eye issue. Do not assume that a procedure marketed as customised or flapless will prevent a symptom or guarantee sharper night vision. The likely benefits and limitations need to be discussed for your own measurements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tell the surgeon what you need from your vision: driving at night, screen work, sport, close tasks, or other activities. Ask whether either procedure affects those goals differently in your case, what glasses may still be useful for, and how age-related near-vision changes fit into the discussion. If you have no preference, say so; the clinician can focus on the examination rather than on a technique you have seen advertised."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Compare written plans and aftercare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask each provider to state the exact procedure, platform, price unit and package inclusions. Confirm the tests performed, whether the quote is for one or both eyes, medicines, follow-up visits, exclusions and how long the quote remains valid. Ask what happens if testing changes the recommendation. If financing or insurance is mentioned, verify the specific terms with the provider and insurer."
+      },
+      {
+        "type": "paragraph",
+        "text": "For recovery, ask when the first review occurs and which activities require clearance. Request clear instructions on contact, eye drops and symptoms that need prompt assessment. A recovery estimate in a comparison table cannot replace those instructions. If two clinicians give different recommendations, bring both written plans and the original scan reports to a follow-up conversation or another qualified opinion. Ask which measurements or assumptions account for the difference."
+      },
+      {
+        "type": "external_link",
+        "text": "Questions that help make a balanced choice",
+        "url": "What does each procedure change in the eye? Which finding in my tests supports this option? What would make you recommend the other option instead? Is there any reason to wait or continue with glasses or contact lenses? What outcomes should I not expect? Which risks matter most for my history? Who will provide follow-up and how can I contact them?\n\nDo not accept a guarantee of perfect vision or risk-free treatment. Ask for the answer in writing and take time to review it. The AAO and FDA patient guides discuss refractive-surgery risks and the importance of understanding alternatives; use them to prepare for a conversation, not to make a diagnosis."
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK risks and choosing a doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What the terms do not tell you"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contoura is associated with topography-guided planning, while SMILE describes a different surgical technique. These terms alone do not describe the patient's full treatment plan, the exact device in use, the surgeon's experience or the expected result. Ask the clinician to identify the platform and explain which measurements are used to plan the procedure. Confirm that the service is currently available at the clinic before comparing local prices or appointment options."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you see a claim about a large number of mapped points, ask which device specification supports it and whether the number is relevant to your treatment. The source copy marks a Contoura mapping figure for confirmation, so a numerical claim must not be treated as verified from this page. A scan count does not by itself establish that a procedure is better or more appropriate."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use a written comparison"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the clinic to summarise both options in a way that you can review: clinical reason for considering each one, findings that support or rule it out, expected limitations, important risks, recovery plan, total price and follow-up. If only one option is recommended, ask why the other is not appropriate. If both are offered, ask what trade-off should guide your choice."
+      },
+      {
+        "type": "paragraph",
+        "text": "Take the summary home and discuss it with someone you trust if useful. If a second opinion is important, ask for copies of the actual scans, not only a brochure. Avoid deciding based on a promotional package, a social-media video or a promise that one technique is best for all eyes. The final decision should reflect your clinical assessment and informed preferences."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to discuss a difference between surgeons"
+      },
+      {
+        "type": "paragraph",
+        "text": "If one surgeon recommends Contoura and another recommends SMILE, do not assume that one has overlooked an obvious answer. Compare the examination date, scan quality, prescription, contact lens preparation, ocular-surface findings and the clinical question each surgeon is answering. Ask both clinicians which data they reviewed and what would make them reconsider the recommendation."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have the original reports, ask the second clinician to review them directly. A summary or photograph of a screen may omit measurement details. You can ask whether a repeat scan is useful and whether waiting is reasonable. If the recommendations still differ, ask each clinician to explain the trade-offs and uncertainty rather than asking them to rank each other's expertise. You may take time to decide or continue with non-surgical correction."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Check each page's date and source"
+      },
+      {
+        "type": "paragraph",
+        "text": "Technology and local service availability can change. Before relying on a device description or a price, confirm when the information was last checked and ask the clinic for its current answer. General explanations remain useful for learning terms, but current equipment and service claims need direct verification."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Check that the comparison is current"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask when the device descriptions and clinic service information were last verified. Technology names, service availability and package terms can change. If a page includes a numerical mapping claim, ask the clinic to confirm the device specification before relying on it. If a price is shown, ask whether it is a current clinic tariff or a general market estimate."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a personal comparison, request the surgeon's written recommendation for your eyes and the reasons behind it. Ask which evidence or measurement would change that recommendation. A general comparison can explain terms but cannot replace a scan review or the clinician's assessment."
+      }
+    ],
+    "dr-shraddha-sureka-modi": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a cornea and refractive consultation should explain"
+      },
+      {
+        "type": "paragraph",
+        "text": "A profile page can identify the role named in the supplied source, but it cannot establish a clinician's qualifications, registration number, experience or current appointment hours unless those details have been verified. Those fields are marked Confirm on this page. Ask the clinic for the doctor's current, documented credentials and the appropriate professional registration information before relying on a profile as a credential record."
+      },
+      {
+        "type": "paragraph",
+        "text": "At a refractive consultation, ask the surgeon to explain how the corneal map, thickness measurements, prescription stability and ocular surface affect the recommendation. Ask which findings support a procedure, which raise concern, and what alternatives remain. A careful explanation should distinguish what is known from what is uncertain and should not promise spectacle freedom or a particular visual result. If the recommendation is to wait or not proceed, ask why and whether any follow-up is needed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions patients can bring"
+      },
+      {
+        "type": "paragraph",
+        "text": "What parts of my examination most affect the decision? Are there measurements that should be repeated? Which procedures are reasonable for my eyes and which are not? What would you recommend if my priority is avoiding a flap or minimizing time away from work? What risks should I understand before deciding? What visual limitations could remain after treatment?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask who will perform each step and who will answer questions after the procedure. Ask how follow-up is arranged, what symptoms require prompt contact, and where the written aftercare instructions will be provided. If you have previous scans or prescriptions, ask whether they change the recommendation. If a particular treatment is not available at the clinic, ask whether the profile's listed services are current and whether another option can be discussed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Credentials and clinic information"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before making a decision based on a doctor's profile, verify the spelling of the name, current association with the clinic, specialty wording, qualifications, institutions, registration number and consultation schedule through the clinic's current records. The source document explicitly says not to publish unverified degrees, fellowship institutions, years in practice, surgical volumes, publications or memberships. These are shown as Confirm where the clinic has not supplied verification."
+      },
+      {
+        "type": "paragraph",
+        "text": "A patient should be able to request who will examine them, who will operate, who is available for follow-up and how concerns are escalated. Ask for the clinician's explanation of the options in writing. A profile or photograph is not a substitute for a consultation, and the title of a page is not proof that a particular doctor personally reviewed every article on the site."
+      },
+      {
+        "type": "external_link",
+        "text": "How to use a second opinion",
+        "url": "A second opinion can be useful when recommendations differ, when a procedure is not clearly explained, or when you want time to consider alternatives. Bring original scan reports and prescriptions rather than relying on screenshots or memory. Ask the second clinician to review the measurements directly and explain whether their recommendation differs because of new findings, a different interpretation or a different discussion of your priorities.\n\nYou can ask questions without committing to treatment. If the answer is unclear, request an explanation in plain language and take notes. Confirm the current availability, cost and follow-up arrangements with the clinic, because service details can change. This page is educational and does not independently verify biography details marked Confirm."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: Questions about choosing a refractive-surgery doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to expect from a responsible recommendation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A clinician should be willing to explain why a procedure fits the findings, what alternatives exist and what result may remain outside the treatment goal. Ask for an explanation of the corneal map and other tests in language you understand. If you cannot explain the recommendation back in your own words, ask the surgeon to slow down or draw a simple diagram. You should know whether more tests or another specialist review are needed before treatment."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the recommendation is to delay or not proceed, ask what the clinician is protecting against and whether follow-up may change the decision. A cautious recommendation is not a failure to provide care. It can prevent an unsuitable procedure or identify a concern that deserves attention first. This profile does not state unverified success rates, patient volumes or a claim that any particular result is typical."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Planning before and after treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask who will perform the procedure, who will review you afterward and how the two clinicians coordinate if a concern arises. Confirm the contact method for questions, the location of follow-up visits and what to do if you are outside Mumbai. Request written aftercare instructions before leaving. Ask what activities need clearance, how soon the first review occurs and which symptoms need immediate contact."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are arranging time off work or travel, ask the surgeon for an individual plan rather than relying on a general recovery estimate. Do not book a flight or return to a safety-sensitive job without discussing the timing. If the treatment plan or date changes after a new measurement, ask what prompted the change and whether you should review the risks and consent information again."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Verify the profile before relying on it"
+      },
+      {
+        "type": "paragraph",
+        "text": "The clinic must confirm the doctor's spelling, qualifications, registration, institutions, specialty designation, years in practice, professional memberships and current schedule. Until verified, those fields are intentionally shown as Confirm rather than filled from third-party search results. Ask the clinic for a current profile and a way to verify registration through the relevant official body."
+      },
+      {
+        "type": "paragraph",
+        "text": "A profile can help you identify whom to ask for, but the actual consultation is where you can assess whether the explanation is clear and whether your questions are answered. You may seek a second opinion without implying that one clinician is wrong. Bring the same reports to each appointment and ask both clinicians to explain their recommendations against the measured findings."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about communication and continuity"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before treatment, ask who will be your main clinical contact from evaluation through follow-up. Confirm whether questions can be sent by phone, secure message or an in-person visit, and how quickly the clinic responds to a concern. Ask who will review your record if the scheduled clinician is away. These details matter because a clear handoff can help you know where to turn, but the current clinic process must be confirmed directly."
+      },
+      {
+        "type": "paragraph",
+        "text": "After each appointment, ask for the plan in a format you can keep. It should distinguish tests completed, results that need review, treatment options discussed and next steps. If you receive a verbal change to the plan, ask for the updated instruction in writing. Bring the written plan to any other eye-care clinician involved in your care."
+      },
+      {
+        "type": "paragraph",
+        "text": "Profile details such as credentials, registration, professional membership, publications and years in practice remain Confirm until the clinic provides verified values. The page does not infer those facts from search results or from the use of a doctor's name."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A profile is an introduction, not a medical record"
+      },
+      {
+        "type": "paragraph",
+        "text": "The profile is intended to help patients identify the clinician named in the source material and prepare for an appointment. It does not replace a current credential check, an examination or a direct conversation about your eye. Before booking, confirm the exact clinic location, consultation timing and whether the doctor is available for the type of visit you need. Ask whether the doctor will review your scans personally and how the findings will be explained."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want to discuss a specific procedure, bring your questions and records. Ask what makes you a candidate, what could make the plan change, which alternatives are reasonable, and how the team will follow you afterward. A profile should support informed questions rather than imply a guaranteed outcome or a claim that every person will receive the same recommendation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ask for the next step in writing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before leaving the appointment, ask for the recommended next step and when it should happen. If the plan depends on a test, ask who will review it and how you will be contacted. A written plan can help you compare options and reduce confusion if you seek another opinion."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The consultation is the place to test fit"
+      },
+      {
+        "type": "paragraph",
+        "text": "A profile can introduce a clinician, but the consultation should establish whether the communication and plan work for you. Ask the doctor to explain your test results, invite questions and identify what remains uncertain. Ask how risks and alternatives will be discussed and whether you can take time before consenting. If a term or recommendation is not clear, request an explanation rather than agreeing based on a title or biography."
+      },
+      {
+        "type": "paragraph",
+        "text": "The clinic must verify the profile details listed below. Until then, the page avoids adding letters, institutions, experience figures or membership claims that are not supported by current records."
+      }
+    ],
+    "dr-rohit-modi": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a retina review contributes to a refractive assessment"
+      },
+      {
+        "type": "paragraph",
+        "text": "The supplied source describes Dr. Rohit Modi as a retina specialist who performs a retina screening before LASIK or ICL is confirmed at Sentra Eye Hospital. A retina assessment looks at a different part of the eye from a corneal map. Ask what the examination includes, what findings were seen, whether any follow-up is needed, and how the result affects the overall plan. A retina check does not by itself confirm that the cornea is suitable or that a particular refractive procedure is appropriate."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the clinician finds a concern, ask whether it needs treatment, monitoring or another specialist review before deciding about refractive surgery. Ask for the finding and next step to be written down. The answer depends on the examination and your history; a website cannot interpret retinal images or predict the future course of an eye condition."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Records and questions for the visit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring previous eye examination reports, retinal imaging if available, prescriptions, medication details and a note of any flashes, floaters, blurred vision or other changes you want to discuss. Tell the clinician when a symptom began and whether it is new or changing. Do not assume that a symptom is related to a refractive procedure or that it can wait because you are being evaluated for LASIK. Sudden vision changes or other urgent symptoms require prompt medical attention."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether your retina findings change the suitability discussion, whether the corneal surgeon will receive the report, and who will explain any recommended follow-up. If the screening is normal, ask what that means and what it does not mean. A normal retina review does not guarantee a particular surgical outcome or replace other pre-operative tests."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sentra’s public profile lists MBBS from Sir JJ Group of Hospitals & Grant Medical College (2009), MS Ophthalmology from Gauhati Medical College (2012), FRCS from the Royal College of Surgeons, Glasgow, and an ICO Fellowship. It does not state the FRCS or ICO Fellowship years. The profile also describes a past Secretary role at the Bombay Ophthalmologists’ Association, a Visiting Surgeon role at JJ Hospital, AIOS conference faculty work and more than 20 peer-reviewed papers; it does not provide role dates or publication titles. Confirm current credentials and appointment availability with Sentra before travelling."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK risks and choosing a doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to understand a retina finding"
+      },
+      {
+        "type": "paragraph",
+        "text": "If a screening identifies a retinal finding, ask the doctor to name it, explain where it is, and state whether it affects your current vision or the refractive-surgery discussion. Ask whether the finding is longstanding, new or uncertain, whether photographs or scans are available, and whether a separate specialist review is appropriate. Do not infer the significance of an image from a label or a brief note alone."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what follow-up interval is recommended and which changes should prompt earlier assessment. If a treatment is discussed, request a separate explanation of its purpose, benefits, risks and timing. The retina review and corneal procedure planning answer different clinical questions; a result from one should not be presented as clearance for the other."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Coordination between specialists"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask how the retina report will reach the refractive surgeon and whether you should carry a printed or digital copy to the next appointment. Confirm who will explain the overall recommendation and whom to contact if the findings conflict. If a follow-up is needed with another doctor, ask whether the refractive decision should wait until that review is complete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Keep the date of imaging and the name of the facility with the report. If you have older images, bring them for comparison. Ask whether any differences may reflect image quality or measurement conditions rather than a true change. A second look can help clarify uncertainty, but only the examining clinician can interpret the finding for your eye."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about current credentials and appointments"
+      },
+      {
+        "type": "paragraph",
+        "text": "A third-party listing reports MRN 2009031040, but it has not been confirmed with the clinic or medical register and is not presented here as verified. Other listings conflict with Sentra’s stated MS institution and experience counts. FAICO/FICO and an LVPEI retina fellowship also appear only in third-party listings in the supplied research. Ask Sentra to confirm these details, any membership claims and whether Dr. Rohit Modi personally conducts each screening."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are booking only for retina screening, ask whether it can be combined with the refractive evaluation and how much time to allow. Confirm any separate fee and whether the report is shared with the corneal surgeon. These logistics are clinic-specific and should be answered directly rather than inferred from a biography page or an external website."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Do not confuse screening with a full diagnosis"
+      },
+      {
+        "type": "paragraph",
+        "text": "A screening examination is one part of a clinical assessment. Ask whether the retina was fully examined, whether imaging was performed, and whether the clinician saw a finding that needs further investigation. Ask for the exact name of any finding and what the report recommends. If no concern was found, ask what parts of the eye were assessed and what the screening does not evaluate."
+      },
+      {
+        "type": "paragraph",
+        "text": "A retina screening does not assess every cause of blurred vision and cannot confirm that LASIK, ICL or another procedure is appropriate. Corneal shape, prescription, tear film and other parts of the eye may require separate assessment. Keep the report with your other records and share it with the clinician planning refractive treatment. If you experience sudden new flashes, a sudden increase in floaters, a curtain-like shadow or sudden loss of vision, seek urgent eye-care advice rather than waiting for a scheduled screening."
+      },
+      {
+        "type": "paragraph",
+        "text": "The exact screening protocol and the doctor's credentials are clinic-specific. Confirm them directly before booking."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to prepare for a retina appointment"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have been referred for a retina review, bring the referral note, previous eye examination reports, prescriptions and any existing retinal images. Make a note of changes you have noticed and when they began. Tell the doctor about diabetes or other health conditions, previous eye treatment and medicines that may be relevant. This information helps the clinician interpret the examination in context; it does not replace any test the doctor considers necessary."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether you will receive a written report and whether a copy should be shared with another doctor. If you are undergoing a refractive evaluation, confirm who coordinates the retina findings with the corneal surgeon and whether you need to schedule a separate appointment. Verify the clinic's current booking process and fee directly. This page does not promise a specific screening protocol or appointment length."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep the screening report with your records"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for a copy of the report and save it with the date and any scan images. If another doctor reviews the result, bring the original report rather than relying on a verbal description. Ask whether the report needs to be repeated or whether a future comparison is useful."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Separate urgent symptoms from routine screening"
+      },
+      {
+        "type": "paragraph",
+        "text": "A scheduled retina screening is not a substitute for prompt assessment of a sudden change. If you experience sudden loss of vision, a new curtain-like shadow, a marked increase in floaters or new flashes, contact an eye-care professional urgently. Do not wait for a planned refractive evaluation or assume that an old screening rules out a new problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "For non-urgent questions, ask the clinician which findings were checked, whether another examination is recommended and what changes should prompt earlier follow-up. Keep the report with its date and share it with the refractive surgeon. The exact screening protocol and Dr. Modi's current appointment details must be confirmed by the clinic."
+      }
+    ],
+    "about": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How an evaluation-first visit is organised"
+      },
+      {
+        "type": "paragraph",
+        "text": "The source document describes a corneal workup and a separate retina review as part of the centre's approach. Before an appointment, ask which tests are planned, which clinicians will conduct them, how long the visit may take and whether contact lenses should be stopped before measurements. The clinic should give you instructions for your own lens type and timing. Bring your recent prescriptions, prior scans and current medication list so the team can compare them with new results."
+      },
+      {
+        "type": "paragraph",
+        "text": "During the visit, ask the clinician to explain each measurement and how it affects the treatment options. Ask whether a result is normal, uncertain or needs follow-up. If a specific device name, sterilisation detail or accreditation is not listed here, it is marked Confirm and should be supplied by the clinic before being represented as fact. A general explanation of a test does not establish the exact model of equipment used at this facility."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to understand a recommendation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A recommendation should connect the examination findings with the proposed procedure and explain alternatives. Ask what the clinician would recommend if the measurements were different, whether waiting is reasonable, and which limitations may remain. If two specialists are involved, ask how their reports are coordinated and who will explain the overall plan. You may request copies of scans and written instructions."
+      },
+      {
+        "type": "paragraph",
+        "text": "A consultation is also a chance to discuss concerns about dry eye, recovery, work, driving, cost and expectations. Ask for risks specific to your eyes rather than relying only on general statements. The clinic's role descriptions and service details must be verified; this page does not claim that every procedure listed in the wider website is currently available at the centre. Confirm current availability and the clinician responsible before booking or paying for a procedure."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions about the facility and patient support"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the clinic to confirm the complete address, current consultation hours, contact details, directions and parking arrangements before travelling. The full address and hours are marked Confirm where not supplied in the source. Ask who to contact after hours for an urgent concern and how routine follow-up is arranged. If a team member, laser platform, sterilisation protocol or accreditation is important to your decision, ask for the clinic's current written information rather than inferring it from a photograph or general description."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before proceeding, request a written estimate and a copy of the aftercare plan. Confirm the billing unit, package inclusions, any separate tests or medicines, and the follow-up schedule. Confirm financing or insurance terms directly with the relevant provider. No price, accreditation, availability or appointment schedule should be inferred from this educational page."
+      },
+      {
+        "type": "external_link",
+        "text": "Your records and next steps",
+        "url": "Keep a copy of your prescriptions, test reports, written recommendation, estimate and aftercare instructions. If you seek a second opinion, bring original or clinic-issued reports so the next clinician can review the same information. If the recommendation changes, ask what new result or clinical reasoning led to the change. You are entitled to take time to understand the options and to ask for clarification before consenting.\n\nA clinic visit should not be treated as a promise that surgery will be offered. Testing may lead to a different procedure, a recommendation to wait, continued use of glasses or contact lenses, or referral for another issue. Ask what happens next in each case. The aim is an informed plan that reflects your eye examination and preferences, not a predetermined procedure or package."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK surgery checklist",
+        "url": "https://www.fda.gov/medical-devices/lasik/lasik-surgery-checklist"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Patient information, consent and privacy"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before sharing medical history or contact details, ask how the clinic uses the information, who can access it and how to request a copy or correction. For forms and messaging, read the privacy notice and opt-in wording. Do not send sensitive medical records or images through an unapproved channel. If you are unsure how to share a report, ask the clinic for its accepted method."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before a procedure, read the consent information and ask what data or images may be collected during care and how they are stored. Ask whether photographs or a story may be used for education or marketing; care and publicity consent should be separate. You may decline optional promotional use without changing your clinical discussion. These are general patient questions and do not claim a specific data-retention practice for Sentra; the clinic should provide its current policy."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Understanding who does what"
+      },
+      {
+        "type": "paragraph",
+        "text": "A patient may meet more than one clinician or team member during evaluation and follow-up. Ask who is responsible for interpreting each test, who will make the recommendation, who performs any procedure and whom you should contact afterward. If a specialist screening is part of the source-described process, ask whether it is scheduled on the same day and whether its result changes the next step."
+      },
+      {
+        "type": "paragraph",
+        "text": "Request the names and roles of the clinicians involved in your own care and keep their written instructions together. Do not assume that a doctor shown in a photograph will personally see you or perform every step. Current staffing and appointment availability are clinic details that must be confirmed. If the person who saw you is not available at follow-up, ask which clinician will review your record and how questions are handed over."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Making an informed choice"
+      },
+      {
+        "type": "paragraph",
+        "text": "An informed choice includes the option not to proceed. Ask what the procedure can reasonably improve, what it cannot address, what risks apply, and what you might need afterward. Compare the recommendation with glasses, contact lenses and other suitable alternatives. If the clinician advises waiting, ask what should be monitored and when to return. If the answer is unclear, request another discussion before consenting."
+      },
+      {
+        "type": "paragraph",
+        "text": "Take time to review the clinical plan and the financial terms separately. A written estimate should identify included services, exclusions, payment schedule, cancellation terms and follow-up. Ask which details are confirmed and which remain subject to examination or clinic confirmation. The clinic should not promise a result based on a generic profile, a testimonial or the device name alone."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Details that need clinic confirmation"
+      },
+      {
+        "type": "paragraph",
+        "text": "The source document calls for verified information about equipment models, sterilisation practices, doctor credentials, accreditation, services, working hours, full address, patient support and emergency contact arrangements. Where the source does not supply a verified value, the site should show Confirm at that field rather than inventing one. Contact the clinic for current written information before relying on those details."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you need to know whether a particular treatment is available, ask the clinic to confirm the exact procedure and device. If a certification or accreditation affects your decision, request the issuing body and current validity period. If you need directions or appointment hours, confirm them immediately before visiting. This page provides a framework for questions; it is not a substitute for the clinic's verified operational information."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What a patient can reasonably expect from the website"
+      },
+      {
+        "type": "paragraph",
+        "text": "The website can explain common terms, list questions to ask and identify details that the clinic has confirmed. It cannot diagnose a condition, interpret your scans, guarantee a procedure result or replace a clinician's advice. When a page says Confirm, the clinic has not supplied that specific fact for publication; ask the clinic for its current answer. A placeholder should not be read as a negative answer or as proof that the service does not exist."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the pages to prepare for a discussion and bring questions to an appointment. For a personal recommendation, the examining clinician needs your history and test results. If online wording conflicts with the clinician's instructions, ask the clinic to clarify the difference and follow the plan provided for your care. If a page contains an error, contact the clinic with the URL and the wording so it can be corrected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before publishing additional claims about equipment, doctors, accreditation, pricing, patient outcomes or access, the clinic should check the exact wording and retain the underlying verification. This keeps educational information useful without making an unsupported promise."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Confirm details that affect a visit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before booking or travelling, confirm current clinic hours, the full address, the correct entrance and the phone number for appointment changes. Ask whether the consultation, diagnostic tests and procedure take place at the same location. If you need accessibility support, tell the clinic what would help and request a clear answer before setting out."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before paying for a package, confirm the procedure, eye count, tests, medicines, follow-up, exclusions and cancellation terms. Before relying on a doctor profile, ask for current credentials and registration details. Before sharing a patient story, confirm the person's consent and the scope of publication. These checks are not a barrier to care; they ensure that information on a public website matches what the clinic currently provides. Details marked Confirm remain open until the clinic verifies them."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to prepare for a first visit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before the visit, gather your current prescription, earlier eye records and a list of medicines. Write down the vision tasks that matter most and any concern about recovery, risks or cost. Ask the clinic what tests are planned, whether contact lenses should be paused and how long to allow. Confirm whether the consultation, diagnostic tests and any procedure are at the same address."
+      },
+      {
+        "type": "paragraph",
+        "text": "After the appointment, keep the recommendation, scan reports, quote and aftercare instructions together. If you visit another clinician, bring the same documents so the advice can be compared against the original findings. Ask the clinic to correct any personal or facility detail on this page that no longer reflects current information."
+      }
+    ],
+    "patient-stories": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to read a patient's account"
+      },
+      {
+        "type": "paragraph",
+        "text": "A personal account can help you understand what another person noticed, worried about or found useful, but it is not a prediction for your own eyes. Two people can have different prescriptions, corneal measurements, procedures, healing patterns and expectations. A story should be understood as one person's report, not proof that a procedure is suitable for everyone or that the same result will happen to you."
+      },
+      {
+        "type": "paragraph",
+        "text": "When a real story is available, ask what procedure the person had, when it took place, what their starting concerns were, how long follow-up had continued, and whether the account describes their own experience or a clinician's interpretation. A short video may not include complications, ongoing glasses use or later changes unless the speaker chooses to discuss them. The absence of a detail in a story does not mean that it did not occur. A testimonial should never replace an informed-consent discussion or examination."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What makes a story ethical and useful"
+      },
+      {
+        "type": "paragraph",
+        "text": "A published account should come from a real patient who has given informed, specific permission for the content and the way it will be used. The person should know whether their name, image, voice, procedure details or health information will be public, where the story may appear, and whether they can request changes or withdrawal before publication. Consent should not be inferred from a review, appointment or treatment. The clinic must confirm consent before using a story."
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful story is presented in the patient's own words and does not promise a result to future patients. It should not imply that one person's recovery is typical, that surgery removed every need for glasses, or that the clinic has a verified success rate. If a story has been edited, translated or shortened, the meaning should remain faithful and the person should approve the final version. Do not add a quotation, rating, before-and-after image or outcome figure without evidence and permission."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions to ask instead of comparing outcomes"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are considering a procedure after reading a story, write down the questions it raises: Which measurements would determine whether I am a candidate? What alternatives fit my eyes? What result is realistic for my prescription? Could I still need glasses? Which risks apply to me? What follow-up is planned? These questions move the discussion from someone else's outcome to your own decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a video makes a broad claim, ask the clinic for the context and the supporting information. A patient narrative is not a clinical study, and a collection of stories does not establish a rate of success or complications. For treatment evidence and risks, ask the ophthalmologist and consult recognised patient guidance, not only promotional material."
+      },
+      {
+        "type": "external_link",
+        "text": "Sharing your experience with consent",
+        "url": "If you choose to share a story, ask how the clinic will store and use it, which details will be published, whether you can review the final edit and how to withdraw permission. Do not include personal medical information about another person. You should be free to decline without affecting your care. The clinic should make clear that participating is optional and not a condition of treatment.\n\nThis page does not contain fabricated testimonials or star ratings. Video stories, written accounts and a live reviews widget remain marked Confirm until genuine content and the required permissions are available. The page can still explain how patient experiences should be interpreted without presenting a placeholder as a real review.\n\nFor decisions about surgery, use an in-person assessment and written consent information. The FDA and AAO patient resources discuss risks, expectations and questions to ask; they do not validate an individual testimonial or guarantee a result."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK risks and choosing a doctor",
+        "url": "https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A story can describe experience, not diagnose suitability"
+      },
+      {
+        "type": "paragraph",
+        "text": "A person's account may describe what they valued, what surprised them or how they felt during recovery. It cannot show whether another person has the same corneal measurements, prescription stability, tear-film status or health history. Two patients who use the same procedure name may have different treatment plans and different follow-up. For that reason, stories should sit beside clear clinical information, not replace it."
+      },
+      {
+        "type": "paragraph",
+        "text": "When reading, separate factual details from interpretation. A patient can accurately report how they experienced a visit, but a claim that a procedure is safe for everyone or that a clinic has a particular success rate requires separate evidence. Ask whether the story names the procedure, date, follow-up duration and any relevant limitation. If those details are not supplied, do not fill the gap with assumptions."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Avoiding selection bias"
+      },
+      {
+        "type": "paragraph",
+        "text": "People who choose to publish a story may not represent every patient treated. Some patients are more likely to share an unusually positive or negative experience; others may prefer privacy. A page containing a handful of stories cannot establish a clinic-wide outcome rate. A rating or testimonial widget should not be presented as a substitute for audited clinical data, and star averages should not be combined with medical outcome claims."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want outcome information, ask the clinic how it defines the result, which patients are included, how many are followed, for how long and whether the data have been reviewed. Ask what complications or continued glasses use are counted. If the clinic has no verified outcome dataset, it should say so rather than infer a rate from testimonials. Your own examination and consent conversation remain the basis for an individual choice."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Consent, editing and withdrawal"
+      },
+      {
+        "type": "paragraph",
+        "text": "A real story requires clear, voluntary permission for publication. The patient should know whether their name, image, voice, appointment details, diagnosis and procedure will be visible, how the content may be reused, and whether it can appear on social media or advertisements. The clinic should confirm that the person understood the request and agreed to the final use. Permission to receive care or submit a private review is not permission to turn that material into a public testimonial."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a story is translated, edited or shortened, the patient should have a chance to check that the meaning remains accurate. Material details should not be removed to make a result seem more favorable. A patient should be able to ask how to withdraw consent and what can be removed from future use. The clinic must explain any limits once third parties have copied or shared content. The site should not publish a story until consent and editorial approval are documented."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why this page avoids invented examples"
+      },
+      {
+        "type": "paragraph",
+        "text": "No patient story should be written from a staff recollection, generated from a typical case or reconstructed from a clinical record without the patient's permission. Names, photos, voice clips, before-and-after images, star ratings and claims about outcomes must be genuine, current and consented. The source document marks those assets for confirmation. This page therefore explains how to evaluate stories without presenting fictional accounts as real patients."
+      },
+      {
+        "type": "paragraph",
+        "text": "When approved stories are available, each should be clearly labeled as an individual experience, dated where appropriate, and accompanied by a reminder that results vary. A story should not imply that a procedure is suitable for everyone or guarantee a similar outcome. The clinic should also provide a direct way to contact it with questions about the patient's experience and its context. Until genuine material is supplied and consent is confirmed, a transparent educational page is more accurate than a blank gallery or invented testimonial."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions to ask about a video or image"
+      },
+      {
+        "type": "paragraph",
+        "text": "If a page shows a video, ask whether the person is a real patient, whether the image or recording is recent, and whether it has been edited. Ask whether the before-and-after images were taken under comparable conditions and whether the same lighting, camera, pupil size and correction were used. A photograph cannot show every aspect of visual quality or establish that the procedure caused a particular change."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether the patient has consented to the specific use and whether the clinic has permission to share any identifiable health details. A person may agree to a video but not to reuse in an advertisement or social post. Consent should state where the content may appear. Avoid downloading, reposting or forwarding a patient's health story without permission."
+      },
+      {
+        "type": "paragraph",
+        "text": "A patient story should be labeled as personal experience, not clinical evidence. If the content implies a typical result or success rate, ask for the separate data supporting that claim."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How stories can support a consultation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A real, consented story can help a patient think of questions about the clinic experience, communication, preparation or recovery. It should not be used to decide whether a procedure is suitable or to predict a personal result. If you see a story that resembles your situation, note what is similar and what is unknown: the prescription, scans, health history, procedure, follow-up period and any ongoing use of glasses may differ."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring the questions raised by the story to the clinician. Ask whether the same option is reasonable for your measurements and what additional risks or limitations apply. If the story omits an outcome or complication, do not assume it did not occur. The clinic should provide context without sharing private details beyond the patient's consent. A story is most useful when it encourages a better conversation, not when it is treated as proof or a promise."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep patient privacy central"
+      },
+      {
+        "type": "paragraph",
+        "text": "A patient should be able to share an experience without pressure and should understand that declining a story will not affect care. The clinic should avoid revealing identity through details that the patient did not agree to publish. If a person changes their mind, the clinic should explain what it can remove and what may already have been copied elsewhere."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A review is not a clinical outcome measure"
+      },
+      {
+        "type": "paragraph",
+        "text": "A review may describe communication or service experience, but it does not establish the rate of visual outcomes or complications. A star score can be affected by who chooses to post, how a platform moderates content and when reviews are collected. Do not use ratings to infer that a procedure is suitable or that a particular result is typical."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the clinic later embeds third-party reviews, keep the platform attribution visible and do not add self-serving review or aggregate-rating markup. If a patient account is used, obtain explicit consent and label it as an individual experience. The current page deliberately avoids displaying invented stories while the clinic gathers real, approved material."
+      }
+    ],
+    "lasik-surgery-malad": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Confirm the visit details before travelling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The source identifies the LASIK and refractive centre as being in Malad East, but the exact street address, nearest landmark, parking arrangements, walking distance and consultation hours are marked Confirm. Contact the clinic before setting out and ask for the current address in a form you can save, the building entrance, the correct floor or unit, the appointment time and the phone number to use if you cannot find the location. Do not rely on a general description of a nearby station or highway as precise directions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether a companion should come with you, whether dilating drops or any test may affect your plans after the visit, and whether you need to bring glasses or previous reports. If the clinic gives you new directions by phone, confirm them in writing so you can check them during travel. This page does not claim a measured distance, a specific parking facility or an exact route until those details are supplied by the clinic."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Planning from nearby areas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Patients may travel from Malad East or West and neighbouring areas named in the source, including Goregaon, Kandivali and Borivali. Travel time depends on the starting point, traffic, public transport and appointment time; this page does not state a guaranteed journey duration. Before choosing a slot, check a current map or transit service using the confirmed clinic address, leave time for check-in and tests, and ask the clinic whether the appointment can accommodate the planned evaluation."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are coming from outside the immediate area, ask whether all planned tests can be completed in one visit or whether a separate review may be needed. Do not book return travel on the assumption that the evaluation will automatically lead to surgery or that the entire process can be completed in one day. The clinician may need additional measurements or a later appointment. Keep the clinic's contact information available in case your travel plans change."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to confirm about access and accessibility"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether parking is available and whether it is on-site or nearby; the source marks that detail Confirm. If you use a wheelchair, need lift access, require assistance walking or have another accessibility need, call ahead to ask about the building entrance and route to the clinic. The site does not currently verify those features. If an attendant is needed for your visit or after a procedure, ask the clinic before making arrangements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Confirm whether public transport stops, station exits or road entrances have changed before travelling. For a first visit, save both the clinic's phone number and the confirmed address. If you are unsure whether you have reached the correct facility, call rather than entering an unfamiliar building or sharing personal information with someone claiming to represent the clinic."
+      },
+      {
+        "type": "external_link",
+        "text": "Questions to ask during a Malad visit",
+        "url": "Bring your prescription, previous eye reports, contact lens details and medication list. Ask which tests will be done, how long they take, whether any result needs repeating and when the clinician will discuss the recommendation. Ask for a written estimate and aftercare information if a procedure is discussed. Confirm follow-up dates and the preferred contact route before leaving.\n\nIf the clinic recommends another procedure or says you are not suitable for LASIK, ask which measurement or health factor led to that advice and what alternatives remain. You do not need to decide during the visit. A local consultation should be useful even when it ends with more testing, a recommendation to wait or continued glasses use.\n\nBefore publication, the clinic must supply the exact location, map destination, parking and consultation hours marked Confirm. Until then, this page deliberately avoids unverified travel distances, directions and access claims."
+      },
+      {
+        "type": "external_link",
+        "text": "U.S. FDA: LASIK surgery checklist",
+        "url": "https://www.fda.gov/medical-devices/lasik/lasik-surgery-checklist"
+      },
+      {
+        "type": "external_link",
+        "text": "American Academy of Ophthalmology: LASIK",
+        "url": "https://www.aao.org/eye-health/glasses-contacts/lasik"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Appointment timing and testing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether your appointment is an initial consultation, diagnostic evaluation, retina review or postoperative check. Confirm the expected duration and whether all planned tests will be done during the same visit. Some evaluations may take longer if measurements need repeating or another clinician must review a result. The clinic should tell you whether contact lens use affects preparation and whether any drops could change your travel or driving plans."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are planning a day around the appointment, leave room for delays and do not assume the visit will end with a procedure booking. Ask whether a companion should attend, whether there is a waiting area, and whom to call if you will arrive late. These details can change; confirm them with the clinic close to the appointment rather than relying on an old directory listing."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Getting clear directions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the clinic to send its exact current address and a map link that opens the correct entrance. Confirm the building name, floor, nearby landmark and whether the address differs between the consultation centre and a procedure facility. The source marks the landmark and map destination for confirmation, so do not substitute a nearby business or station name without checking."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you use public transport, compare the route to the confirmed address on the day of travel and check for service changes. If you use a taxi or ride service, verify the drop-off point before leaving. If you are driving, ask whether parking is available and whether it is reserved, paid or nearby. The page does not claim a parking arrangement or walking distance until the clinic verifies it."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Access, support and follow-up"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tell the clinic in advance if you need step-free access, lift access, help from the entrance or another accessibility arrangement. Ask whether the route from the street to the clinic is suitable for your needs and whether someone can accompany you during testing. The source does not verify building accessibility, so a direct answer is important before you travel."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the evaluation leads to a procedure discussion, ask where the procedure would take place and whether it is at the same address. Confirm the location of each follow-up visit, the contact number for concerns and the expected schedule. Keep the address and appointment message available during travel. If a symptom becomes urgent before the appointment, do not wait to reach the clinic; seek appropriate urgent eye care."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Before leaving home"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the appointment confirmation from the clinic as the source for the address, time and contact number. If you have not received one, call to confirm before travelling. Check that the map pin matches the clinic's written address and ask whether the consultation takes place in the same building as any procedure. Do not rely on an old search result, a social-media post or a directions screenshot that may be out of date."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring your identification if the clinic requests it, your current prescription, older reports, contact lens details and medication list. Ask whether you should bring a companion or arrange transport. If you feel unwell or your vision changes before the appointment, call the clinic and ask whether to keep or reschedule the visit; urgent symptoms should be assessed promptly rather than deferred to a routine appointment."
+      },
+      {
+        "type": "paragraph",
+        "text": "The clinic must confirm the map link, entrance, floor, parking and hours before those details can be published as facts."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Confirm the service location, not just the neighbourhood"
+      },
+      {
+        "type": "paragraph",
+        "text": "A neighbourhood name is not enough to plan a clinic visit. Confirm whether the appointment is at the Malad East address shown by the clinic, whether the procedure or follow-up may occur elsewhere, and whether a map pin leads to the correct entrance. If the clinic sends a new address or location link, check that it matches the appointment message before travelling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether your appointment includes a test that may affect driving, whether you should bring someone, and how much time to allow. Confirm the phone number for late arrival or a route problem. If you need step-free access, parking or another accommodation, obtain a direct answer from the clinic. The exact details are marked Confirm until they are verified, so the page intentionally avoids unsubstantiated distances, landmarks and travel times."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Reconfirm on the day of travel"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you receive a route change, appointment update or new building instruction, use the latest message from the clinic and call if anything conflicts. Do not publish or rely on an old landmark or travel estimate when exact directions have not been verified. A current address and contact number are more useful than an unsupported distance claim."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Allow time for an evaluation, not just travel"
+      },
+      {
+        "type": "paragraph",
+        "text": "The appointment may involve several tests and a discussion with a clinician. Ask how much time to reserve and whether a separate follow-up is likely. A single visit does not guarantee a final recommendation; a result may need repeat measurement or another review. Leave enough flexibility for that possibility, especially if you are travelling from outside Malad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Confirm each visit's location and contact number. If a procedure or follow-up happens at another facility, ask for its address and directions separately. The exact map pin, routes, parking and hours remain Confirm until the clinic supplies current details."
+      }
+    ],
+    "": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Before choosing a procedure"
+      },
+      {
+        "type": "paragraph",
+        "text": "A consultation should leave you with a recommendation, its reasoning and the alternatives. Ask which examination findings matter most, what result is realistic for your eyes, and what could make the team advise against surgery. If an answer depends on a scan, ask for the report and a plain-language explanation. You can take time to consider the information; an appointment is not a commitment to proceed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bring your current prescription, previous eye records, contact lens details, medications and questions about work, sport, driving or reading. Tell the clinician what you expect surgery to change and what glasses or contact lenses currently do for you. The same procedure name can represent different plans for different people, so a general comparison should lead to a personal discussion rather than a self-diagnosis."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Confirm the practical details"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before booking or travelling, verify the clinician, service, location, hours, total quote and follow-up arrangements with the clinic. The specific missing items are listed below as Confirm. Do not infer that a procedure, device, payment plan or patient story is available because it appears in educational text. Ask for the current written information and keep it with your evaluation records."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use this site to understand terminology and prepare questions. It cannot read a corneal map, check the retina or guarantee a result. If the examining clinician gives you instructions that differ from general website information, ask them to clarify the difference and follow the plan made for your care."
+      }
+    ],
+    "lasik-eye-surgery": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What the examination adds to a general LASIK guide"
+      },
+      {
+        "type": "paragraph",
+        "text": "A guide can explain the usual terms, but suitability depends on examination findings that are not visible on a web page. Ask the ophthalmologist to review the prescription, its stability over time, corneal shape and thickness, tear-film health and the rest of the eye. Ask whether contact lens use could have affected the measurements and whether any result needs to be repeated. The clinician should explain which findings support the plan and which limit it."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a test suggests that LASIK may not be appropriate, ask whether the concern applies to LASIK specifically or to all refractive procedures. Ask what alternatives remain, including continued glasses or contact lenses, and whether another eye condition should be treated or monitored first. A decision not to proceed can be a valid outcome of the evaluation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Questions to take home"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before consenting, ask what benefit is realistic for your prescription, what visual needs may remain, which risks apply to you, how recovery and follow-up are arranged, and whom to contact if a symptom concerns you. Request the answers in writing. Discuss night driving, near work and any job or sport that affects your priorities. Ask what happens if the final measurements change the proposed procedure or if you decide to wait."
+      },
+      {
+        "type": "paragraph",
+        "text": "Keep the scan reports and consent information together. If you seek another opinion, bring the original reports so the clinician can review the same measurements. For general background, the FDA and AAO patient resources describe questions, risks and the need for an examination; they do not establish your personal eligibility or verify a clinic's current equipment."
+      }
+    ]
+  },
+  "confirmation_fields": {
+    "": [
+      "Exact diagnostic equipment model numbers and maintenance details",
+      "Current PRK package price",
+      "Dr. Shraddha Sureka Modi's MMC registration number",
+      "Patient video testimonials and reviews with documented consent",
+      "Consultation fee amount, general clinic hours and clinic registration details",
+      "Current prices for Femto-LASIK, PRK, SMILE and SILK; bilateral package terms"
+    ],
+    "lasik-surgery-cost-mumbai": [
+      "Current prices for PRK, Femto-LASIK, SMILE and SILK",
+      "Bilateral totals, package inclusions, enhancement policy and quote-validity period",
+      "Bajaj Finserv EMI tenure, eligibility, interest and charges",
+      "Eligibility-scan consultation fee amount"
+    ],
+    "lasik-eye-surgery": [
+      "Named clinical reviewer and review date",
+      "Written package terms and current quote validity"
+    ],
+    "lasik-types": [
+      "SILK platform name and current Sentra availability",
+      "Current prices for PRK, Femto-LASIK, SMILE and SILK",
+      "Bilateral package terms for procedures with published per-eye figures"
+    ],
+    "femto-lasik": [
+      "Verified patient story or video with documented consent",
+      "Current Sentra Femto-LASIK price and billing unit"
+    ],
+    "contoura-vision": [
+      "Exact installed Alcon WaveLight model or generation",
+      "Bilateral total and package inclusions for the published ₹35,000-per-eye figure",
+      "Patient story with documented consent"
+    ],
+    "icl-surgery": [
+      "Exact lens brand and model currently used by Sentra",
+      "Bilateral package total and inclusions for the published ₹1,00,000-per-eye figure"
+    ],
+    "pre-lasik-evaluation": [
+      "Exact diagnostic device models",
+      "Evaluation duration",
+      "Eligibility-scan consultation fee amount"
+    ],
+    "lasik-recovery-aftercare": [
+      "Treating-doctor-approved eye-drop names, frequency and taper schedule"
+    ],
+    "lasik-side-effects-risks": [
+      "Named clinical reviewer",
+      "Procedure-specific incidence rates and long-term outcome sources"
+    ],
+    "contoura-vision-cost-mumbai": [
+      "Bilateral total and package inclusions for the published ₹35,000-per-eye figure",
+      "Eligibility-scan consultation fee amount",
+      "Bajaj Finserv EMI tenure, eligibility, interest and charges",
+      "Enhancement policy and quote-validity period"
+    ],
+    "dr-shraddha-sureka-modi": [
+      "MMC registration number",
+      "Approved introduction video"
+    ],
+    "dr-rohit-modi": [
+      "Clinic/MMC verification of the third-party MRN 2009031040",
+      "Reconcile the MS institution and qualification details with the clinic",
+      "Confirm whether FAICO/FICO and LVPEI retina-fellowship claims are accurate",
+      "One consistent experience count across Sentra pages",
+      "Years for FRCS and ICO Fellowship, if the clinic wishes to publish them",
+      "Dates for the BOA Secretary and JJ Hospital roles",
+      "Specific AIOS talks and publication titles/journals",
+      "Professional memberships verified by the clinic",
+      "Current clinic screening arrangements"
+    ],
+    "about": [
+      "Supporting staff names and roles",
+      "Exact equipment models and sterilisation protocol",
+      "Current accreditations",
+      "Verified community initiatives",
+      "General clinic opening hours"
+    ],
+    "patient-stories": [
+      "Real patient accounts and videos with signed consent",
+      "Approved third-party reviews widget"
+    ],
+    "lasik-surgery-malad": [
+      "Exact map pin and arrival entrance",
+      "Current route and traffic-dependent travel information",
+      "Whether nearby parking is on-site, reserved or paid",
+      "General clinic opening hours and access details"
+    ],
+    "smile-eye-surgery": [
+      "Current Sentra SMILE price and billing unit"
+    ],
+    "specs-removal-surgery": [
+      "Current prices and billing units for procedures not listed on Sentra's cost page"
+    ],
+    "faq": [
+      "Current prices for PRK, Femto-LASIK, SMILE and SILK",
+      "Bilateral package totals and written inclusions"
+    ]
+  }
+}

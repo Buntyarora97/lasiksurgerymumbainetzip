@@ -1,0 +1,4 @@
+<article class="article-card">
+  <a class="article-image" href="<?= url('blog/' . $article['slug']) ?>"><img src="<?= e(Article::coverSource($article)) ?>" width="640" height="480" loading="lazy" alt="<?= e(Article::coverAlt($article)) ?>"><?php if (empty($article['cover_filename'])): ?><span class="article-image-label"><?= e(Article::coverBadge($article)) ?></span><?php endif; ?></a>
+  <div class="article-card-body"><div class="article-meta"><span><?= e($article['category']) ?></span><time datetime="<?= date('Y-m-d', strtotime($article['published_at'])) ?>"><?= date('d M Y', strtotime($article['published_at'])) ?></time></div><h3><a href="<?= url('blog/' . $article['slug']) ?>"><?= e($article['title']) ?></a></h3><p><?= e($article['excerpt']) ?></p><a class="text-link" href="<?= url('blog/' . $article['slug']) ?>">Read: <?= e($article['title']) ?> <span aria-hidden="true">→</span></a></div>
+</article>

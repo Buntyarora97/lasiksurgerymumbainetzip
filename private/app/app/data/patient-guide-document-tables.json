@@ -1,0 +1,94 @@
+{
+  "source_document": "LASIK_FINAL_Developer_Content_SEO_1794028937796.docx",
+  "tables": {
+    "pre-lasik-evaluation": {
+      "Full test list": [
+        ["Test", "What it checks"],
+        ["Corneal topography/tomography", "Corneal shape, curvature, and screening for keratoconus"],
+        ["Pachymetry", "Corneal thickness, to confirm safe margins for any tissue removal"],
+        ["Refraction", "Your exact spectacle power and astigmatism"],
+        ["Aberrometry", "Higher-order optical irregularities beyond standard power, relevant to Contoura Vision planning"],
+        ["Pupillometry", "Pupil size in dim light, relevant to night-vision risk"],
+        ["Tear film/dry eye assessment", "Baseline dry eye status and whether treatment is needed first"],
+        ["Intraocular pressure check", "Rules out undiagnosed glaucoma risk factors"],
+        ["Dilated retina examination", "Full retina check by a retina specialist"]
+      ]
+    },
+    "lasik-recovery-aftercare": {
+      "Recovery at a glance": [
+        ["Stage", "What’s happening"],
+        ["First 4 hours", "Rest with eyes closed, mild grittiness, light sensitivity"],
+        ["Day 1", "First check-up, vision already noticeably clearer"],
+        ["Week 1", "Returning to screens, light work, most daily activities"],
+        ["Week 2-4", "Driving, gym, swimming cleared on confirmation"],
+        ["Day 30", "Vision stabilises; final outcome documented"],
+        ["Month 3", "Long-term baseline reached for most patients"]
+      ],
+      "Recovery by procedure": [
+        ["", "Femto-LASIK/Contoura", "SMILE", "PRK/Trans-PRK"],
+        ["Clear vision", "24-48 hrs", "2-4 days", "5-7 days"],
+        ["Full stability", "~30 days", "~30 days", "4-6 weeks"],
+        ["Initial discomfort", "Mild", "Mild", "Moderate for several days"]
+      ]
+    },
+    "lasik-vs-smile": {
+      "Comparison table": [
+        ["", "LASIK (Femto/Contoura)", "SMILE"],
+        ["Flap", "Full corneal flap created", "No large flap — small keyhole incision"],
+        ["Treats hyperopia", "Yes", "No (myopia only, currently)"],
+        ["Treats astigmatism", "Yes (Contoura especially)", "Yes, within range"],
+        ["Dry eye (short-term)", "Moderate", "Generally lower"],
+        ["Visual recovery", "24-48 hrs", "2-4 days"],
+        ["Night vision customisation", "Strong with Contoura", "Good, less customisable than Contoura"],
+        ["Suited to contact sports", "Yes, with some long-term flap consideration", "Often preferred"],
+        ["Cost", "Lower-moderate", "Higher"],
+        ["Procedure time per eye", "~10-15 min", "~15-25 min"],
+        ["Reversibility", "Not reversible (tissue reshaped)", "Not reversible (tissue removed)"],
+        ["Track record / global usage", "Longer-established, very widely performed", "Newer, growing adoption"],
+        ["Correction range", "Wide (myopia + hyperopia + astigmatism)", "Narrower (myopia + astigmatism only)"]
+      ]
+    },
+    "contoura-vs-smile": {
+      "Comparison table": [
+        ["", "Contoura Vision", "SMILE"],
+        ["Flap", "Yes (laser-created)", "No (keyhole incision)"],
+        ["Customisation", "Topography-guided to your cornea’s exact surface", "Lenticule shaped to your prescription"],
+        ["Astigmatism correction", "Strong, especially irregular astigmatism", "Good, within range"],
+        ["Dry eye (short-term)", "Moderate", "Generally lower"],
+        ["Visual recovery", "24-48 hrs", "2-4 days"],
+        ["Cost (Sentra, per eye)", "₹55,000-₹80,000", "₹60,000-₹90,000"],
+        ["Best for", "Astigmatism, irregular corneas, night vision concerns", "Dry-eye-prone, active/contact sports"]
+      ],
+      "Who should pick which": [
+        ["If you have…", "Consider"],
+        ["Significant astigmatism or irregular cornea", "Contoura Vision"],
+        ["Strong dry-eye history", "SMILE"],
+        ["Active/contact sports lifestyle", "SMILE"],
+        ["Budget sensitivity", "Contoura Vision"],
+        ["Want fastest clarity", "Contoura Vision"],
+        ["Hyperopia", "Contoura Vision (SMILE doesn’t currently treat hyperopia)"]
+      ]
+    }
+  },
+  "section_paragraphs": {
+    "pre-lasik-evaluation": {
+      "How long it takes and how to prepare": [
+        "The full evaluation typically takes 60-90 minutes depending on how many tests are needed, including pupil dilation time for the retina check.",
+        "Arrive without eye makeup, and bring your current spectacles and any previous prescription history if available."
+      ]
+    },
+    "lasik-side-effects-risks": {
+      "Is LASIK safe?": [
+        "LASIK has been performed for decades and has a well-documented safety profile when candidates are correctly screened. Like any surgical procedure, it is not risk-free — most side effects are temporary and resolve within weeks to months; a small minority of patients experience more persistent effects; and severe, vision-threatening complications are rare in appropriately screened patients at an experienced centre. The honest answer is: LASIK is generally safe for the right candidate, and the screening process is what determines who the right candidate is."
+      ],
+      "Long-term effects: what the evidence shows": [
+        "The large majority of correctly screened LASIK patients maintain stable, good vision for years to decades after surgery. A small proportion may experience some regression (partial return of refractive error) over time, correctable with an enhancement if needed. Long-term, persistent dry eye affects a minority of patients and is more likely in those with pre-existing dry eye that wasn’t adequately managed before surgery — another reason pre-op dry eye assessment matters."
+      ]
+    },
+    "lasik-surgery-malad": {
+      "Our Malad East clinic": [
+        "Our LASIK and refractive centre sits within Sentra Eye Hospital in Malad East, easily reached on foot or by a short rickshaw ride from Malad railway station, and directly accessible from the Western Express Highway for patients driving in."
+      ]
+    }
+  }
+}

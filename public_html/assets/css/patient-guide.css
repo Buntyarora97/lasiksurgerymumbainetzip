@@ -1,0 +1,490 @@
+/* Patient education pages use one wide reading surface, isolated from legacy prose rules. */
+body:has(main > .patient-guide-body) {
+  --pg-ink: #173f50;
+  --pg-copy: #435d63;
+  --pg-teal: #347f7c;
+  --pg-paper: #faf9f4;
+  --pg-card: #fffefa;
+  --pg-line: #d7e2dc;
+  --pg-soft: #edf4f1;
+  --pg-brass: #b99a61;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero {
+  padding-block: clamp(2.8rem, 6vw, 5.5rem);
+  background: var(--pg-ink) !important;
+  color: var(--pg-card);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(16rem, .8fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  width: min(calc(100% - 3rem), 78rem);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero-copy {
+  min-width: 0;
+  max-width: 52rem;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero .eyebrow {
+  color: #c7d9d1;
+  letter-spacing: .14em;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero h1 {
+  max-width: 24ch;
+  margin: .8rem 0 1rem;
+  color: var(--pg-card);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero .hero-lead {
+  max-width: 68ch;
+  margin: 0;
+  color: #e1eae6;
+  font-size: clamp(1.05rem, 1.7vw, 1.25rem);
+  line-height: 1.7;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero .hero-actions {
+  margin-top: 1.6rem;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero-image {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgb(231 239 237 / .23);
+  border-radius: .75rem;
+  background: #244e5d;
+  box-shadow: 0 18px 38px rgb(3 26 36 / .18);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.28 / 1;
+  object-fit: cover;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero-image figcaption {
+  padding: .7rem .9rem .78rem;
+  background: #244e5d;
+  color: #e7efed;
+  font-size: .76rem;
+  line-height: 1.5;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-hero .button-outline {
+  border-color: rgb(255 254 250 / .48);
+  color: var(--pg-card);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-body {
+  overflow: clip;
+  padding-block: clamp(2rem, 4.5vw, 4rem);
+  background: linear-gradient(180deg, var(--pg-soft) 0, #f5f5ee 18rem, var(--pg-paper) 45rem);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document {
+  width: min(calc(100% - 3rem), 78rem);
+  max-width: 78rem;
+  min-width: 0;
+  color: var(--pg-copy);
+  overflow-wrap: anywhere;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document p,
+body:has(main > .patient-guide-body) .patient-guide-document li {
+  max-width: min(100%, 72rem);
+  margin-top: 0;
+  color: var(--pg-copy);
+  font-size: 1rem;
+  line-height: 1.78;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document p {
+  margin-bottom: .95rem;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document > p:first-child {
+  max-width: min(100%, 69rem);
+  margin-bottom: 1.35rem;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid var(--pg-line);
+  border-left: 4px solid var(--pg-brass);
+  border-radius: .2rem .7rem .7rem .2rem;
+  background: var(--pg-card);
+  color: var(--pg-ink);
+  font-size: clamp(1.04rem, 1.5vw, 1.2rem);
+  line-height: 1.72;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document a {
+  color: #246b68;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+  transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document a:hover {
+  color: var(--pg-ink);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-inline-action {
+  display: inline-flex;
+  min-height: 2.55rem;
+  align-items: center;
+  margin: .15rem .2rem;
+  padding: .25rem .7rem;
+  border: 1px solid #c7d9d1;
+  border-radius: .35rem;
+  background: #e9f1ec;
+  text-decoration: none;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.55rem, 3.5vw, 2.65rem) 0;
+  border: 0;
+  border-top: 1px solid var(--pg-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  column-count: 1;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section > h2,
+body:has(main > .patient-guide-body) .patient-guide-document > h2,
+body:has(main > .patient-guide-body) .patient-guide-document section > h2 {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  border: 0;
+  color: var(--pg-ink);
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+  column-span: all;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document h3 {
+  width: 100%;
+  max-width: none;
+  margin: 1.3rem 0 .55rem;
+  color: var(--pg-teal);
+  font-size: 1.12rem;
+  line-height: 1.4;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section > :last-child {
+  margin-bottom: 0;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--compare {
+  padding-inline: clamp(1rem, 2.4vw, 1.8rem);
+  border: 1px solid var(--pg-line);
+  border-top: 3px solid var(--pg-teal);
+  border-radius: .2rem .7rem .7rem .7rem;
+  background: #f0f4ee;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--screening {
+  padding-inline: clamp(1rem, 2.4vw, 1.8rem);
+  border-left: 3px solid var(--pg-teal);
+  background: rgb(237 244 241 / .72);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--caution {
+  padding-inline: clamp(1rem, 2.4vw, 1.8rem);
+  border: 1px solid #e4dcc7;
+  border-left: 4px solid var(--pg-brass);
+  border-radius: .2rem .7rem .7rem .2rem;
+  background: #f5f2e8;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--practical {
+  padding: clamp(1.2rem, 3vw, 1.9rem);
+  border: 1px solid var(--pg-line);
+  border-top: 3px solid var(--pg-brass);
+  border-radius: .2rem .7rem .7rem .7rem;
+  background: var(--pg-card);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--faq {
+  padding-inline: 0;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-list {
+  margin: .5rem 0 1rem;
+  padding-left: 1.5rem;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-list li {
+  margin: .35rem 0;
+  padding-left: .25rem;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-list li::marker {
+  color: var(--pg-teal);
+  font-weight: 700;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: .9rem 0 1.2rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--pg-line);
+  border-radius: .65rem;
+  background: var(--pg-card);
+  box-shadow: 0 7px 20px rgb(23 63 80 / .05);
+  -webkit-overflow-scrolling: touch;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap:focus-visible {
+  outline: 3px solid var(--pg-teal);
+  outline-offset: 3px;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap table {
+  width: 100%;
+  min-width: 38rem;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap th,
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap td {
+  min-width: 7.5rem;
+  padding: .8rem .9rem;
+  border-bottom: 1px solid #dfe8e2;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: .94rem;
+  line-height: 1.58;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap thead th {
+  background: var(--pg-ink);
+  color: var(--pg-card);
+  font-weight: 700;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap tbody th {
+  color: var(--pg-ink);
+  font-weight: 700;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap tbody tr:nth-child(even) {
+  background: #f1f5ef;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq {
+  min-width: 0;
+  margin-top: .65rem;
+  border: 1px solid #dce7e0;
+  border-radius: .55rem;
+  background: var(--pg-card);
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq:hover {
+  border-color: #a9c3b8;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq summary {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: flex-start;
+  gap: .85rem;
+  padding: .95rem 1rem;
+  color: var(--pg-ink);
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.5;
+  list-style: none;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq summary::after {
+  flex: 0 0 auto;
+  margin: .1rem 0 0 auto;
+  color: var(--pg-teal);
+  content: "+";
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq[open] summary::after {
+  content: "−";
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq-count {
+  display: grid;
+  flex: 0 0 1.55rem;
+  width: 1.55rem;
+  height: 1.55rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e6efea;
+  color: var(--pg-ink);
+  font-size: .78rem;
+  font-weight: 800;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq-answer {
+  padding: 0 1rem 1rem 3.4rem;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq-answer p {
+  max-width: min(100%, 72rem);
+  margin: 0;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-related {
+  margin-top: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-top: 2px solid var(--pg-brass);
+  background: var(--pg-soft);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-related h2 {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1rem;
+  color: var(--pg-ink);
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-related ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-related li {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-related a {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  gap: .6rem;
+  padding: .6rem .85rem;
+  border: 1px solid #d1e0d8;
+  border-radius: .35rem;
+  background: var(--pg-card);
+  color: var(--pg-ink);
+  text-decoration: none;
+  transition: transform 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document .treatment-related a:hover {
+  transform: translateY(-2px);
+  border-color: #9dbbb0;
+  background: #f8fbf7;
+}
+
+body:has(main > .patient-guide-body) .patient-guide-document :focus-visible {
+  outline: 3px solid var(--pg-teal);
+  outline-offset: 3px;
+  border-radius: .2rem;
+}
+
+body:has(main > .patient-guide-body) .eligibility-quiz-section {
+  background: #f5f5ee;
+}
+
+@media (max-width: 48rem) {
+  body:has(main > .patient-guide-body) .patient-guide-hero {
+    padding-block: 2.45rem 2.8rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-hero-inner,
+  body:has(main > .patient-guide-body) .patient-guide-document {
+    width: min(calc(100% - 2rem), 78rem);
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-hero h1 {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-hero-image {
+    width: min(100%, 34rem);
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-hero-image img {
+    aspect-ratio: 1.55 / 1;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-body {
+    padding-block: 1.5rem 2.4rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-section {
+    padding-block: 1.35rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--compare,
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-section--practical {
+    padding: 1.1rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap table {
+    min-width: 34rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap th,
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-table-wrap td {
+    padding: .68rem .72rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq summary {
+    padding: .85rem .8rem;
+  }
+
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq-answer {
+    padding: 0 .8rem .9rem 3.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(main > .patient-guide-body) .patient-guide-document a,
+  body:has(main > .patient-guide-body) .patient-guide-document .treatment-faq {
+    transition: none;
+  }
+}

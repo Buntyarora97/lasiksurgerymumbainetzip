@@ -1,0 +1,218 @@
+/* Patient stories: an open, editorial grid for approved material only. */
+.patient-stories-hero {
+  position: relative;
+  overflow: hidden;
+  background: #173f50 !important;
+}
+.patient-stories-hero::after {
+  position: absolute;
+  right: -7rem;
+  bottom: -12rem;
+  width: 30rem;
+  height: 30rem;
+  border: 1px solid rgb(240 215 159 / .18);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2.5rem rgb(240 215 159 / .035), 0 0 0 5rem rgb(240 215 159 / .025);
+  content: "";
+  pointer-events: none;
+}
+.patient-stories-hero .inner-hero-grid {
+  position: relative;
+  z-index: 1;
+  width: calc(100% - 4rem);
+  max-width: none;
+  grid-template-columns: minmax(0, 1.08fr) minmax(21rem, .92fr);
+  gap: clamp(2rem, 6vw, 7rem);
+  padding-block: clamp(2.5rem, 5vw, 4.75rem);
+}
+.patient-stories-hero h1 {
+  max-width: 20ch;
+  color: #f7f4ea;
+  font-size: clamp(2.6rem, 5.2vw, 5rem);
+  line-height: 1.02;
+}
+.patient-stories-hero .eyebrow { color: #e0c98e !important; }
+.patient-stories-hero .hero-lead {
+  max-width: 62ch;
+  color: #e0e9e6 !important;
+  font-size: clamp(1.02rem, 1.35vw, 1.18rem);
+  line-height: 1.7;
+}
+.patient-stories-hero .hero-actions { margin-top: 1.65rem; }
+.patient-stories-hero .inner-hero-image {
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  border: 1px solid rgb(231 239 237 / .24);
+  border-radius: 1.1rem;
+  background: #254f5b;
+  box-shadow: 0 22px 58px rgb(5 28 37 / .22);
+}
+.patient-stories-hero .inner-hero-image img {
+  width: 100%;
+  max-height: 28rem;
+  aspect-ratio: 1.4 / 1;
+  object-fit: cover;
+}
+.patient-stories-hero .inner-hero-image figcaption {
+  margin: 0;
+  padding: .65rem .9rem .75rem;
+  color: #d6e2df;
+  font-size: .75rem;
+}
+
+.patient-stories-content {
+  padding-block: clamp(2.25rem, 4.5vw, 4.5rem);
+  background:
+    radial-gradient(ellipse at 7% 4%, rgb(220 233 225 / .8), transparent 36rem),
+    linear-gradient(180deg, #f4f5ee 0%, #faf9f4 18rem);
+}
+.patient-stories-content > .patient-stories-document {
+  width: calc(100% - clamp(2rem, 5vw, 5rem));
+  max-width: none;
+  padding: 0;
+}
+.patient-stories-document.prose {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(.8rem, 1.5vw, 1.35rem);
+}
+.patient-stories-document > .doc-copy-section {
+  grid-column: span 6;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.15rem, 2.3vw, 2rem);
+  border: 1px solid #dce6df;
+  border-top: 3px solid #4b8982;
+  border-radius: .85rem;
+  background: #fffefa;
+  box-shadow: 0 8px 26px rgb(23 63 80 / .045);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+.patient-stories-document > .doc-copy-section:nth-child(4n + 2),
+.patient-stories-document > .doc-copy-section:nth-child(4n + 3) {
+  background: #f0f5ef;
+}
+.patient-stories-document > .doc-copy-section:has(.table-wrap) {
+  grid-column: 1 / -1;
+}
+.patient-stories-document > .doc-copy-section:hover {
+  transform: translateY(-2px);
+  border-top-color: #b99a61;
+  box-shadow: 0 13px 30px rgb(23 63 80 / .085);
+}
+.patient-stories-document .doc-copy-section > h2:first-child {
+  max-width: 30ch;
+  margin: 0 0 .9rem;
+  color: #173f50;
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+  line-height: 1.14;
+  letter-spacing: -.025em;
+}
+.patient-stories-document .doc-copy-section h3 {
+  margin-block: 1.2rem .45rem;
+  color: #27696b;
+  font-size: 1.08rem;
+}
+.patient-stories-document .doc-copy-section p,
+.patient-stories-document .doc-copy-section li {
+  max-width: 76ch;
+  color: #4d6266;
+  font-size: .96rem;
+  line-height: 1.72;
+}
+.patient-stories-document .doc-copy-section p:last-child { margin-bottom: 0; }
+.patient-stories-document .doc-copy-section a {
+  color: #27696b;
+  text-decoration-thickness: .07em;
+  text-underline-offset: .18em;
+}
+.patient-stories-document .doc-copy-section a:hover { color: #173f50; }
+.patient-stories-document .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border-color: #d7e2dc;
+  border-radius: .7rem;
+  background: #fffefa;
+}
+.patient-stories-document .doc-copy-related {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin: .35rem 0 0;
+  padding: clamp(1.2rem, 2.4vw, 2rem);
+  border: 1px solid #d8e4dd;
+  border-radius: .85rem;
+  background: #eaf1eb;
+}
+.patient-stories-document .doc-copy-related h2 {
+  margin: 0 0 1rem;
+  color: #173f50;
+  font-size: clamp(1.3rem, 2vw, 1.8rem);
+}
+.patient-stories-document .doc-copy-related-window { overflow: visible; }
+.patient-stories-document .doc-copy-related-track {
+  display: block;
+  width: auto;
+  animation: none;
+  transform: none;
+  will-change: auto;
+}
+.patient-stories-document .doc-copy-related-list {
+  width: auto;
+  padding: 0;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.patient-stories-document .doc-copy-related-list--duplicate { display: none; }
+.patient-stories-document .doc-copy-related-list a {
+  min-height: 2.65rem;
+  padding: .55rem .8rem;
+  border-color: #cbded5;
+  border-radius: .55rem;
+  background: #fffefa;
+  color: #244f56;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+.patient-stories-document .doc-copy-related-list a:hover {
+  transform: translateY(-1px);
+  border-color: #4b8982;
+  background: #f7f5ec;
+  color: #173f50;
+}
+.patient-stories-document .confirmation-fields {
+  grid-column: 1 / -1;
+  margin: .25rem 0 0;
+  border-color: #d9e4df;
+  border-left: 3px solid #c4a56c;
+  border-radius: .7rem;
+  background: #f4f7f5;
+  color: #52676b;
+  box-shadow: none;
+}
+.patient-stories-document .confirmation-fields h2 { color: #31535c; }
+
+@media (max-width: 56rem) {
+  .patient-stories-hero .inner-hero-grid {
+    width: calc(100% - 2.5rem);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .patient-stories-hero .inner-hero-image { max-width: 42rem; }
+  .patient-stories-document > .doc-copy-section { grid-column: 1 / -1; }
+}
+@media (max-width: 38rem) {
+  .patient-stories-hero .inner-hero-grid { width: calc(100% - 2rem); padding-block: 2rem; }
+  .patient-stories-hero h1 { font-size: clamp(2.25rem, 11vw, 3.2rem); }
+  .patient-stories-content > .patient-stories-document { width: calc(100% - 2rem); }
+  .patient-stories-document > .doc-copy-section { padding: 1rem; }
+  .patient-stories-document .doc-copy-section p,
+  .patient-stories-document .doc-copy-section li { font-size: .93rem; }
+  .patient-stories-document .doc-copy-related { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .patient-stories-document > .doc-copy-section,
+  .patient-stories-document .doc-copy-related-list a { transition: none; }
+  .patient-stories-document > .doc-copy-section:hover,
+  .patient-stories-document .doc-copy-related-list a:hover { transform: none; }
+}

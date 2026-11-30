@@ -1,0 +1,21 @@
+<?php
+$form = $form ?? []; $errors = $errors ?? []; $type = $type ?? 'appointment'; $compact = $compact ?? false;
+$fieldError = fn(string $key): string => isset($errors[$key]) ? '<span class="field-error" id="error-' . e($key) . '">' . e($errors[$key]) . '</span>' : '';
+?>
+<form class="lead-form<?= $compact ? ' compact' : '' ?>" method="post" action="<?= url('actions/leads') ?>" novalidate>
+  <?= Csrf::field() ?><input type="hidden" name="lead_type" value="<?= e($type) ?>"><input type="hidden" name="referral_page" value="<?= e(request_path()) ?>">
+  <input type="hidden" name="utm_source" value="<?= old($_GET, 'utm_source') ?>"><input type="hidden" name="utm_medium" value="<?= old($_GET, 'utm_medium') ?>">
+  <div class="hp" aria-hidden="true"><label for="website-<?= e($type) ?>">Leave this field empty</label><input id="website-<?= e($type) ?>" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+  <?php if (isset($errors['general'])): ?><div class="form-alert" role="alert"><?= e($errors['general']) ?></div><?php endif; ?>
+  <div class="form-grid">
+    <div class="field"><label for="name-<?= e($type) ?>">Full name <span aria-hidden="true">*</span></label><input id="name-<?= e($type) ?>" name="name" type="text" required maxlength="120" autocomplete="name" value="<?= old($form, 'name') ?>"<?= isset($errors['name']) ? ' aria-invalid="true" aria-describedby="error-name"' : '' ?>><?= $fieldError('name') ?></div>
+    <div class="field"><label for="phone-<?= e($type) ?>">Mobile number <span aria-hidden="true">*</span></label><input id="phone-<?= e($type) ?>" name="phone" type="tel" required maxlength="30" autocomplete="tel" inputmode="tel" placeholder="e.g. 98765 43210" value="<?= old($form, 'phone') ?>"<?= isset($errors['phone']) ? ' aria-invalid="true" aria-describedby="error-phone"' : '' ?>><?= $fieldError('phone') ?></div>
+    <div class="field"><label for="email-<?= e($type) ?>">Email <span class="optional">Optional</span></label><input id="email-<?= e($type) ?>" name="email" type="email" maxlength="190" autocomplete="email" value="<?= old($form, 'email') ?>"<?= isset($errors['email']) ? ' aria-invalid="true" aria-describedby="error-email"' : '' ?>><?= $fieldError('email') ?></div>
+    <div class="field"><label for="interest-<?= e($type) ?>">Procedure interest</label><select id="interest-<?= e($type) ?>" name="interest"><?php foreach (['' => 'Not sure yet', 'Unsure' => 'Unsure', 'LASIK' => 'LASIK', 'Contoura' => 'Contoura Vision', 'ICL' => 'ICL', 'Other' => 'Other'] as $value => $label): ?><option value="<?= e($value) ?>"<?= ($form['interest'] ?? '') === $value ? ' selected' : '' ?>><?= e($label) ?></option><?php endforeach; ?></select><?= $fieldError('interest') ?></div>
+    <div class="field"><label for="callback-<?= e($type) ?>">Preferred contact time <span class="optional">Optional</span></label><select id="callback-<?= e($type) ?>" name="preferred_callback"><option value="">Any convenient time</option><?php foreach (['Morning', 'Afternoon', 'Evening'] as $slot): ?><option value="<?= e($slot) ?>"<?= ($form['preferred_callback'] ?? '') === $slot ? ' selected' : '' ?>><?= e($slot) ?></option><?php endforeach; ?></select></div>
+    <?php if ($type === 'contact'): ?><div class="field field-full"><label for="message-contact">General message <span class="optional">Optional · no detailed medical history</span></label><textarea id="message-contact" name="message" rows="4" maxlength="1500"><?= old($form, 'message') ?></textarea></div><?php endif; ?>
+  </div>
+  <div class="consent field-full"><input id="consent-<?= e($type) ?>" type="checkbox" name="consent" value="1" required<?= !empty($form['consent']) ? ' checked' : '' ?>><label for="consent-<?= e($type) ?>">I consent to Sentra’s team contacting me about this enquiry, as explained in the <a href="<?= url('privacy-policy') ?>">Privacy Policy</a>. <span aria-hidden="true">*</span></label></div><?= $fieldError('consent') ?>
+  <button class="button" type="submit"><?= $type === 'contact' ? 'Send Enquiry' : 'Request an Appointment' ?> <span aria-hidden="true">→</span></button>
+  <p class="form-note">This is an enquiry, not a confirmed appointment or emergency service. The clinic will contact you about availability.</p>
+</form>

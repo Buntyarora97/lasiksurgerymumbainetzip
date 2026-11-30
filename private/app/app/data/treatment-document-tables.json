@@ -1,0 +1,111 @@
+{
+  "source_document": "LASIK_FINAL_Developer_Content_SEO_1794028937796.docx",
+  "tables": {
+    "lasik-types": {
+      "Master comparison table": [
+        ["Type", "Power range (approx.)", "Cornea need", "Recovery", "Flap?", "Dry eye risk", "Cost per eye (Sentra)"],
+        ["Standard LASIK (Blade-based)", "-1 to -8 D", "Normal thickness", "24-48 hrs", "Yes (blade)", "Moderate", "₹20,000-₹40,000"],
+        ["Femto-LASIK (Bladeless)", "-1 to -8 D", "Normal thickness", "24-48 hrs", "Yes (laser)", "Moderate", "₹40,000-₹65,000"],
+        ["Contoura Vision", "-1 to -10 D, with astigmatism", "Normal, slightly irregular OK", "24-48 hrs", "Yes", "Moderate", "₹55,000-₹80,000"],
+        ["SMILE", "-1 to -10 D (myopia only)", "Normal thickness", "2-4 days", "No", "Lower", "₹60,000-₹90,000"],
+        ["SILK (Next-gen flapless)", "-1 to -10 D (myopia only, confirm at consult)", "Normal thickness", "2-4 days", "No", "Lower", "₹70,000-₹1,10,000+"],
+        ["PRK / Trans-PRK", "-1 to -6 D", "Thinner corneas OK", "5-7 days", "No (surface)", "Lower initially", "₹20,000-₹30,000*"],
+        ["ICL", "High myopia/hyperopia beyond laser range", "Thin/borderline OK", "1-2 days", "N/A (implant)", "Minimal", "₹1,00,000-₹2,05,000"]
+      ],
+      "Which type for your specific situation": [
+        ["If you have…", "Often considered"],
+        ["Very high power", "ICL"],
+        ["Thin cornea", "PRK or ICL"],
+        ["Dry eye tendency", "SMILE"],
+        ["Active sports/contact sports", "SMILE or PRK"],
+        ["Significant astigmatism/irregular cornea", "Contoura Vision"],
+        ["Defence, police, pilot aspirations", "PRK or SMILE (confirm your specific service’s LASIK policy) — more →"],
+        ["Age 45+ with near-vision changes already", "RLE consultation"]
+      ]
+    },
+    "femto-lasik": {
+      "Femto vs blade (microkeratome) LASIK": [
+        ["", "Femto-LASIK (laser flap)", "Blade LASIK (microkeratome)"],
+        ["Flap precision", "Computer-controlled, highly consistent", "Mechanical, more operator-dependent"],
+        ["Flap-related complication risk", "Lower", "Relatively higher"],
+        ["Availability in Mumbai today", "Standard at most modern centres", "Largely phased out"]
+      ],
+      "Recovery timeline": [
+        ["Time", "What to expect"],
+        ["Day 1", "Mild grittiness, light sensitivity; noticeably clearer vision already"],
+        ["Day 2-3", "Most patients resume screens and light work"],
+        ["Week 1-2", "Night-time glare/halos, if present, typically starting to settle"],
+        ["Week 2-4", "Gym, swimming, driving cleared on confirmation"],
+        ["Day 30", "Vision stabilises; outcome documented"]
+      ]
+    },
+    "contoura-vision": {
+      "Contoura vs standard LASIK": [
+        ["", "Standard LASIK", "Contoura Vision"],
+        ["Based on", "Spectacle prescription", "Prescription + corneal topography"],
+        ["Best suited to", "Regular, low-astigmatism corneas", "Irregular corneas, higher astigmatism"],
+        ["Night vision outcomes", "Good for appropriate candidates", "Often particularly strong, since micro-irregularities contributing to glare/halos are also addressed"],
+        ["Cost", "Lower", "Moderately higher, reflecting the additional imaging and customisation"]
+      ],
+      "Recovery timeline": [
+        ["Time", "What to expect"],
+        ["Day 1", "Mild grittiness; clearer vision already"],
+        ["Day 2-3", "Most patients resume screens and light work"],
+        ["Week 2-4", "Driving, gym, swimming cleared on confirmation"],
+        ["Day 30", "Vision stabilises; outcome documented"]
+      ]
+    },
+    "smile-eye-surgery": {
+      "SMILE vs LASIK": [
+        ["", "SMILE", "Femto-LASIK/Contoura"],
+        ["Incision", "2-4mm keyhole", "Full corneal flap"],
+        ["Dry eye (short-term)", "Generally lower", "Moderate"],
+        ["Treats hyperopia", "Not currently", "Yes"],
+        ["Recovery to full clarity", "2-4 days", "24-48 hrs"],
+        ["Cost", "Higher", "Lower-moderate"]
+      ],
+      "Recovery timeline": [
+        ["Time", "What to expect"],
+        ["Day 1", "Mild grittiness; vision already improved"],
+        ["Day 2-4", "Vision continuing to sharpen, catching up toward Femto-level clarity"],
+        ["Week 1-2", "Reduced dry-eye symptoms typically noted versus flap-based options"],
+        ["Week 2-4", "Driving, gym, swimming cleared on confirmation"],
+        ["Day 30", "Vision stabilises; outcome documented"]
+      ]
+    },
+    "icl-surgery": {
+      "Recovery": [
+        ["Time", "What to expect"],
+        ["Day 1", "Vision often already significantly improved"],
+        ["Day 2-3", "Most patients resume normal activities"],
+        ["Week 1-2", "Follow-up to confirm lens position and eye pressure"],
+        ["Month 1", "Final outcome check"]
+      ]
+    }
+  },
+  "section_paragraphs": {
+    "lasik-types": {
+      "Master comparison table": [
+        "Exact eligibility for each is confirmed only after corneal mapping. *PRK band pending written confirmation from the clinic. Full procedure-by-procedure cost breakdown →"
+      ],
+      "SILK (Next-generation flapless)": [
+        "SILK is a newer flapless, lenticule-based laser technique in the same family as SMILE, positioned as the latest-generation platform for suitable myopic candidates.",
+        "As with SMILE, candidacy depends on your power range and corneal profile, confirmed at consultation."
+      ]
+    },
+    "contoura-vision": {
+      "What is Contoura Vision?": [
+        "Contoura Vision is a topography-guided form of LASIK. Rather than treating your spectacle prescription alone, it first builds a detailed surface map of your cornea’s unique shape, then plans the laser correction around both your refractive power and the cornea’s own micro-irregularities. — the aim is a treatment customised to your eye, not only your prescription."
+      ],
+      "Contoura cost in Mumbai": [
+        "Contoura Vision typically costs more than standard Femto-LASIK, reflecting the additional topography imaging and customised treatment planning — in the Mumbai market generally ₹55,000-₹80,000 per eye.",
+        "Full Contoura Vision cost breakdown →"
+      ]
+    },
+    "icl-surgery": {
+      "EVO ICL explained": [
+        "EVO ICL (also marketed as Visian ICL) is a widely used implantable lens design that includes a central aperture (hole) allowing natural fluid circulation inside the eye, reducing the need for a separate preparatory laser step that older ICL designs required."
+      ]
+    }
+  }
+}
