@@ -21,7 +21,7 @@ Complete framework-free website for the LASIK/refractive microsite of **Sentra E
 - `app/content.php` — original bundled editorial fallback.
 - `public` — **the only web-accessible document root**.
 - `database/schema.sql`, `database/seed.sql` — initial database installation.
-- `database/seed-blueprint-drafts.sql` — 64 complete 1,000+ word articles and 104 FAQ source rows published as visible content; unreviewed content stays noindex.
+- `database/seed-blueprint-drafts.sql` — 64 complete 1,000+ word articles and 104 FAQ source rows published as visible content; published public content is indexable, while reviewer details remain separately recorded when supplied.
 - `bin/seed-static-pages.php` — safely inserts missing static pages without overwriting existing edits.
 - `database/migrate-seo-metadata.sql`, `database/migrate-review-controls.sql`, `database/migrate-article-seo-keywords.sql` — safe metadata and editorial review migrations.
 - `bin/create-admin.php` — interactive, CLI-only administrator creation/reset.

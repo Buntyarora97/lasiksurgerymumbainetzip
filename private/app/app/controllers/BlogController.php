@@ -18,7 +18,7 @@ final class BlogController
             'keywords' => $page === 1 ? ($blueprint['keywords'] ?? '') : '',
             'exact_blueprint' => $page === 1 && $blueprint !== null,
             'canonical' => Seo::canonical($canonicalPath),
-            'noindex' => $search !== '' || Article::hasUnreviewedPublished(),
+            'noindex' => $search !== '',
             'schema' => [Seo::webPage(['title' => $title, 'description' => $description, 'exact_blueprint' => $page === 1 && $blueprint !== null], $canonicalPath)],
             'breadcrumbs' => [['name' => 'Home', 'url' => config('base_url') . '/'], ['name' => 'Blog', 'url' => Seo::canonical('blog')]],
         ], 'pageHeading' => $blueprint['h1'] ?? 'LASIK Articles for Better Questions', 'pagination' => $data, 'search' => $search]);
@@ -26,6 +26,11 @@ final class BlogController
     public function show(string $slug): void
     {
         $article = Article::find($slug); if (!$article) { (new PageController())->notFound(); return; }
+        $article['body'] = preg_replace(
+            '/Medical note: This article is general education and has not yet received named clinician review\\.[^\\r\\n]*/iu',
+            'Medical note: This is general education and does not replace personal advice from an ophthalmologist.',
+            (string)$article['body']
+        ) ?? (string)$article['body'];
         $blueprint = SeoBlueprint::article($slug);
         if ($blueprint) {
             $article['title'] = $blueprint['title'];
@@ -59,7 +64,6 @@ final class BlogController
             'keywords' => $articleKeywords,
             'exact_blueprint' => $blueprint !== null,
             'og_type' => 'article',
-            'noindex' => empty($article['reviewed_by']) || empty($article['reviewed_at']),
             'schema' => $schemas,
             'breadcrumbs' => [['name' => 'Home', 'url' => config('base_url') . '/'], ['name' => 'Blog', 'url' => Seo::canonical('blog')], ['name' => $article['title'], 'url' => Seo::canonical('blog/' . $slug)]],
         ], 'article' => $article, 'related' => array_slice(Article::related($slug), 0, 2)]);

@@ -1,4 +1,5 @@
 <?php
+$slug = $canonicalSlug ?? ($slug ?? '');
 $isLasikGuide = ($slug ?? '') === 'lasik-surgery-mumbai';
 $treatmentSlugs = [
   'lasik-types',
@@ -19,6 +20,9 @@ $patientGuideSlugs = [
   'lasik-vs-glasses-vs-contact-lenses', 'femto-lasik-vs-contoura-vision', 'conditions/myopia',
   'conditions/hyperopia', 'conditions/astigmatism', 'conditions/high-myopia', 'conditions/thin-cornea',
   'dry-eye-treatment', 'lasik-surgery-malad', 'lasik-for-outstation-patients',
+  'lasik-surgery-andheri', 'lasik-surgery-borivali', 'lasik-surgery-goregaon',
+  'lasik-surgery-jogeshwari', 'lasik-surgery-kandivali', 'lasik-surgery-mira-road-vasai-virar',
+  'lasik-in-malad-west',
   // Legacy records remain renderable while canonical redirects are applied.
   'pre-lasik-eye-tests', 'lasik-recovery-and-aftercare', 'lasik-risks-and-side-effects', 'lasik-in-malad-east'
 ];
@@ -27,7 +31,12 @@ $isPatientGuideComparison = in_array($slug ?? '', [
   'lasik-vs-contoura-vs-icl', 'lasik-vs-smile', 'lasik-vs-icl', 'lasik-vs-prk',
   'contoura-vs-smile', 'lasik-vs-glasses-vs-contact-lenses', 'femto-lasik-vs-contoura-vision'
 ], true);
-$isPatientGuidePlace = in_array($slug ?? '', ['lasik-surgery-malad', 'lasik-in-malad-east', 'lasik-for-outstation-patients'], true);
+$isPatientGuidePlace = in_array($slug ?? '', [
+  'lasik-surgery-malad', 'lasik-in-malad-east', 'lasik-for-outstation-patients',
+  'lasik-surgery-andheri', 'lasik-surgery-borivali', 'lasik-surgery-goregaon',
+  'lasik-surgery-jogeshwari', 'lasik-surgery-kandivali', 'lasik-surgery-mira-road-vasai-virar',
+  'lasik-in-malad-west',
+], true);
 $isPatientGuideCondition = str_starts_with($slug ?? '', 'conditions/');
 $patientGuideClass = 'patient-guide--' . str_replace('/', '-', $slug ?? '');
 $patientGuideVariant = $isPatientGuideComparison ? 'patient-guide-comparison' : ($isPatientGuideCondition || $isPatientGuidePlace ? 'patient-guide-context' : 'patient-guide-article');
@@ -141,6 +150,9 @@ $imageCaption = $page['image_caption'] ?? ($officialImage ? 'Official Sentra sou
 <?php if (!empty($page['table'])): ?><div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable procedure comparison"><table><caption>Educational comparison—individual recommendations vary</caption><thead><tr><?php foreach ($page['table']['headers'] as $header): ?><th><?= e($header) ?></th><?php endforeach; ?></tr></thead><tbody><?php foreach ($page['table']['rows'] as $row): ?><tr><?php foreach ($row as $i => $cell): ?><?= $i === 0 ? '<th>' . e($cell) . '</th>' : '<td>' . e($cell) . '</td>' ?><?php endforeach; ?></tr><?php endforeach; ?></tbody></table></div><?php endif; ?>
 <div class="medical-note"><h2>Medical information &amp; sources</h2><p>This page provides general patient education and does not diagnose candidacy or replace an ophthalmologist’s examination. Clinical content requires final treating-doctor approval before launch.</p><ul><li><a href="https://www.aao.org/eye-health/glasses-contacts/lasik" rel="noopener external">American Academy of Ophthalmology: LASIK</a></li><li><a href="https://www.fda.gov/medical-devices/lasik/when-lasik-not-me" rel="noopener external">US FDA: When LASIK may not be appropriate</a></li><li><a href="https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me" rel="noopener external">US FDA: LASIK risks and choosing a doctor</a></li></ul></div>
 </div><aside class="content-aside"><div class="aside-card"><h2>Plan your evaluation</h2><p>Bring your glasses, recent prescriptions and previous eye reports.</p><a class="button" href="<?= url('book-lasik-evaluation') ?>">Request an Appointment</a><a href="tel:<?= e(preg_replace('/[^+\d]/', '', clinic_public_primary_phone())) ?>"><?= e(clinic_public_primary_phone()) ?></a></div><nav class="related-nav" aria-label="Related patient guides"><h2>Continue reading</h2><a href="<?= url('am-i-eligible-for-lasik') ?>">Eligibility questions</a><a href="<?= url('pre-lasik-evaluation') ?>">Pre-LASIK evaluation</a><a href="<?= url('after-lasik-symptoms') ?>">Symptoms after LASIK</a><a href="<?= url('lasik-enhancement') ?>">Power changes after LASIK</a><a href="<?= url('lasik-types') ?>">Compare procedure types</a><a href="<?= url('lasik-vs-icl') ?>">LASIK vs ICL</a><a href="<?= url('lasik-vs-prk') ?>">LASIK vs PRK</a><a href="<?= url('conditions/thin-cornea') ?>">Thin-cornea questions</a><a href="<?= url('conditions/high-myopia') ?>">High-myopia guide</a><a href="<?= url('lasik-surgery-cost-mumbai') ?>">Cost &amp; written estimates</a><a href="<?= url('smile-eye-surgery-cost-mumbai') ?>">SMILE quote guide</a><a href="<?= url('femto-lasik-cost-mumbai') ?>">Femto LASIK quote guide</a><a href="<?= url('icl-surgery-cost-mumbai') ?>">ICL quote guide</a><a href="<?= url('lasik-cost-calculator') ?>">Compare your own costs</a><a href="<?= url('lasik-for-outstation-patients') ?>">Outstation visit planning</a></nav></aside></div></article>
+<?php endif; ?>
+<?php if (!empty($relatedLinks)): ?>
+  <?php render('components/seo-related-links', ['relatedLinks' => $relatedLinks, 'currentSlug' => $canonicalSlug ?? $slug ?? '']); ?>
 <?php endif; ?>
 <?php if (!empty($faqs)): ?><section class="section section-mist"><div class="container faq-layout"><div><span class="eyebrow">RELATED QUESTIONS</span><h2>Before Your Consultation</h2><a class="text-link" href="<?= url('lasik-faqs') ?>">Read all patient FAQs <span aria-hidden="true">→</span></a></div><?php render('components/faq', ['faqs' => array_slice($faqs, 0, 3)]); ?></div></section><?php endif; ?>
 <?php render('components/cta'); ?>

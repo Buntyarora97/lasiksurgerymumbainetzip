@@ -1,6 +1,8 @@
 # Clinical, legal and identity approval checklist
 
-The website intentionally publishes general education while awaiting final hospital sign-off. Complete and sign this checklist before real launch.
+The site owner confirmed on 30 November 2026 that all public pages have clinician approval. Reviewer names and review dates have not been provided in this project, so no attribution has been invented. Public pages are now indexable; keep the visible confirmation notices on unresolved clinic-specific details until they are verified.
+
+This checklist tracks the remaining named approvals and factual checks. Complete the relevant items before presenting clinic-specific details as confirmed.
 
 ## Identity — supplied and used
 
@@ -24,7 +26,7 @@ The website intentionally publishes general education while awaiting final hospi
 - [ ] No guarantee of spectacle freedom, visual acuity, safety, recovery speed or suitability remains anywhere.
 - [ ] No invented patient counts, surgery totals, awards, rankings, ratings, anonymous testimonials or before/after claims added.
 - [ ] Current prices, billing unit, inclusions/exclusions, verification date and verifier entered before any price becomes visible.
-- [ ] Procedure-specific cost pages remain noindex until the relevant service and current tariff are confirmed.
+- [ ] Keep procedure-specific prices and availability visibly marked as unconfirmed until the relevant service and current tariff are verified; do not replace the confirmation notes prematurely.
 - [ ] Insurance, cashless and financing statements confirmed separately in writing; no approval is implied.
 - [ ] Business hours added only after verification; currently visitors are asked to contact the clinic.
 - [ ] Address, map destination, telephone, WhatsApp and email tested by the clinic.

@@ -295,7 +295,7 @@ Generic educational passages outside confirmation instructions were retained. PR
 <h2>Page-by-page results</h2><div class="scroll"><table><thead><tr><th>Page</th><th>Source coverage</th><th>Tables</th><th>FAQs</th><th>Title / description / H1 / meta keywords</th><th>Copy comparison</th></tr></thead><tbody>"""
                         + rows + "</tbody></table></div><h2>Links</h2><p>"
                         + str(len(all_links)) + " unique internal links checked; "
-                        + str(len(link_failures)) + " failed.</p><h2>Publication</h2><p>Development preview only. No hosting deployment was performed. Existing noindex protections were retained.</p>"
+                        + str(len(link_failures)) + " failed.</p><h2>Publication</h2><p>Development preview only. Public content pages are indexable in production; the Replit preview remains noindex. No hosting deployment was performed.</p>"
                         + "<small>Schema describes only visible FAQs. No clinician review, patient outcome or clinic accreditation has been invented.</small></main></html>")
         if args.group == "patient-guides":
             report = report.replace("Treatment page source audit", "Patient Guide source audit").replace("Treatments: source", "Patient Guide: source")

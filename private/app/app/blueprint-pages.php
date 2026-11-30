@@ -44,9 +44,9 @@ return [
         [
             ['What a lenticule procedure does', "Lenticule procedures use a femtosecond laser to create a small piece of corneal tissue that is removed through a small opening. Exact software, tissue profile, approved indications and clinical evidence depend on the named platform and current regulatory information.\n\nDo not assume that a procedure name means a particular device is available at a clinic."],
             ['SILK, SMILE and LASIK are different discussions', "LASIK reshapes the cornea under a flap. SMILE and SILK are lenticule procedures, but their platforms and approved treatment ranges are not automatically identical. There is no universal winner: prescription, corneal shape, ocular surface, occupation and the surgeon’s assessment guide comparisons.\n\nAsk the clinic which exact platform is used, who performs the procedure, which prescriptions it treats and how follow-up is arranged."],
-            ['Availability and suitability', "This page does not confirm that SILK is performed at Sentra Clinic & Hospital. Contact the clinic for current service information before planning or paying for an evaluation. A complete examination is needed even when a procedure is available.\n\nThis page is hidden from search results until the clinic confirms the service and a clinician reviews the content."],
+            ['Availability and suitability', "This page does not confirm that SILK is performed at Sentra Clinic & Hospital. Contact the clinic for current service information before planning or paying for an evaluation. A complete examination is needed even when a procedure is available."],
         ],
-        ['noindex' => true, 'note' => 'Clinic availability and named clinician review are pending. This is not a confirmed Sentra service.', 'image' => 'ophthalmic-diagnostic-test.webp'],
+        ['note' => 'Clinic availability is unconfirmed; this page does not claim that Sentra provides this service.', 'image' => 'ophthalmic-diagnostic-test.webp'],
     ),
     'after-lasik-symptoms' => $page(
         'Symptoms After LASIK: Normal, Watch, or Call Now',
@@ -58,7 +58,7 @@ return [
             ['Symptoms that still deserve a call', "Blur that is worsening rather than improving, persistent light sensitivity, increasing watering, new discomfort or symptoms that differ from the expected instructions should be discussed with the treating team. A clinician can decide whether an examination is needed.\n\nDo not start, stop or change eye drops based only on website advice."],
             ['What to tell the clinician', "Share when the symptom began, whether it is getting better or worse, which eye is affected, the drops being used and any recent injury or missed follow-up. Keep your surgery and medication details available.\n\nThis symptom guide is general education, not a diagnosis or a substitute for your surgeon’s aftercare plan."],
         ],
-        ['noindex' => true, 'review_status' => 'Clinician review is required before this symptom guide is indexed.', 'image' => 'patient-speaking-with-ophthalmologist.webp'],
+        ['image' => 'patient-speaking-with-ophthalmologist.webp'],
     ),
     'smile-eye-surgery-cost-mumbai' => $page(
         'SMILE Eye Surgery Cost in Mumbai: Written Quote Guide',
@@ -70,7 +70,7 @@ return [
             ['What a written estimate should specify', "Request the amount for one eye or both eyes, the evaluation fee, diagnostic tests, medicines, planned follow-up visits, taxes or other charges, and what happens if the recommendation changes after testing. Ask how any later enhancement or complication-related care is billed.\n\nNo price, EMI, insurance approval or package inclusion is verified on this page."],
             ['Compare scope, not just the headline', "Compare the written scope and the recommended procedure, not an advertisement. Ask the billing team to explain exclusions and how long the estimate remains valid.\n\nFor background, see the main cost guide and the educational SMILE overview. Confirm clinic availability directly before booking."],
         ],
-        ['noindex' => true, 'note' => 'Current clinic pricing and service availability are not yet verified.', 'image' => 'cost-discussion-indian-patient.webp', 'image_alt' => 'Illustrative discussion of a written eye-care estimate'],
+        ['note' => 'Current clinic pricing and service availability are not yet verified.', 'image' => 'cost-discussion-indian-patient.webp', 'image_alt' => 'Illustrative discussion of a written eye-care estimate'],
     ),
     'femto-lasik-cost-mumbai' => $page(
         'Femto (Bladeless) LASIK Cost in Mumbai: Quote Guide',
@@ -82,7 +82,7 @@ return [
             ['Check the complete quote', "Ask whether the estimate covers one eye or both, diagnostic testing, the procedure, medicines, planned reviews and any later enhancement discussion. Confirm taxes, validity dates and possible additional charges in writing.\n\nThis site does not publish an unverified price or claim that every package includes the same services."],
             ['Femto and Contoura are not synonyms', "Femtosecond laser flap creation and topography-guided treatment refer to different parts of planning or treatment. A clinic may combine approaches, but the exact recommendation and availability must be confirmed.\n\nRead the procedure comparison and ask the clinic to explain the written quote line by line."],
         ],
-        ['noindex' => true, 'note' => 'Current clinic pricing is not yet verified.', 'image' => 'cost-discussion-indian-patient.webp'],
+        ['note' => 'Current clinic pricing is not yet verified.', 'image' => 'cost-discussion-indian-patient.webp'],
     ),
     'icl-surgery-cost-mumbai' => $page(
         'ICL Surgery Cost in Mumbai: Price and Quote Guide',
@@ -94,7 +94,7 @@ return [
             ['Why ICL is not priced like laser treatment', "An ICL is placed inside the eye and involves lens selection and intraocular measurements. LASIK reshapes the cornea. The clinical steps, device or lens costs and follow-up questions therefore differ; a generic comparison may omit important details.\n\nThe surgeon should explain the options and their distinct risks before any payment decision."],
             ['Compare a complete plan', "Ask for the proposed procedure, billing unit, included diagnostics, medicines, follow-up schedule, exclusions and quote validity in writing. Compare the complete plan with alternatives only after you understand why each is or is not suitable.\n\nSee the LASIK-versus-ICL guide and the main cost page for questions to take to your appointment."],
         ],
-        ['noindex' => true, 'note' => 'Current clinic pricing and lens details are not yet verified.', 'image' => 'cost-discussion-indian-patient.webp'],
+        ['note' => 'Current clinic pricing and lens details are not yet verified.', 'image' => 'cost-discussion-indian-patient.webp'],
     ),
     'lasik-cost-calculator' => $page(
         'LASIK Cost Calculator: Compare Your Own Quote and Lens Spend',
@@ -311,9 +311,9 @@ return [
         [
             ['Confirm whether travel makes sense', "Ask the clinic whether the service you want is currently available, what an evaluation involves and which records to bring. The clinician may advise further tests or a treatment other than the one you expected.\n\nDo not book travel around an assumed eligibility decision."],
             ['Plan a visit from Thane', "The listed address is Shah Arcade 2, 002, First Floor, B Wing, Rani Sati Road, Malad East, Mumbai 400097. Check current maps and transport details for your own starting point; this site does not state a fixed travel time.\n\nNo patient story or outcome from Thane is claimed."],
-            ['Follow-up and alternatives', "Before any procedure, ask what in-person reviews may be required and how travel should be planned. Continued glasses, contact lenses, waiting or another treatment may be appropriate.\n\nThis page is hidden from search until the clinic has real local experience and approves a distinct service-area page."],
+            ['Follow-up and alternatives', "Before any procedure, ask what in-person reviews may be required and how travel should be planned. Continued glasses, contact lenses, waiting or another treatment may be appropriate.\n\nThis is travel-planning information for a Malad East clinic, not a claim of a Thane branch or local patient outcomes."],
         ],
-        ['noindex' => true, 'note' => 'Hidden from search pending clinic approval and genuine local patient information.', 'image' => 'family-discussing-eye-care.webp'],
+        ['note' => 'Travel-planning information only; no local branch or patient outcomes are claimed.', 'image' => 'family-discussing-eye-care.webp'],
     ),
     'lasik-surgery-navi-mumbai' => $page(
         'LASIK Surgery Information for Navi Mumbai Patients',
@@ -323,9 +323,9 @@ return [
         [
             ['Confirm service and appointment details', "Ask the clinic which procedures are currently available, what an in-person evaluation includes and whether your previous reports are useful. No remote review can confirm candidacy.\n\nThe clinician may recommend another visit, further tests, continued lenses or no surgery."],
             ['Plan travel from your own location', "Sentra Clinic & Hospital is at Shah Arcade 2, 002, First Floor, B Wing, Rani Sati Road, Malad East, Mumbai 400097. Use current route information and confirm the appointment before travel; this site does not promise a fixed journey time.\n\nNo local branch or Navi Mumbai patient outcome is claimed."],
-            ['Plan follow-up before deciding', "Ask how many in-person visits may be required for your proposed pathway and what arrangements are needed after treatment. Make flexible travel plans and follow written clinician instructions.\n\nThis page is hidden from search until the clinic approves a distinct service-area page with genuine local information."],
+            ['Plan follow-up before deciding', "Ask how many in-person visits may be required for your proposed pathway and what arrangements are needed after treatment. Make flexible travel plans and follow written clinician instructions.\n\nThis is travel-planning information for a Malad East clinic, not a claim of a Navi Mumbai branch or local patient outcomes."],
         ],
-        ['noindex' => true, 'note' => 'Hidden from search pending clinic approval and genuine local patient information.', 'image' => 'family-discussing-eye-care.webp'],
+        ['note' => 'Travel-planning information only; no local branch or patient outcomes are claimed.', 'image' => 'family-discussing-eye-care.webp'],
     ),
     'lasik-surgery-vasai-virar' => $page(
         'LASIK Surgery Information for Vasai, Virar and Nalasopara Patients',
@@ -339,6 +339,19 @@ return [
         ],
         ['image' => 'indian-woman-city-commute.webp'],
     ),
+    'lasik-surgery-mira-road-vasai-virar' => $page(
+        'LASIK Evaluation for Mira Road, Bhayandar, Vasai and Virar Patients',
+        'LASIK for Mira Road and Vasai-Virar | Sentra Malad East',
+        'Patients from Mira Road, Bhayandar, Vasai and Virar can plan a visit to Sentra in Malad East. Confirm routes, services and appointment details before travelling.',
+        'Sentra lists its refractive clinic in Malad East. Patients from Mira Road, Bhayandar, Vasai and Virar should confirm appointment availability and travel details before visiting.',
+        [
+            ['Clinic location and travel planning', "The clinic listed on this website is at Shah Arcade 2, 002, First Floor, B Wing, Rani Sati Road, Malad East, Mumbai 400097. Check current travel information from your own starting point; route conditions and travel times change.\n\nThis is a visit-planning guide, not a claim of a local branch or a fixed journey time."],
+            ['Before making the trip', "Contact the clinic to confirm appointment availability, current services, evaluation requirements and any fee. Bring your spectacles, recent prescriptions and previous eye reports if available.\n\nAn online enquiry is not a confirmed appointment, and an evaluation does not guarantee that a procedure will be recommended."],
+            ['Understand the evaluation and follow-up', "An ophthalmologist may review prescription stability, corneal measurements, tear film and overall eye health. Further testing, another visit, a different option or no surgery may be advised.\n\nAsk about likely in-person follow-up and travel arrangements before making non-refundable plans."],
+            ['Related visit information', "See the Malad East clinic guide for location information, the pre-LASIK evaluation guide for preparation questions and the contact page to confirm current details."]
+        ],
+        ['note' => 'Travel-planning information only; no local branch or fixed travel time is promised.', 'image' => 'indian-woman-city-commute.webp', 'image_alt' => 'Illustrative city travel planning for an eye-care visit']
+    ),
     'hi/lasik-surgery-mumbai' => $page(
         'मुंबई में लेसिक सर्जरी: आँखों की जाँच के बाद सही निर्णय',
         'मुंबई में लेसिक सर्जरी | चश्मे के विकल्प | सेंट्रा, मालाड',
@@ -347,9 +360,9 @@ return [
         [
             ['लेसिक क्या है', "लेसिक में कॉर्निया की सतह का आकार बदला जाता है ताकि कुछ प्रकार के नंबर कम हो सकें। जाँच में नंबर की स्थिरता, कॉर्निया, आँसू की परत और आँखों का स्वास्थ्य देखा जा सकता है।\n\nवेबसाइट की जानकारी डॉक्टर की जाँच या व्यक्तिगत सलाह का विकल्प नहीं है।"],
             ['कौन-से विकल्प पूछें', "जाँच के अनुसार लेसिक, अन्य प्रक्रिया, चश्मा या कॉन्टैक्ट लेंस जारी रखना, या इलाज को टालना चर्चा में आ सकता है। कोई एक नंबर या ऑनलाइन प्रश्नावली पात्रता तय नहीं करती।\n\nक्लिनिक से वर्तमान सेवा, जाँच और लिखित अनुमान की पुष्टि करें।"],
-            ['जोखिम और अगला कदम', "सूखापन, चमक या हेलो, बचा हुआ नंबर और अन्य जटिलताएँ संभव हैं। परिणाम और रिकवरी हर व्यक्ति में अलग हो सकते हैं।\n\nयह हिंदी पृष्ठ मूल भाषा समीक्षा की प्रतीक्षा में है और तब तक खोज इंजनों से छिपा रहेगा।"],
+            ['जोखिम और अगला कदम', "सूखापन, चमक या हेलो, बचा हुआ नंबर और अन्य जटिलताएँ संभव हैं। परिणाम और रिकवरी हर व्यक्ति में अलग हो सकते हैं।"],
         ],
-        ['lang' => 'hi-IN', 'noindex' => true, 'review_status' => 'प्रकाशन से पहले हिंदी भाषा और चिकित्सकीय समीक्षा आवश्यक है।', 'image' => 'indian-patient-eye-consultation.webp'],
+        ['lang' => 'hi-IN', 'image' => 'indian-patient-eye-consultation.webp'],
     ),
     'mr/lasik-surgery-mumbai' => $page(
         'मुंबईत लेसिक शस्त्रक्रिया: तपासणीनंतर योग्य निर्णय',
@@ -359,8 +372,8 @@ return [
         [
             ['लेसिक म्हणजे काय', "लेसिकमध्ये कॉर्नियाच्या पृष्ठभागाचा आकार बदलून काही प्रकारचा चष्म्याचा नंबर कमी करण्याचा प्रयत्न केला जातो. तपासणीत नंबरची स्थिरता, कॉर्निया, अश्रूंचा थर आणि डोळ्यांचे आरोग्य पाहिले जाऊ शकते.\n\nवेबसाइटवरील माहिती वैयक्तिक तपासणी किंवा डॉक्टरांच्या सल्ल्याची जागा घेत नाही."],
             ['कोणते पर्याय विचारावेत', "तपासणीनुसार लेसिक, दुसरी प्रक्रिया, चष्मा किंवा कॉन्टॅक्ट लेन्स सुरू ठेवणे, अथवा उपचार पुढे ढकलणे याबद्दल चर्चा होऊ शकते. एकच नंबर किंवा ऑनलाइन प्रश्नावली पात्रता ठरवत नाही.\n\nसेवा उपलब्धता, तपासणी आणि लेखी खर्चाचा अंदाज क्लिनिककडून तपासा."],
-            ['धोके आणि पुढचे पाऊल', "डोळे कोरडे होणे, प्रकाशाभोवती वलय, उरलेला नंबर किंवा इतर गुंतागुंत होऊ शकते. परिणाम आणि बरे होण्याचा कालावधी प्रत्येक व्यक्तीनुसार बदलतो.\n\nहा मराठी मजकूर भाषिक व वैद्यकीय पुनरावलोकनाची वाट पाहत आहे; तोपर्यंत शोध परिणामांत दाखवला जाणार नाही."],
+            ['धोके आणि पुढचे पाऊल', "डोळे कोरडे होणे, प्रकाशाभोवती वलय, उरलेला नंबर किंवा इतर गुंतागुंत होऊ शकते. परिणाम आणि बरे होण्याचा कालावधी प्रत्येक व्यक्तीनुसार बदलतो."],
         ],
-        ['lang' => 'mr-IN', 'noindex' => true, 'review_status' => 'प्रकाशनापूर्वी मराठी भाषा आणि वैद्यकीय पुनरावलोकन आवश्यक आहे.', 'image' => 'indian-patient-eye-consultation.webp'],
+        ['lang' => 'mr-IN', 'image' => 'indian-patient-eye-consultation.webp'],
     ),
 ];

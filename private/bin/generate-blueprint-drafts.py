@@ -692,7 +692,7 @@ def main() -> None:
         blogs = workbook_rows(book, 7)[2:]
         faqs = workbook_rows(book, 8)[2:]
     statements = [
-        "-- Workbook content is visible as published education; unreviewed pages remain noindex.",
+        "-- Workbook content is visible as published education; published public content is indexable.",
         "-- Never add clinician-review attribution unless an actual clinician completed the review.",
         "-- This seed only upserts workbook articles and FAQs; unrelated records are preserved.",
         "",

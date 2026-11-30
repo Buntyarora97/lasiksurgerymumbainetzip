@@ -23,7 +23,7 @@ In cPanel → MySQL Databases:
 2. Create a long, random database password and a dedicated user.
 3. Grant that user privileges on this database only.
 4. In phpMyAdmin select the database, import `database/schema.sql`, then import `database/seed.sql` **once on the new database**. Reseeding FAQs/content can overwrite editorial work.
-After configuring the database, run `php bin/seed-static-pages.php` from the project root. It adds missing pages only and does not replace existing editorial changes. Import `database/migrate-seo-metadata.sql`, `database/migrate-review-controls.sql`, and `database/migrate-article-seo-keywords.sql`, then import `database/seed-blueprint-drafts.sql`. The seed makes 64 complete 1,000+ word articles and 104 FAQ source rows visible; exact question duplicates already present are skipped. Articles and the FAQ page remain noindex until a named clinician review is recorded.
+After configuring the database, run `php bin/seed-static-pages.php` from the project root. It adds missing pages only and does not replace existing editorial changes. Import `database/migrate-seo-metadata.sql`, `database/migrate-review-controls.sql`, and `database/migrate-article-seo-keywords.sql`, then import `database/seed-blueprint-drafts.sql`. The seed makes 64 complete 1,000+ word articles and 104 FAQ source rows visible; exact question duplicates already present are skipped. Published public pages, articles and FAQs are indexable. Reviewer names and dates are shown only when recorded; do not invent attribution.
 
 No database is created by the SQL files themselves because shared hosts prefix database names.
 

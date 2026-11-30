@@ -1,0 +1,1 @@
+- [Search indexing approval](search-indexing-approval.md) — public page content was approved for indexing; keep unverified clinic-specific details visibly marked.

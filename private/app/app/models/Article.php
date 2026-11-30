@@ -59,13 +59,10 @@ final class Article
                 FROM articles a
                 LEFT JOIN media_assets m ON m.id = a.cover_image_id AND m.approval_status = 'approved'
                 WHERE a.status = 'published' AND a.published_at <= NOW()
-                  AND a.reviewed_by IS NOT NULL AND a.reviewed_at IS NOT NULL
                 ORDER BY a.published_at DESC, a.id DESC");
         }
         return array_values(array_filter(self::fallback(), fn($article) =>
             ($article['status'] ?? 'published') === 'published'
-            && !empty($article['reviewed_by'])
-            && !empty($article['reviewed_at'])
         ));
     }
     public static function hasUnreviewedPublished(): bool

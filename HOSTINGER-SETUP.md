@@ -67,9 +67,13 @@ one-time HTTPS setup page, so they are not shared or stored in the package.
 - Set `public_html/uploads/` to writable only if image uploads need it; use
   `755` first and `775` only if Hostinger requires it.
 - Arrange backups for the database and `public_html/uploads/`.
-- The site's FAQs and educational articles remain `noindex` until a named
-  clinician review is recorded; see `private/docs/CONTENT_REVIEW.md`.
+- Public content pages and published articles are indexable in this version;
+  the admin area, thank-you page and 404 page remain excluded from search.
+  After uploading the updated files, submit `https://your-domain.example/sitemap.xml`
+  in Google Search Console. A sitemap helps discovery but does not guarantee
+  that Google will index every URL.
 
 For official Hostinger steps, see the File Manager, MySQL Databases, domain
-connection and SSL guides in Hostinger's help centre. Prices and
-clinical/service claims still require clinic verification before publication.
+connection and SSL guides in Hostinger's help centre. Unverified prices and
+service details remain visibly marked for confirmation and must not be
+presented as confirmed clinic claims.

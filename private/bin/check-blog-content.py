@@ -127,7 +127,7 @@ def main():
             "required_link": row["O"],
             "required_link_in_first_150_words": first_link is not None and first_link <= 150,
             "generic_template_detected": "What the question is really asking" in page.body,
-            "noindex_for_clinician_review": "noindex" in robots,
+            "indexable": "noindex" not in robots,
         })
     failures = []
     for link in sorted(links):
@@ -152,7 +152,7 @@ def main():
         and all(r["meets_implementation_minimum"] for r in results)
         and all(r["required_link_in_first_150_words"] for r in results)
         and not any(r["generic_template_detected"] for r in results)
-        and all(r["noindex_for_clinician_review"] for r in results)
+        and all(r["indexable"] for r in results)
         and not failures
     )
     output = {
@@ -165,9 +165,9 @@ def main():
         "minimum_1500_matches": sum(r["meets_implementation_minimum"] for r in results),
         "early_link_matches": sum(r["required_link_in_first_150_words"] for r in results),
         "generic_template_count": sum(r["generic_template_detected"] for r in results),
-        "noindex_for_clinician_review": sum(r["noindex_for_clinician_review"] for r in results),
+        "indexable_articles": sum(r["indexable"] for r in results),
         "complete": valid,
-        "source_note": "The workbook supplied briefs and SEO fields, not finished article text. These are new drafts based on those briefs; they are not source-exact transcriptions and still require named clinician review.",
+        "source_note": "The workbook supplied briefs and SEO fields, not finished article text. These are new drafts based on those briefs; they are not source-exact transcriptions. The site owner confirmed public content is approved for indexing.",
     }
     print(json.dumps(output, ensure_ascii=False, indent=2))
     rows = "".join(
@@ -177,13 +177,13 @@ def main():
         + "</td><td>" + ("Matched" if r["required_link_in_first_150_words"] else "Missing or too late")
         + "</td><td>" + ("Within range" if r["word_count_in_range"] else "Outside range")
         + "</td><td>" + ("Repeated template" if r["generic_template_detected"] else "Topic-specific draft")
-        + "</td><td>" + ("Noindex; review pending" if r["noindex_for_clinician_review"] else "Review gate missing")
+        + "</td><td>" + ("Indexable" if r["indexable"] else "Unexpected noindex")
         + "</td></tr>" for r in results
     )
     report = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Blog content source audit</title><style>body{margin:0;padding:clamp(16px,4vw,48px);background:#faf9f4;color:#173f50;font:16px/1.6 system-ui}main{max-width:1250px;margin:auto}h1{line-height:1.2}.note{padding:20px;background:#edf4f1;border-left:4px solid #b99a61}.scroll{overflow:auto}table{border-collapse:collapse;min-width:1000px;background:#fffefa;width:100%}th,td{padding:12px;border:1px solid #d7e2dc;text-align:left;vertical-align:top}th{background:#173f50;color:white}</style>
-<main><h1>Blog content: brief-based draft audit</h1><div class="note"><strong>Drafts are not clinician-reviewed.</strong><p>""" + html.escape(output["source_note"]) + """</p><p>The audit checks all 64 workbook briefs, page metadata, word ranges, required early links, internal-link responses and the noindex gate. The workbook's planned reviewer is not treated as evidence of an actual review.</p></div>
-<h2>Results for all 64 blog URLs</h2><div class="scroll"><table><thead><tr><th>Article</th><th>SEO / H1 / URL</th><th>Approximate words / requested range</th><th>Required early link</th><th>Word range</th><th>Body finding</th><th>Indexing safeguard</th></tr></thead><tbody>""" + rows + """</tbody></table></div><h2>Internal links</h2><p>""" + str(len(links)) + " unique article-body links checked; " + str(len(failures)) + """ failed.</p><h2>Before indexing</h2><p>A named ophthalmologist must review the final copy, confirm medical accuracy and sources, and record the actual reviewer and date. Until then, these pages remain noindex. No production deployment was performed.</p></main></html>"""
+<main><h1>Blog content: brief-based draft audit</h1><div class="note"><strong>Indexing approval</strong><p>""" + html.escape(output["source_note"]) + """</p><p>The audit checks all 64 workbook briefs, page metadata, word ranges, required early links, internal-link responses and public-page indexability. Reviewer details are not fabricated when they have not been recorded.</p></div>
+<h2>Results for all 64 blog URLs</h2><div class="scroll"><table><thead><tr><th>Article</th><th>SEO / H1 / URL</th><th>Approximate words / requested range</th><th>Required early link</th><th>Word range</th><th>Body finding</th><th>Indexability</th></tr></thead><tbody>""" + rows + """</tbody></table></div><h2>Internal links</h2><p>""" + str(len(links)) + " unique article-body links checked; " + str(len(failures)) + """ failed.</p><h2>Next step</h2><p>Submit the XML sitemap in Google Search Console after deploying. Search engines decide whether to index each URL; no sitemap can guarantee inclusion. No production deployment was performed.</p></main></html>"""
     path = ROOT / options.report
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(report)

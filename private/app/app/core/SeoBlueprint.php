@@ -469,10 +469,8 @@ final class SeoBlueprint
             $clientCopy = PatientGuideDocument::restore($slug, $clientCopy, self::clientCopy()['pages'], $page);
         }
         if ($clientCopy !== null) {
-            // Keep supplied educational pages publicly accessible but out of
-            // search until the clinic records the required clinical and
-            // operational verification; this is not a draft or route gate.
-            $page['noindex'] = true;
+            // Public page copy has been approved for indexing. Keep unresolved
+            // clinic-specific details clearly marked in the visible content.
             $clientCopy = self::sanitizeUnconfirmedClaims($slug, $clientCopy);
             $supplements = self::supplements();
             $supplementaryBlocks = $supplements['pages'][$slug] ?? [];

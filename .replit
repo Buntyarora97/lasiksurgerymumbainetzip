@@ -1,4 +1,32 @@
-modules = ["python-base-3.13"]
+modules = ["python-base-3.13", "php-8.4"]
 [nix]
 channel = "stable-25_05"
 packages = ["unzip"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Start application"
+
+[[workflows.workflow]]
+name = "Start application"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "APP_ENV=development FORCE_HTTPS=false php -S 0.0.0.0:5000 -t public_html private/bin/replit-router.php"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[ports]]
+localPort = 5000
+externalPort = 80

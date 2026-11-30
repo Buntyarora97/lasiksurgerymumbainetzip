@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 final class PageController
 {
+    private static ?array $uploadPackLinks = null;
+
     public function show(string $slug, ?string $canonicalSlug = null): void
     {
         if ($slug === 'lasik-faqs') {
@@ -23,7 +25,6 @@ final class PageController
         if (!empty($blueprint['document_copy'])) {
             $page['document_copy'] = $blueprint['document_copy'];
             $page['intro'] = $blueprint['document_copy']['hero_intro'] ?? ($page['intro'] ?? '');
-            if (!empty($blueprint['document_copy']['requires_confirmation'])) $page['noindex'] = true;
         }
         if (empty($page['document_copy']) && in_array($canonicalSlug, PatientGuideDocument::SLUGS, true)) {
             // Three legacy dropdown URLs have no workbook SEO row. Keep their
@@ -33,11 +34,8 @@ final class PageController
                 'h1' => $page['h1'], 'description' => $page['meta'],
             ]);
             $page['intro'] = $page['document_copy']['hero_intro'];
-            $page['noindex'] = true;
         }
         $faqs = $slug === 'editorial-policy' ? [] : ($slug === 'lasik-faqs' ? Setting::faqs() : Setting::faqs($slug));
-        $unreviewedFaqs = array_filter($faqs, fn($faq) => empty($faq['reviewed_by']) || empty($faq['reviewed_at']));
-        $hasUnreviewedFaqs = $canonicalSlug === 'faq' && $unreviewedFaqs !== [];
         $schema = [Seo::webPage($page, $canonicalSlug)];
         if ($canonicalSlug === 'am-i-eligible-for-lasik' && !empty($page['document_copy']['quiz_questions'])) {
             $schema[] = [
@@ -148,6 +146,15 @@ final class PageController
             'editorial-policy' => 'pages/editorial-policy',
             default => 'pages/clinical-page'
         };
+        $relatedLinks = $this->uploadPackRelatedLinks($canonicalSlug);
+        if (!empty($page['document_copy']) && in_array($view, ['pages/clinical-page', 'pages/cost'], true)) {
+            $page['document_copy']['related_links'] = $this->mergeRelatedLinks(
+                $page['document_copy']['related_links'] ?? [],
+                $relatedLinks,
+                $canonicalSlug
+            );
+            $relatedLinks = [];
+        }
         $meta = [
             'title' => $page['title'],
             'description' => $page['meta'],
@@ -155,13 +162,40 @@ final class PageController
             'exact_blueprint' => $blueprint !== null,
             'hreflang' => $blueprint['hreflang'] ?? [],
             'canonical' => Seo::canonical($canonicalSlug),
-            'noindex' => !empty($blueprint['noindex']) || !empty($page['noindex']) || $hasUnreviewedFaqs,
             'lang' => $page['lang'] ?? 'en-IN',
             'schema' => $schema,
             'breadcrumbs' => [['name' => 'Home', 'url' => config('base_url') . '/'], ['name' => $page['h1'], 'url' => Seo::canonical($canonicalSlug)]],
         ];
         $calculator = $slug === 'lasik-cost-calculator' ? $this->calculatorInputs() : [];
-        page_view($view, ['meta' => $meta, 'page' => $page, 'slug' => $slug, 'prices' => Setting::prices(), 'doctors' => Doctor::all(), 'faqs' => $faqs, 'hasUnreviewedFaqs' => $hasUnreviewedFaqs, 'testimonials' => Setting::testimonials(), 'calculator' => $calculator]);
+        page_view($view, ['meta' => $meta, 'page' => $page, 'slug' => $slug, 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $relatedLinks, 'prices' => Setting::prices(), 'doctors' => Doctor::all(), 'faqs' => $faqs, 'testimonials' => Setting::testimonials(), 'calculator' => $calculator]);
+    }
+
+    private function uploadPackRelatedLinks(string $slug): array
+    {
+        if (self::$uploadPackLinks === null) {
+            self::$uploadPackLinks = require APP_PATH . '/data/upload-pack-related-links.php';
+        }
+        $result = [];
+        foreach (self::$uploadPackLinks[$slug] ?? [] as $link) {
+            if (!is_array($link) || count($link) < 2) continue;
+            $target = Seo::canonicalPageSlug(trim((string)$link[0], '/'));
+            if ($target === '' || $target === $slug) continue;
+            $result[] = ['slug' => $target, 'label' => trim((string)$link[1])];
+        }
+        return $result;
+    }
+
+    private function mergeRelatedLinks(array $existing, array $additional, string $currentSlug): array
+    {
+        $merged = [];
+        foreach (array_merge($existing, $additional) as $link) {
+            if (!is_array($link)) continue;
+            $target = Seo::canonicalPageSlug(trim((string)($link['slug'] ?? ''), '/'));
+            $label = trim((string)($link['label'] ?? ''));
+            if ($target === '' || $target === $currentSlug || $label === '' || isset($merged[$target])) continue;
+            $merged[$target] = ['slug' => $target, 'label' => $label];
+        }
+        return array_values($merged);
     }
 
     private function calculatorInputs(): array
@@ -193,9 +227,8 @@ final class PageController
             'Request an Eye Evaluation | Sentra Eye Hospital',
             'Request an eye evaluation at Sentra Eye Hospital, Malad East. The team will contact you about availability; this form does not confirm a slot.'
         );
-        $meta['noindex'] = true;
         $meta['schema'] = [Seo::webPage(['title' => $meta['title'], 'description' => $meta['description'], 'exact_blueprint' => $blueprint !== null], $canonicalSlug)];
-        page_view('pages/booking', ['meta' => $meta, 'pageHeading' => $blueprint['h1'] ?? 'Book a LASIK Suitability Evaluation', 'form' => $_SESSION['_form_old'] ?? [], 'errors' => $_SESSION['_form_errors'] ?? []]);
+        page_view('pages/booking', ['meta' => $meta, 'pageHeading' => $blueprint['h1'] ?? 'Book a LASIK Suitability Evaluation', 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $this->uploadPackRelatedLinks($canonicalSlug), 'form' => $_SESSION['_form_old'] ?? [], 'errors' => $_SESSION['_form_errors'] ?? []]);
         unset($_SESSION['_form_old'], $_SESSION['_form_errors']);
     }
     public function contact(string $canonicalSlug = 'contact'): void
@@ -206,9 +239,8 @@ final class PageController
             'Contact Sentra Eye Hospital in Malad East | Phone & OPD',
             'Call Sentra Eye Hospital at +91 93729 47075 or view doctor-wise OPD timings. Confirm availability before visiting; an enquiry is not a booked appointment.'
         );
-        $meta['noindex'] = true;
         $meta['schema'] = [Seo::webPage(['title' => $meta['title'], 'description' => $meta['description'], 'exact_blueprint' => $blueprint !== null], $canonicalSlug)];
-        page_view('pages/contact', ['meta' => $meta, 'pageHeading' => $blueprint['h1'] ?? 'Contact Sentra Eye Hospital', 'form' => $_SESSION['_form_old'] ?? [], 'errors' => $_SESSION['_form_errors'] ?? []]);
+        page_view('pages/contact', ['meta' => $meta, 'pageHeading' => $blueprint['h1'] ?? 'Contact Sentra Eye Hospital', 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $this->uploadPackRelatedLinks($canonicalSlug), 'form' => $_SESSION['_form_old'] ?? [], 'errors' => $_SESSION['_form_errors'] ?? []]);
         unset($_SESSION['_form_old'], $_SESSION['_form_errors']);
     }
     public function thankYou(): void
@@ -374,18 +406,11 @@ final class PageController
             'sitemap',
             'blog',
         ]);
-        $excluded = ['thank-you', '404', 'llms.txt', 'contact', 'book-appointment'];
-        if (array_filter(Setting::faqs(), fn($faq) => empty($faq['reviewed_by']) || empty($faq['reviewed_at']))) $excluded[] = 'faq';
-        if (Article::hasUnreviewedPublished()) $excluded[] = 'blog';
+        $excluded = ['thank-you', '404', 'llms.txt'];
         $paths = array_values(array_unique(array_filter($paths, fn($path) => !in_array($path, $excluded, true))));
-        return array_values(array_filter($paths, function ($path) {
-            $contentSlug = array_search($path, Seo::canonicalPagePaths(), true) ?: $path;
-            $page = Page::content($contentSlug);
-            $blueprint = SeoBlueprint::page($path);
-            $requiresConfirmation = !empty($blueprint['noindex'])
-                || !empty($blueprint['document_copy']['requires_confirmation']);
-            return empty($page['noindex']) && !$requiresConfirmation;
-        }));
+        $retiredPaths = array_keys(Seo::retiredPageRedirects());
+        $paths = array_values(array_filter($paths, fn($path) => !in_array($path, $retiredPaths, true)));
+        return $paths;
     }
     public function notFound(): void
     {

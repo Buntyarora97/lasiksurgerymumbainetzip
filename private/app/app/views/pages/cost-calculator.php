@@ -19,4 +19,5 @@
 <?php endif; ?>
 </div></div></section>
 <section class="section"><div class="container narrow"><h2>What this calculation leaves out</h2><p>It does not account for future price changes, investment returns, replacement glasses, lens solution, eye examinations, medicines, recovery, complications or any continuing need for spectacles. A clinic quote may cover different services, so compare its written inclusions and exclusions.</p><p>The calculator cannot assess whether LASIK or another procedure is appropriate. Discuss the risks, alternatives and follow-up with an ophthalmologist before deciding.</p><p><a class="text-link" href="<?= url('lasik-surgery-cost-mumbai') ?>">Read the cost and written-estimate guide <span aria-hidden="true">→</span></a></p></div></section>
+<?php render('components/seo-related-links', ['relatedLinks' => $relatedLinks ?? [], 'currentSlug' => $canonicalSlug ?? 'lasik-cost-calculator']); ?>
 <?php render('components/cta', ['heading' => 'Need a current written quote?', 'text' => 'Request an evaluation and ask the clinic to list the procedure, billing unit, inclusions and exclusions.']); ?>

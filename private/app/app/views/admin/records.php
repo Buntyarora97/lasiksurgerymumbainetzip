@@ -1,8 +1,8 @@
 <?php $v = fn(string $key, string $default = '') => e($record[$key] ?? $default); $action = '/admin/' . $type . (!empty($record['id']) ? '/' . (int)$record['id'] : ''); ?>
 <?php if ($type === 'articles'): $publishedCount = count(array_filter($rows, fn($r) => ($r['status'] ?? '') === 'published' && trim((string)($r['seo_keywords'] ?? '')) !== '')); ?>
-<section class="admin-panel"><p role="note"><?= $publishedCount ?> complete blueprint articles are published and visible. Articles without a recorded clinician review remain noindex.</p></section>
+<section class="admin-panel"><p role="note"><?= $publishedCount ?> complete blueprint articles are published and eligible for search indexing. Add reviewer details if the clinic wants named attribution on each article.</p></section>
 <?php elseif ($type === 'faqs'): $publishedCount = count(array_filter($rows, fn($r) => ($r['status'] ?? '') === 'published')); ?>
-<section class="admin-panel"><p role="note"><?= $publishedCount ?> blueprint FAQs are published and visible. The FAQ page remains noindex until named clinical review is recorded.</p></section>
+<section class="admin-panel"><p role="note"><?= $publishedCount ?> blueprint FAQs are published and eligible for search indexing.</p></section>
 <?php endif; ?>
 <section class="admin-panel"><div class="panel-head"><h2><?= $record ? 'Edit record' : 'Add new record' ?></h2><?php if ($record): ?><a href="/admin/<?= e($type) ?>">Cancel edit</a><?php endif; ?></div><form class="admin-edit" method="post" action="<?= e($action) ?>"><?= Csrf::field() ?>
 <?php if ($type === 'articles'): ?>

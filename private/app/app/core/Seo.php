@@ -36,9 +36,20 @@ final class Seo
         return self::canonicalPagePaths()[$slug] ?? $slug;
     }
 
+    public static function retiredPageRedirects(): array
+    {
+        return [
+            'lasik-surgery-dahisar' => 'lasik-surgery-borivali',
+            'lasik-surgery-mira-road-bhayandar' => 'lasik-surgery-mira-road-vasai-virar',
+            'lasik-surgery-vasai-virar' => 'lasik-surgery-mira-road-vasai-virar',
+        ];
+    }
+
     public static function preferredRedirect(string $path): ?string
     {
         $slug = trim($path, '/');
+        $retired = self::retiredPageRedirects();
+        if (isset($retired[$slug])) return '/' . $retired[$slug] . '/';
         $pagePath = self::canonicalPagePaths()[$slug] ?? null;
         if ($pagePath !== null) return '/' . $pagePath . '/';
 

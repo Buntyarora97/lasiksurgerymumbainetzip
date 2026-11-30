@@ -8,12 +8,28 @@ final class Router
     public function post(string $path, callable $handler): void { $this->routes['POST'][$path] = $handler; }
     public function dispatch(string $method, string $path): void
     {
-        $path = '/' . trim(rawurldecode(parse_url($path, PHP_URL_PATH) ?: '/'), '/');
-        if ($path === '//') $path = '/';
-        if ($path !== '/' && str_ends_with($path, '/')) { redirect(rtrim($path, '/'), 301); }
+        $parts = parse_url($path);
+        $requestedPath = rawurldecode(is_array($parts) ? (string)($parts['path'] ?? '/') : '/');
+        $query = is_array($parts) && isset($parts['query']) ? '?' . $parts['query'] : '';
         if ($method === 'GET') {
-            $preferred = Seo::preferredRedirect($path);
-            if ($preferred !== null) redirect($preferred, 301);
+            $preferred = Seo::preferredRedirect($requestedPath);
+            if ($preferred !== null) redirect($preferred . $query, 301);
+
+            $isStaticFile = preg_match('/(?:^|\\/)[^\\/]+\\.[a-z0-9]{1,8}$/i', $requestedPath) === 1;
+            $isPrivateRoute = preg_match('#^/(?:admin|actions)(?:/|$)#', $requestedPath) === 1;
+            if (
+                $requestedPath !== '/'
+                && !str_ends_with($requestedPath, '/')
+                && !$isStaticFile
+                && !$isPrivateRoute
+                && $requestedPath !== '/404'
+            ) {
+                redirect($requestedPath . '/' . $query, 301);
+            }
+        }
+        $path = '/' . trim($requestedPath, '/');
+        if ($path === '//') $path = '/';
+        if ($method === 'GET') {
             $redirect = Seo::isPreferredPath($path) ? null : Database::fetch('SELECT new_path, response_code FROM redirects WHERE old_path = :path AND active = 1 LIMIT 1', ['path' => $path]);
             if ($redirect && in_array((int)$redirect['response_code'], [301, 302, 307, 308], true)) redirect($redirect['new_path'], (int)$redirect['response_code']);
         }

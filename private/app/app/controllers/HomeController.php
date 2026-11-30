@@ -28,7 +28,6 @@ final class HomeController
                 'title' => $title,
                 'description' => $description,
                 'keywords' => $blueprint['keywords'] ?? '',
-                'noindex' => !empty($blueprint['noindex']) || !empty($blueprint['document_copy']['requires_confirmation']),
                 'exact_blueprint' => $blueprint !== null,
                 'hreflang' => $blueprint['hreflang'] ?? [],
                 'canonical' => Seo::canonical('/'), 'og_type' => 'website',

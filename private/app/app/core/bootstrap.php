@@ -48,7 +48,7 @@ function url(string $path = '/'): string
     if ($path === '/') return '/';
     $parts = parse_url($path);
     $routePath = is_array($parts) ? ($parts['path'] ?? $path) : $path;
-    $route = ltrim($routePath, '/');
+    $route = trim($routePath, '/');
     $aliases = array_merge(Seo::canonicalPagePaths(), [
         'lasik-faqs' => 'faq',
         'contact-us' => 'contact',
@@ -56,6 +56,11 @@ function url(string $path = '/'): string
         'terms-and-disclaimer' => 'medical-disclaimer',
     ]);
     $route = $aliases[$route] ?? $route;
+    $isStaticFile = preg_match('/\\.[a-z0-9]{1,8}$/i', $route) === 1;
+    $isPrivateRoute = preg_match('#^(?:admin|actions)(?:/|$)#', $route) === 1;
+    if ($route !== '' && !$isStaticFile && !$isPrivateRoute && $route !== '404') {
+        $route = rtrim($route, '/') . '/';
+    }
     return '/' . $route . (isset($parts['query']) ? '?' . $parts['query'] : '');
 }
 function asset(string $path): string { return '/assets/' . ltrim($path, '/'); }
