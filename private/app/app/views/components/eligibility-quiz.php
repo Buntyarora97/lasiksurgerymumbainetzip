@@ -44,7 +44,7 @@ $quizQuestions = $quizQuestions ?? [];
     <span class="eyebrow">GENERAL GUIDANCE ONLY</span>
     <h3 data-quiz-result-title></h3>
     <p data-quiz-result-message></p>
-    <p class="form-note">This is not a diagnosis or a guarantee of eligibility. A full eye evaluation is needed to confirm suitability.</p>
+    <p class="form-note">This is not a diagnosis or a guarantee of eligibility. A full eye evaluation is needed to assess suitability.</p>
     <a class="button" data-quiz-whatsapp target="_blank" rel="noopener">Open WhatsApp summary</a>
   </section>
 </div>
