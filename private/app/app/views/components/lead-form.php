@@ -17,5 +17,5 @@ $fieldError = fn(string $key): string => isset($errors[$key]) ? '<span class="fi
   </div>
   <div class="consent field-full"><input id="consent-<?= e($type) ?>" type="checkbox" name="consent" value="1" required<?= !empty($form['consent']) ? ' checked' : '' ?>><label for="consent-<?= e($type) ?>">I consent to Sentra’s team contacting me about this enquiry, as explained in the <a href="<?= url('privacy-policy') ?>">Privacy Policy</a>. <span aria-hidden="true">*</span></label></div><?= $fieldError('consent') ?>
   <button class="button" type="submit"><?= $type === 'contact' ? 'Send Enquiry' : 'Request an Appointment' ?> <span aria-hidden="true">→</span></button>
-  <p class="form-note">This is an enquiry, not a confirmed appointment or emergency service. The clinic will contact you about availability.</p>
+  <p class="form-note">This is an enquiry, not a booked appointment or emergency service. The clinic will contact you about available times.</p>
 </form>

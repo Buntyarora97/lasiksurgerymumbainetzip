@@ -1,15 +1,15 @@
-<?php $contactVerified = clinic_contact_is_verified(); $primaryPhone = clinic_public_primary_phone(); $primaryTel = preg_replace('/[^+\d]/', '', $primaryPhone); ?>
+<?php $primaryPhone = clinic_public_primary_phone(); $primaryTel = preg_replace('/[^+\d]/', '', $primaryPhone); ?>
 <div class="utility">
   <div class="container utility-inner">
-  <span><?= e(setting('clinic_name', 'Sentra Eye Hospital')) ?></span>
+  <span><?= e(clinic_public_name()) ?></span>
     <div class="utility-contact"><a href="tel:<?= e($primaryTel) ?>"><?= e($primaryPhone) ?></a><span class="utility-location">Malad East, Mumbai</span></div>
   </div>
 </div>
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/" aria-label="LASIK Surgery Mumbai home">
-      <img src="<?= asset('images/sentra-logo.png') ?>" width="54" height="46" alt="Sentra Eye Hospital">
-      <span><strong>LASIK Surgery</strong><small>Sentra Eye Hospital · Mumbai</small></span>
+      <img src="<?= asset('images/sentra-logo.png') ?>" width="54" height="46" alt="Sentra Clinic &amp; Hospital">
+      <span><strong>LASIK Surgery</strong><small>Sentra Clinic &amp; Hospital · Mumbai</small></span>
     </a>
     <nav class="desktop-nav" aria-label="Primary navigation">
       <a href="/"<?= active_nav(['/']) ?>>Home</a>

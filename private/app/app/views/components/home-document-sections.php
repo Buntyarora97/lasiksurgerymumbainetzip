@@ -510,4 +510,3 @@ if ($introParagraphIndex !== null && $introCtaIndex !== null) {
   ]); ?>
 </div></section>
 <?php endif; ?>
-<?php render('components/confirmation-fields', ['fields' => $documentCopy['confirmation_fields'] ?? []]); ?>

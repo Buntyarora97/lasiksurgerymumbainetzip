@@ -216,5 +216,4 @@ $closeSection = static function () use (&$sectionOpen): void {
       <ul class="cost-list"><?php foreach ($documentCopy['related_links'] as $target): ?><li><a href="<?= e(url($target['slug'])) ?>"><?= e($target['label']) ?></a></li><?php endforeach; ?></ul>
     </nav>
   <?php endif; ?>
-  <?php render('components/confirmation-fields', ['fields' => $documentCopy['confirmation_fields'] ?? []]); ?>
 </div>

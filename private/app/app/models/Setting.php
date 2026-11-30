@@ -11,12 +11,25 @@ final class Setting
             foreach ($rows as &$row) {
                 $answer = (string)($row['answer'] ?? '');
                 if (preg_match('/Shah\s+Arcade|Rani\s+Sati|Balaji\s+Hospital|400097/iu', $answer)) {
-                    $answer = 'Full address and map pin: Confirm. The clinic locality is Malad East, Mumbai.';
+                    $answer = clinic_public_address();
                 }
                 if (preg_match('/(?:₹|Rs\.?|INR)\s*\d[\d,]*/iu', $answer)) {
-                    $answer = 'Current clinic pricing and package terms: Confirm. Ask the clinic for a written, procedure-specific estimate with the billing unit and inclusions.';
+                    $question = mb_strtolower((string)($row['question'] ?? ''), 'UTF-8');
+                    if (str_contains($question, 'contoura')) {
+                        $answer = 'Sentra lists Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes.';
+                    } elseif (str_contains($question, 'icl')) {
+                        $answer = 'Sentra lists ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes.';
+                    } elseif (str_contains($question, 'standard') || str_contains($question, 'blade-free')) {
+                        $answer = 'Sentra lists Standard LASIK at ₹30,000 per eye and ₹60,000 for both eyes.';
+                    } else {
+                        $answer = 'Sentra’s published price list shows Standard LASIK at ₹30,000 per eye and ₹60,000 for both eyes, Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes, and ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes. Other clinic-specific procedure prices are not listed.';
+                    }
                 }
-                $row['answer'] = preg_replace($phonePattern, 'Confirm', $answer) ?? $answer;
+                $row['answer'] = preg_replace_callback($phonePattern, static function (array $match): string {
+                    $digits = preg_replace('/\D+/', '', $match[0]) ?? '';
+                    $official = [preg_replace('/\D+/', '', clinic_public_primary_phone()), preg_replace('/\D+/', '', clinic_public_secondary_phone())];
+                    return in_array($digits, $official, true) ? $match[0] : clinic_public_primary_phone();
+                }, $answer) ?? $answer;
             }
             unset($row);
             return $rows;

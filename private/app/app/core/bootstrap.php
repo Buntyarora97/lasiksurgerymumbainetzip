@@ -56,16 +56,15 @@ function clinic_public_map_url(): string
 }
 function public_copy_text(string $text): string
 {
-    $text = preg_replace('/\[(?:CONFIRM|PENDING)[^\]]*\]/iu', '', $text) ?? $text;
     $sentences = preg_split('/(?<=[.!?])\s+/u', $text, -1, PREG_SPLIT_NO_EMPTY) ?: [$text];
     $sentences = array_values(array_filter($sentences, static function (string $sentence): bool {
-        return !preg_match('/(?:\[\s*CONFIRM\b|:\s*(?:Confirm|Pending)\b|\bpending\s+(?:written\s+)?confirmation\b|\bunconfirmed\b)/iu', $sentence);
+        return !preg_match('/(?:\[\s*(?:CONFIRM|PENDING)\b|:\s*(?:Confirm|Pending)\b|\bpending\s+(?:written\s+)?confirmation\b|\bunconfirmed\b|\bunverified\b|\bsource (?:copy|document) marks\b|\bintentionally shown as Confirm\b)/iu', $sentence);
     }));
     $text = implode(' ', $sentences);
     if (preg_match('/^\s*(?:Confirm|Pending)\s*$/iu', $text)) return '';
     $text = preg_replace_callback('/\b(confirmation|confirmed|confirming|confirms|confirm|unconfirmed|pending)\b/iu', static function (array $match): string {
         return match (mb_strtolower($match[1], 'UTF-8')) {
-            'confirmation' => 'check',
+            'confirmation' => 'written answer',
             'confirmed' => 'assessed',
             'confirming' => 'checking',
             'confirms' => 'shows',

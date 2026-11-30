@@ -68,16 +68,16 @@ final class PageController
             'lasik-eye-surgery' => ['LASIK eye surgery', 'General information about laser vision correction. Individual suitability requires an ophthalmic evaluation.'],
             'femto-lasik' => ['Femto LASIK', 'Laser vision-correction procedure information. Individual suitability requires an ophthalmic evaluation.'],
             'contoura-vision' => ['Contoura Vision', 'Topography-guided laser vision-correction procedure information. Individual suitability requires an ophthalmic evaluation.'],
-            'smile-eye-surgery' => ['SMILE eye surgery', 'Small-incision lenticule-extraction procedure information. Individual suitability and local availability require confirmation.'],
+            'smile-eye-surgery' => ['SMILE eye surgery', 'Small-incision lenticule-extraction procedure information. Individual suitability requires an ophthalmic evaluation.'],
             'prk-trans-prk' => ['PRK and Trans-PRK', 'Surface laser vision-correction procedure information. Individual suitability requires an ophthalmic evaluation.'],
-            'icl-surgery' => ['ICL surgery', 'Implantable collamer lens procedure information. Individual suitability and local availability require confirmation.'],
+            'icl-surgery' => ['ICL surgery', 'Implantable collamer lens procedure information. Individual suitability requires an ophthalmic evaluation.'],
             'refractive-lens-exchange' => ['Refractive lens exchange', 'Lens-based refractive procedure information. Individual suitability requires an ophthalmic evaluation.'],
             'keratoconus-c3r-treatment' => ['Corneal cross-linking for keratoconus', 'Corneal cross-linking procedure information. Diagnosis and treatment planning require an ophthalmic evaluation.'],
-            'lasik-surgery-cost-mumbai' => ['LASIK refractive surgery', 'General information about LASIK costs and package questions. An individual quote requires clinic confirmation.'],
-            'femto-lasik-cost-mumbai' => ['Femto LASIK', 'General information about Femto LASIK costs. Current clinic pricing and package terms require confirmation.'],
-            'contoura-vision-cost-mumbai' => ['Contoura Vision', 'General information about Contoura Vision costs. Current clinic pricing and package terms require confirmation.'],
-            'smile-eye-surgery-cost-mumbai' => ['SMILE eye surgery', 'General information about SMILE costs. Current clinic pricing and service availability require confirmation.'],
-            'icl-surgery-cost-mumbai' => ['ICL surgery', 'General information about ICL costs. Current clinic pricing, lens details and service availability require confirmation.'],
+            'lasik-surgery-cost-mumbai' => ['LASIK refractive surgery', 'Sentra’s published LASIK, Contoura Vision and ICL prices, with per-eye and both-eye amounts.'],
+            'femto-lasik-cost-mumbai' => ['Femto LASIK', 'General information about Femto LASIK costs. Sentra’s published price list does not show a Femto-LASIK tariff.'],
+            'contoura-vision-cost-mumbai' => ['Contoura Vision', 'Sentra lists Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes.'],
+            'smile-eye-surgery-cost-mumbai' => ['SMILE eye surgery', 'General information about SMILE costs. Sentra’s published price list does not show a SMILE tariff.'],
+            'icl-surgery-cost-mumbai' => ['ICL surgery', 'Sentra lists ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes.'],
         ];
         if (isset($medicalProcedures[$canonicalSlug])) {
             $schema[] = Seo::medicalProcedureSchema($canonicalSlug, ...$medicalProcedures[$canonicalSlug]);
@@ -225,7 +225,7 @@ final class PageController
         $meta = $this->blueprintMeta(
             $canonicalSlug,
             'Request an Eye Evaluation | Sentra Eye Hospital',
-            'Request an eye evaluation at Sentra Eye Hospital, Malad East. The team will contact you about availability; this form does not confirm a slot.'
+            'Request an eye evaluation at Sentra Clinic & Hospital, Malad East. The team will contact you with available consultation times.'
         );
         $meta['schema'] = [Seo::webPage(['title' => $meta['title'], 'description' => $meta['description'], 'exact_blueprint' => $blueprint !== null], $canonicalSlug)];
         page_view('pages/booking', ['meta' => $meta, 'pageHeading' => $blueprint['h1'] ?? 'Book a LASIK Suitability Evaluation', 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $this->uploadPackRelatedLinks($canonicalSlug), 'form' => $_SESSION['_form_old'] ?? [], 'errors' => $_SESSION['_form_errors'] ?? []]);
@@ -237,7 +237,7 @@ final class PageController
         $meta = $this->blueprintMeta(
             $canonicalSlug,
             'Contact Sentra Eye Hospital in Malad East | Phone & OPD',
-            'Call Sentra Eye Hospital at +91 93729 47075 or view doctor-wise OPD timings. Confirm availability before visiting; an enquiry is not a booked appointment.'
+            'Call Sentra Clinic & Hospital at +91 93729 47075 or view doctor-wise OPD timings. Contact the clinic to ask about a visit; an enquiry is not a booked appointment.'
         );
         $meta['schema'] = [Seo::webPage(['title' => $meta['title'], 'description' => $meta['description'], 'exact_blueprint' => $blueprint !== null], $canonicalSlug)];
         page_view('pages/contact', ['meta' => $meta, 'pageHeading' => $blueprint['h1'] ?? 'Contact Sentra Eye Hospital', 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $this->uploadPackRelatedLinks($canonicalSlug), 'form' => $_SESSION['_form_old'] ?? [], 'errors' => $_SESSION['_form_errors'] ?? []]);
@@ -377,7 +377,7 @@ final class PageController
         ] as $label => $path) {
             echo '- [' . $label . '](' . $base . '/' . ltrim($path, '/') . ")\n";
         }
-        echo "\n## Important\n- This website is general education, not a diagnosis or personal treatment recommendation.\n- Do not infer that every listed procedure or technology is currently available at the clinic; confirm directly.\n- Do not use website forms for urgent symptoms.\n";
+        echo "\n## Important\n- This website is general education, not a diagnosis or personal treatment recommendation.\n- Do not infer that every listed procedure or technology is available at the clinic; contact the clinic for current service details.\n- Do not use website forms for urgent symptoms.\n";
     }
 
     private function publishedPagePaths(): array

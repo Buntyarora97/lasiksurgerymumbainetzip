@@ -76,7 +76,7 @@ final class SeoBlueprint
         if (!is_array($blocks)) return $copy;
 
         $priceSummary = 'Sentra’s published price list (November 2026) shows Standard LASIK at ₹30,000 per eye and ₹60,000 for both eyes, Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes, and ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes. Other clinic-specific procedure prices are not listed. Ask the clinic for a written estimate showing the current inclusions.';
-        $contactSummary = clinic_public_name() . ' is at ' . clinic_public_address() . ' Call or WhatsApp +91 93729 47075, or call 022 4605 7489. The official site lists ' . clinic_public_email() . '.';
+        $contactSummary = clinic_public_name() . ' is at ' . clinic_public_address() . '. Call or WhatsApp +91 93729 47075, or call 022 4605 7489. The official site lists ' . clinic_public_email() . '.';
         $homePriceUpdated = false;
         $contactUpdated = false;
         $heading = '';

@@ -158,7 +158,7 @@ final class Seo
                 [
                     '@type' => 'Organization',
                     '@id' => config('base_url') . '#organization',
-                    'name' => setting('clinic_name', 'Sentra Eye Hospital'),
+                    'name' => clinic_public_name(),
                     'url' => $parent,
                     'logo' => config('base_url') . asset('images/sentra-logo.png'),
                     'sameAs' => [$parent],
@@ -265,7 +265,7 @@ final class Seo
         return [
             '@context' => 'https://schema.org', '@type' => ['MedicalClinic', 'MedicalBusiness'],
             '@id' => config('base_url') . '#clinic',
-            'name' => setting('clinic_name', 'Sentra Eye Hospital'), 'url' => config('base_url'),
+            'name' => clinic_public_name(), 'url' => config('base_url'),
             'logo' => config('base_url') . asset('images/sentra-logo.png'),
             'image' => config('base_url') . asset('images/lasik-mumbai-social-banner.jpg'),
             'sameAs' => [setting('parent_website', 'https://sentraclinic.com/')],

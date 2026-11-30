@@ -3,7 +3,7 @@
   <div class="container narrow">
     <span class="eyebrow">SITE DIRECTORY</span>
     <h1><?= e($pageHeading ?? 'LASIK Surgery Mumbai Site Map') ?></h1>
-    <p class="hero-lead">Browse patient information, clinic pages and published LASIK guides. Appointment availability and procedure options should be confirmed with the clinic.</p>
+    <p class="hero-lead">Browse patient information, clinic pages and published LASIK guides. Contact the clinic for available appointment times and procedure details.</p>
   </div>
 </section>
 <section class="section">
