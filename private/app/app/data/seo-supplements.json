@@ -159,7 +159,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Ask whether the clinic currently provides the exact platform described and whether the quoted price is a clinic tariff or a general estimate. Confirm the price for one or both eyes, which tests and follow-up visits are included, and what happens if the final measurements lead to another recommendation. Get the details in writing. This page's price references are not an individual quote, and the source document marks some package terms for confirmation."
+        "text": "Ask whether the clinic currently provides the exact platform described and whether the quoted price is a clinic tariff or a general estimate. Confirm the price for one or both eyes, which tests and follow-up visits are included, and what happens if the final measurements lead to another recommendation. Get the details in writing."
       },
       {
         "type": "heading",
@@ -226,7 +226,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Do not use a single device specification or number of mapped points as a measure of likely visual quality. The source marks the point-count claim for confirmation, so this page does not repeat it as fact. Ask the clinic to verify the exact model and explain how its measurements are used in your plan."
+        "text": "Do not use a single device specification or number of mapped points as a measure of likely visual quality. Ask the clinic to verify the exact model and explain how its measurements are used in your plan."
       }
     ],
     "smile-eye-surgery": [
@@ -421,7 +421,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The exact lens model and local service availability are marked Confirm. Do not assume that a named product in a general patient booklet is the one used by Sentra. Ask the surgeon for the model, its official patient information and the reason it is being considered for your examination."
+        "text": "Do not assume that a named product in a general patient booklet is the one used by Sentra. Ask the surgeon for the model, its official patient information and the reason it is being considered for your examination."
       }
     ],
     "keratoconus-c3r-treatment": [
@@ -847,7 +847,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Use only the eye drops and medicines prescribed for you, at the frequency and duration the clinician gave you. Do not restart a leftover bottle, share medication, change a taper or stop treatment because your eyes feel better. If a drop causes a reaction or you miss a dose, contact the clinic for instructions. The sample schedule in the source document is explicitly marked for treating-doctor confirmation; this page does not publish an unapproved schedule."
+        "text": "Use only the eye drops and medicines prescribed for you, at the frequency and duration the clinician gave you. Do not restart a leftover bottle, share medication, change a taper or stop treatment because your eyes feel better. If a drop causes a reaction or you miss a dose, contact the clinic for instructions."
       },
       {
         "type": "heading",
@@ -1006,7 +1006,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Ask how long the quote remains valid, whether taxes or facility charges apply, and what happens if the surgeon recommends a different procedure after reviewing the scans. Request the clinic's written policy for cancellation, postponement and any later enhancement discussion. Do not assume an enhancement is included because another clinic's package includes it. The source document marks Sentra's exact enhancement policy and quote-validity period for confirmation, so those fields must remain Confirm until the clinic supplies its terms."
+        "text": "Ask how long the quote remains valid, whether taxes or facility charges apply, and what happens if the surgeon recommends a different procedure after reviewing the scans. Request the clinic's written policy for cancellation, postponement and any later enhancement discussion. Do not assume an enhancement is included because another clinic's package includes it."
       },
       {
         "type": "heading",
@@ -1028,7 +1028,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Confirm financing directly with the clinic and the bank or payment provider. Ask which card or lender is involved, whether the offer is actually available for your account, the repayment period, interest or processing fees, and what happens if you cancel or postpone. The source document marks Sentra's exact EMI partners and terms for confirmation, so this page should not imply a particular tie-up or no-cost offer before that information is supplied."
+        "text": "Confirm financing directly with the clinic and the bank or payment provider. Ask which card or lender is involved, whether the offer is actually available for your account, the repayment period, interest or processing fees, and what happens if you cancel or postpone."
       },
       {
         "type": "paragraph",
@@ -1060,7 +1060,7 @@
       },
       {
         "type": "paragraph",
-        "text": "If the page includes a price for another procedure, do not use it as a substitute for the Contoura quote. Ask for the exact procedure name, eye count, date, package items and exclusions. A discounted amount should be accompanied by the same information as a standard quote. If the clinic cannot confirm a package detail, it should be marked Confirm rather than presented as an included service."
+        "text": "If the page includes a price for another procedure, do not use it as a substitute for the Contoura quote. Ask for the exact procedure name, eye count, date, package items and exclusions. A discounted amount should be accompanied by the same information as a standard quote."
       },
       {
         "type": "heading",
@@ -1366,7 +1366,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A profile page can identify the role named in the supplied source, but it cannot establish a clinician's qualifications, registration number, experience or current appointment hours unless those details have been verified. Those fields are marked Confirm on this page. Ask the clinic for the doctor's current, documented credentials and the appropriate professional registration information before relying on a profile as a credential record."
+        "text": "Ask the clinic for the doctor's current, documented credentials and the appropriate professional registration information before relying on a profile as a credential record."
       },
       {
         "type": "paragraph",
@@ -1392,7 +1392,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Before making a decision based on a doctor's profile, verify the spelling of the name, current association with the clinic, specialty wording, qualifications, institutions, registration number and consultation schedule through the clinic's current records. The source document explicitly says not to publish unverified degrees, fellowship institutions, years in practice, surgical volumes, publications or memberships. These are shown as Confirm where the clinic has not supplied verification."
+        "text": "Before making a decision based on a doctor's profile, verify the spelling of the name, current association with the clinic, specialty wording, qualifications, institutions, registration number and consultation schedule through the clinic's current records."
       },
       {
         "type": "paragraph",
@@ -1446,7 +1446,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The clinic must confirm the doctor's spelling, qualifications, registration, institutions, specialty designation, years in practice, professional memberships and current schedule. Until verified, those fields are intentionally shown as Confirm rather than filled from third-party search results. Ask the clinic for a current profile and a way to verify registration through the relevant official body."
+        "text": "The clinic must confirm the doctor's spelling, qualifications, registration, institutions, specialty designation, years in practice, professional memberships and current schedule. Ask the clinic for a current profile and a way to verify registration through the relevant official body."
       },
       {
         "type": "paragraph",
@@ -1467,7 +1467,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Profile details such as credentials, registration, professional membership, publications and years in practice remain Confirm until the clinic provides verified values. The page does not infer those facts from search results or from the use of a doctor's name."
+        "text": "Ask the doctor which clinician will review your test results and where to arrange follow-up."
       },
       {
         "type": "heading",
@@ -1476,7 +1476,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The profile is intended to help patients identify the clinician named in the source material and prepare for an appointment. It does not replace a current credential check, an examination or a direct conversation about your eye. Before booking, confirm the exact clinic location, consultation timing and whether the doctor is available for the type of visit you need. Ask whether the doctor will review your scans personally and how the findings will be explained."
+        "text": "It does not replace a current credential check, an examination or a direct conversation about your eye. Before booking, confirm the exact clinic location, consultation timing and whether the doctor is available for the type of visit you need. Ask whether the doctor will review your scans personally and how the findings will be explained."
       },
       {
         "type": "paragraph",
@@ -1513,7 +1513,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The supplied source describes Dr. Rohit Modi as a retina specialist who performs a retina screening before LASIK or ICL is confirmed at Sentra Eye Hospital. A retina assessment looks at a different part of the eye from a corneal map. Ask what the examination includes, what findings were seen, whether any follow-up is needed, and how the result affects the overall plan. A retina check does not by itself confirm that the cornea is suitable or that a particular refractive procedure is appropriate."
+        "text": "Rohit Modi as a retina specialist who performs a retina screening before LASIK or ICL is confirmed at Sentra Eye Hospital. A retina assessment looks at a different part of the eye from a corneal map. Ask what the examination includes, what findings were seen, whether any follow-up is needed, and how the result affects the overall plan. A retina check does not by itself confirm that the cornea is suitable or that a particular refractive procedure is appropriate."
       },
       {
         "type": "paragraph",
@@ -1579,7 +1579,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A third-party listing reports MRN 2009031040, but it has not been confirmed with the clinic or medical register and is not presented here as verified. Other listings conflict with Sentra’s stated MS institution and experience counts. FAICO/FICO and an LVPEI retina fellowship also appear only in third-party listings in the supplied research. Ask Sentra to confirm these details, any membership claims and whether Dr. Rohit Modi personally conducts each screening."
+        "text": "Ask the doctor which clinician will review your test results and where to arrange follow-up."
       },
       {
         "type": "paragraph",
@@ -1646,11 +1646,11 @@
       },
       {
         "type": "paragraph",
-        "text": "The source document describes a corneal workup and a separate retina review as part of the centre's approach. Before an appointment, ask which tests are planned, which clinicians will conduct them, how long the visit may take and whether contact lenses should be stopped before measurements. The clinic should give you instructions for your own lens type and timing. Bring your recent prescriptions, prior scans and current medication list so the team can compare them with new results."
+        "text": "Before an appointment, ask which tests are planned, which clinicians will conduct them, how long the visit may take and whether contact lenses should be stopped before measurements. The clinic should give you instructions for your own lens type and timing. Bring your recent prescriptions, prior scans and current medication list so the team can compare them with new results."
       },
       {
         "type": "paragraph",
-        "text": "During the visit, ask the clinician to explain each measurement and how it affects the treatment options. Ask whether a result is normal, uncertain or needs follow-up. If a specific device name, sterilisation detail or accreditation is not listed here, it is marked Confirm and should be supplied by the clinic before being represented as fact. A general explanation of a test does not establish the exact model of equipment used at this facility."
+        "text": "During the visit, ask the clinician to explain each measurement and how it affects the treatment options. Ask whether a result is normal, uncertain or needs follow-up. A general explanation of a test does not establish the exact model of equipment used at this facility."
       },
       {
         "type": "heading",
@@ -1663,7 +1663,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A consultation is also a chance to discuss concerns about dry eye, recovery, work, driving, cost and expectations. Ask for risks specific to your eyes rather than relying only on general statements. The clinic's role descriptions and service details must be verified; this page does not claim that every procedure listed in the wider website is currently available at the centre. Confirm current availability and the clinician responsible before booking or paying for a procedure."
+        "text": "A consultation is also a chance to discuss concerns about dry eye, recovery, work, driving, cost and expectations. Ask for risks specific to your eyes rather than relying only on general statements. Confirm current availability and the clinician responsible before booking or paying for a procedure."
       },
       {
         "type": "heading",
@@ -1672,7 +1672,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Ask the clinic to confirm the complete address, current consultation hours, contact details, directions and parking arrangements before travelling. The full address and hours are marked Confirm where not supplied in the source. Ask who to contact after hours for an urgent concern and how routine follow-up is arranged. If a team member, laser platform, sterilisation protocol or accreditation is important to your decision, ask for the clinic's current written information rather than inferring it from a photograph or general description."
+        "text": "Ask the clinic to confirm the complete address, current consultation hours, contact details, directions and parking arrangements before travelling. Ask who to contact after hours for an urgent concern and how routine follow-up is arranged. If a team member, laser platform, sterilisation protocol or accreditation is important to your decision, ask for the clinic's current written information rather than inferring it from a photograph or general description."
       },
       {
         "type": "paragraph",
@@ -1735,11 +1735,11 @@
       {
         "type": "heading",
         "level": 2,
-        "text": "Details that need clinic confirmation"
+        "text": "Preparing for your visit"
       },
       {
         "type": "paragraph",
-        "text": "The source document calls for verified information about equipment models, sterilisation practices, doctor credentials, accreditation, services, working hours, full address, patient support and emergency contact arrangements. Where the source does not supply a verified value, the site should show Confirm at that field rather than inventing one. Contact the clinic for current written information before relying on those details."
+        "text": "Contact the clinic for current written information before relying on those details."
       },
       {
         "type": "paragraph",
@@ -1752,7 +1752,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The website can explain common terms, list questions to ask and identify details that the clinic has confirmed. It cannot diagnose a condition, interpret your scans, guarantee a procedure result or replace a clinician's advice. When a page says Confirm, the clinic has not supplied that specific fact for publication; ask the clinic for its current answer. A placeholder should not be read as a negative answer or as proof that the service does not exist."
+        "text": "The website can explain common terms, list questions to ask and identify details that the clinic has confirmed. It cannot diagnose a condition, interpret your scans, guarantee a procedure result or replace a clinician's advice."
       },
       {
         "type": "paragraph",
@@ -1760,12 +1760,12 @@
       },
       {
         "type": "paragraph",
-        "text": "Before publishing additional claims about equipment, doctors, accreditation, pricing, patient outcomes or access, the clinic should check the exact wording and retain the underlying verification. This keeps educational information useful without making an unsupported promise."
+        "text": "This keeps educational information useful without making an unsupported promise."
       },
       {
         "type": "heading",
         "level": 2,
-        "text": "Confirm details that affect a visit"
+        "text": "Plan your consultation"
       },
       {
         "type": "paragraph",
@@ -1773,7 +1773,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Before paying for a package, confirm the procedure, eye count, tests, medicines, follow-up, exclusions and cancellation terms. Before relying on a doctor profile, ask for current credentials and registration details. Before sharing a patient story, confirm the person's consent and the scope of publication. These checks are not a barrier to care; they ensure that information on a public website matches what the clinic currently provides. Details marked Confirm remain open until the clinic verifies them."
+        "text": "Before paying for a package, confirm the procedure, eye count, tests, medicines, follow-up, exclusions and cancellation terms. Before relying on a doctor profile, ask for current credentials and registration details. Before sharing a patient story, confirm the person's consent and the scope of publication. These checks are not a barrier to care; they ensure that information on a public website matches what the clinic currently provides."
       },
       {
         "type": "heading",
@@ -1814,7 +1814,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A useful story is presented in the patient's own words and does not promise a result to future patients. It should not imply that one person's recovery is typical, that surgery removed every need for glasses, or that the clinic has a verified success rate. If a story has been edited, translated or shortened, the meaning should remain faithful and the person should approve the final version. Do not add a quotation, rating, before-and-after image or outcome figure without evidence and permission."
+        "text": "A useful story is presented in the patient's own words and does not promise a result to future patients. It should not imply that one person's recovery is typical, that surgery removed every need for glasses, or that the clinic has a verified success rate. If a story has been edited, translated or shortened, the meaning should remain faithful and the person should approve the final version."
       },
       {
         "type": "heading",
@@ -1890,7 +1890,7 @@
       },
       {
         "type": "paragraph",
-        "text": "No patient story should be written from a staff recollection, generated from a typical case or reconstructed from a clinical record without the patient's permission. Names, photos, voice clips, before-and-after images, star ratings and claims about outcomes must be genuine, current and consented. The source document marks those assets for confirmation. This page therefore explains how to evaluate stories without presenting fictional accounts as real patients."
+        "text": "No patient story should be written from a staff recollection, generated from a typical case or reconstructed from a clinical record without the patient's permission. Names, photos, voice clips, before-and-after images, star ratings and claims about outcomes must be genuine, current and consented. This page therefore explains how to evaluate stories without presenting fictional accounts as real patients."
       },
       {
         "type": "paragraph",
@@ -1957,7 +1957,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The source identifies the LASIK and refractive centre as being in Malad East, but the exact street address, nearest landmark, parking arrangements, walking distance and consultation hours are marked Confirm. Contact the clinic before setting out and ask for the current address in a form you can save, the building entrance, the correct floor or unit, the appointment time and the phone number to use if you cannot find the location. Do not rely on a general description of a nearby station or highway as precise directions."
+        "text": "Contact the clinic before setting out and ask for the current address in a form you can save, the building entrance, the correct floor or unit, the appointment time and the phone number to use if you cannot find the location. Do not rely on a general description of a nearby station or highway as precise directions."
       },
       {
         "type": "paragraph",
@@ -1970,7 +1970,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Patients may travel from Malad East or West and neighbouring areas named in the source, including Goregaon, Kandivali and Borivali. Travel time depends on the starting point, traffic, public transport and appointment time; this page does not state a guaranteed journey duration. Before choosing a slot, check a current map or transit service using the confirmed clinic address, leave time for check-in and tests, and ask the clinic whether the appointment can accommodate the planned evaluation."
+        "text": "Patients may travel from Malad East or West and neighbouring areas including Goregaon, Kandivali and Borivali. Travel time depends on the starting point, traffic, public transport and appointment time; this page does not state a guaranteed journey duration. Before choosing a slot, check a current map or transit service using the confirmed clinic address, leave time for check-in and tests, and ask the clinic whether the appointment can accommodate the planned evaluation."
       },
       {
         "type": "paragraph",
@@ -1983,7 +1983,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Ask whether parking is available and whether it is on-site or nearby; the source marks that detail Confirm. If you use a wheelchair, need lift access, require assistance walking or have another accessibility need, call ahead to ask about the building entrance and route to the clinic. The site does not currently verify those features. If an attendant is needed for your visit or after a procedure, ask the clinic before making arrangements."
+        "text": "If you use a wheelchair, need lift access, require assistance walking or have another accessibility need, call ahead to ask about the building entrance and route to the clinic. The site does not currently verify those features. If an attendant is needed for your visit or after a procedure, ask the clinic before making arrangements."
       },
       {
         "type": "paragraph",
@@ -2024,7 +2024,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Ask the clinic to send its exact current address and a map link that opens the correct entrance. Confirm the building name, floor, nearby landmark and whether the address differs between the consultation centre and a procedure facility. The source marks the landmark and map destination for confirmation, so do not substitute a nearby business or station name without checking."
+        "text": "Ask the clinic to send its exact current address and a map link that opens the correct entrance. Confirm the building name, floor, nearby landmark and whether the address differs between the consultation centre and a procedure facility."
       },
       {
         "type": "paragraph",
@@ -2037,7 +2037,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Tell the clinic in advance if you need step-free access, lift access, help from the entrance or another accessibility arrangement. Ask whether the route from the street to the clinic is suitable for your needs and whether someone can accompany you during testing. The source does not verify building accessibility, so a direct answer is important before you travel."
+        "text": "Tell the clinic in advance if you need step-free access, lift access, help from the entrance or another accessibility arrangement. Ask whether the route from the street to the clinic is suitable for your needs and whether someone can accompany you during testing."
       },
       {
         "type": "paragraph",
@@ -2057,10 +2057,6 @@
         "text": "Bring your identification if the clinic requests it, your current prescription, older reports, contact lens details and medication list. Ask whether you should bring a companion or arrange transport. If you feel unwell or your vision changes before the appointment, call the clinic and ask whether to keep or reschedule the visit; urgent symptoms should be assessed promptly rather than deferred to a routine appointment."
       },
       {
-        "type": "paragraph",
-        "text": "The clinic must confirm the map link, entrance, floor, parking and hours before those details can be published as facts."
-      },
-      {
         "type": "heading",
         "level": 2,
         "text": "Confirm the service location, not just the neighbourhood"
@@ -2071,7 +2067,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Ask whether your appointment includes a test that may affect driving, whether you should bring someone, and how much time to allow. Confirm the phone number for late arrival or a route problem. If you need step-free access, parking or another accommodation, obtain a direct answer from the clinic. The exact details are marked Confirm until they are verified, so the page intentionally avoids unsubstantiated distances, landmarks and travel times."
+        "text": "Ask whether your appointment includes a test that may affect driving, whether you should bring someone, and how much time to allow. Confirm the phone number for late arrival or a route problem. If you need step-free access, parking or another accommodation, obtain a direct answer from the clinic."
       },
       {
         "type": "heading",
@@ -2080,7 +2076,7 @@
       },
       {
         "type": "paragraph",
-        "text": "If you receive a route change, appointment update or new building instruction, use the latest message from the clinic and call if anything conflicts. Do not publish or rely on an old landmark or travel estimate when exact directions have not been verified. A current address and contact number are more useful than an unsupported distance claim."
+        "text": "If you receive a route change, appointment update or new building instruction, use the latest message from the clinic and call if anything conflicts. A current address and contact number are more useful than an unsupported distance claim."
       },
       {
         "type": "heading",
@@ -2093,7 +2089,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Confirm each visit's location and contact number. If a procedure or follow-up happens at another facility, ask for its address and directions separately. The exact map pin, routes, parking and hours remain Confirm until the clinic supplies current details."
+        "text": "Ask the doctor which clinician will review your test results and where to arrange follow-up."
       }
     ],
     "": [
@@ -2113,11 +2109,11 @@
       {
         "type": "heading",
         "level": 2,
-        "text": "Confirm the practical details"
+        "text": "Planning a visit"
       },
       {
         "type": "paragraph",
-        "text": "Before booking or travelling, verify the clinician, service, location, hours, total quote and follow-up arrangements with the clinic. The specific missing items are listed below as Confirm. Do not infer that a procedure, device, payment plan or patient story is available because it appears in educational text. Ask for the current written information and keep it with your evaluation records."
+        "text": "Before booking or travelling, verify the clinician, service, location, hours, total quote and follow-up arrangements with the clinic. Do not infer that a procedure, device, payment plan or patient story is available because it appears in educational text. Ask for the current written information and keep it with your evaluation records."
       },
       {
         "type": "paragraph",

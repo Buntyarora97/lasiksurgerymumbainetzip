@@ -41,7 +41,7 @@ $isPatientGuideCondition = str_starts_with($slug ?? '', 'conditions/');
 $patientGuideClass = 'patient-guide--' . str_replace('/', '-', $slug ?? '');
 $patientGuideVariant = $isPatientGuideComparison ? 'patient-guide-comparison' : ($isPatientGuideCondition || $isPatientGuidePlace ? 'patient-guide-context' : 'patient-guide-article');
 $officialImage = str_starts_with($page['image'] ?? '', 'dr-') || str_starts_with($page['image'] ?? '', 'sentra-');
-$imageCaption = $page['image_caption'] ?? ($officialImage ? 'Official Sentra source image' : 'Representative illustrative visual—not a treatment result');
+$imageCaption = $page['image_caption'] ?? ($officialImage ? 'Sentra Clinic & Hospital' : 'Representative illustrative visual—not a treatment result');
 ?>
 <?php if ($isTreatmentPage): ?><link rel="stylesheet" href="<?= e(asset('css/treatment-guide.css')) ?>"><?php endif; ?>
 <?php if ($isPatientGuidePage): ?><link rel="stylesheet" href="<?= e(asset('css/patient-guide.css')) ?>"><?php endif; ?>
@@ -79,8 +79,6 @@ $imageCaption = $page['image_caption'] ?? ($officialImage ? 'Official Sentra sou
         <a class="button" href="<?= url('book-lasik-evaluation') ?>">Book a LASIK Evaluation <span aria-hidden="true">→</span></a>
         <a class="button button-outline" href="tel:<?= e(preg_replace('/[^+\d]/', '', clinic_public_primary_phone())) ?>">Talk to Our Team</a>
       </div>
-      <?php if (!empty($page['note'])): ?><p class="verification-note"><?= e($page['note']) ?></p><?php endif; ?>
-      <?php if (!empty($page['review_status'])): ?><p class="verification-note"><?= e($page['review_status']) ?></p><?php endif; ?>
       <?php if ($isLasikGuide): ?>
         <nav class="guide-topic-links" aria-label="In this guide">
           <span>IN THIS GUIDE</span>
@@ -106,6 +104,7 @@ $imageCaption = $page['image_caption'] ?? ($officialImage ? 'Official Sentra sou
   </div>
 </section>
 <?php endif; ?>
+<?php if (!empty($visitGuide)) render('components/visit-guide', ['guide' => $visitGuide]); ?>
 <?php if (!empty($page['document_copy'])): ?>
 <article class="section clinical-content<?= $isTreatmentPage ? ' treatment-content treatment-guide-body' : ($isPatientGuidePage ? '' : ' doc-copy-content') ?><?= $isPatientGuidePage ? ' patient-guide-body patient-guide-content ' . $patientGuideVariant . ' ' . $patientGuideClass : '' ?>">
   <div class="<?= $isTreatmentPage ? 'container treatment-document-copy' : ($isPatientGuidePage ? 'container patient-guide-document' : 'container prose') ?>">

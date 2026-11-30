@@ -1,1 +1,5 @@
-1. Read HOSTINGER-SETUP.md. 2. Upload this ZIP and extract it in the domain folder so public_html/ and private/ are siblings. 3. Import private/database/hostinger-fresh-db.sql into a NEW empty database. 4. Edit private/app/app/config/config.php. 5. After HTTPS works, visit /admin/first-run to create your own owner username and password. No SSH is required and no preset admin credentials are included. Never put private/ under public_html/. Public content pages are indexable; admin, thank-you and 404 pages remain excluded. Submit sitemap.xml in Google Search Console after deployment. This archive has not been deployed.
+Existing Hostinger installation
+Back up the site first. Extract Sentra-LASIK-Hostinger-Update.zip in the domain folder containing both private/ and public_html/. The archive contains the application and static assets. It omits host-specific config, databases and uploaded media. Keep your existing private/app/app/config/config.php. No SQL import is required for this content update to the existing LASIK application.
+
+Fresh installation
+Download the repository source and follow HOSTINGER-SETUP.md. Configure the database and a private first-run key on the host. Use public_html/ as the document root.

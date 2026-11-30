@@ -351,7 +351,7 @@ $pages += [
   ['heading' => 'Corneal mapping: understanding shape', 'body' => "Topography and tomography help describe the cornea’s curvature, elevation and structural patterns. They can inform a customised plan and reveal irregularity that makes laser treatment unsuitable.\n\nReliable capture and clinical interpretation matter as much as the device name. Poor-quality scans may need to be repeated."],
   ['heading' => 'Thickness and refraction: planning within limits', 'body' => "Pachymetry measures corneal thickness, while careful refraction establishes the focusing error. Together with the proposed treatment, these measurements help the surgeon consider tissue limits and the correction plan.\n\nNo single thickness or power number should be used in isolation to approve surgery."],
   ['heading' => 'Ocular surface and retinal assessment', 'body' => "Tear-film and slit-lamp evaluation help identify dry eye and anterior-segment problems. Eye pressure and retinal examination contribute to a broader safety assessment. Additional imaging may be used when clinically indicated.\n\nThe exact workup varies between patients and procedures."],
-  ['heading' => 'No invented machine-model claims', 'body' => "This website does not name manufacturers, model numbers or latest imported labels without current hospital verification. During your consultation, ask which technology will actually be used for your tests and procedure, and why it is appropriate."]
+  ['heading' => 'Understanding the equipment used for your eyes', 'body' => "During your consultation, ask which technology will actually be used for your tests and procedure, and why it is appropriate."]
  ]
 ],
 'patient-experiences' => [
@@ -599,7 +599,7 @@ $pages += [
 'meta' => 'How LASIK Surgery Mumbai develops educational content, checks sources, corrects errors and handles clinic-specific claims. See how review status is described.',
  'h1' => 'How We Write and Review LASIK Information',
  'eyebrow' => 'EDITORIAL POLICY',
- 'intro' => 'Learn how this website prepares patient education, cites medical sources, describes review status and handles clinic-specific claims that still need confirmation.',
+ 'intro' => 'Learn how this website prepares patient education, cites medical sources, explains clinical information and responds to requests for corrections.',
  'image' => 'sentra-clinic-official.webp',
  'sections' => [
   ['heading' => 'Purpose and scope', 'body' => "LASIK Surgery Mumbai is an educational and appointment-request website connected to Sentra Clinic & Hospital in Malad East. Its content is general information, not a diagnosis, personal recommendation or guarantee of treatment.\n\nWe aim to explain refractive procedures, evaluation questions, costs and recovery in plain English so readers can prepare for a conversation with an ophthalmologist."],

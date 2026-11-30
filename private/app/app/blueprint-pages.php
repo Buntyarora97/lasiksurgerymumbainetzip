@@ -39,12 +39,12 @@ return [
     'silk-eye-surgery' => $page(
         'SILK Eye Surgery in Mumbai: How It Compares with SMILE and LASIK',
         'SILK Eye Surgery in Mumbai | Patient Information',
-        'SILK is a newer lenticule procedure. Compare it with SMILE and LASIK, learn what to ask and confirm current clinic availability before planning treatment.',
-        'SILK is a name used for a newer lenticule-extraction approach. This page is educational only: Sentra’s current availability, platform and eligibility criteria have not been confirmed.',
+        'SILK is a newer lenticule procedure. Compare it with SMILE and LASIK, learn what to ask and prepare questions for an eye examination.',
+        'SILK is a name used for a newer lenticule-extraction approach. An ophthalmologist can explain how your prescription and corneal shape affect the choice of procedure.',
         [
             ['What a lenticule procedure does', "Lenticule procedures use a femtosecond laser to create a small piece of corneal tissue that is removed through a small opening. Exact software, tissue profile, approved indications and clinical evidence depend on the named platform and current regulatory information.\n\nDo not assume that a procedure name means a particular device is available at a clinic."],
             ['SILK, SMILE and LASIK are different discussions', "LASIK reshapes the cornea under a flap. SMILE and SILK are lenticule procedures, but their platforms and approved treatment ranges are not automatically identical. There is no universal winner: prescription, corneal shape, ocular surface, occupation and the surgeon’s assessment guide comparisons.\n\nAsk the clinic which exact platform is used, who performs the procedure, which prescriptions it treats and how follow-up is arranged."],
-            ['Availability and suitability', "This page does not confirm that SILK is performed at Sentra Clinic & Hospital. Contact the clinic for current service information before planning or paying for an evaluation. A complete examination is needed even when a procedure is available."],
+            ['Availability and suitability', "Ask which treatments fit your measurements and how each option affects the recovery plan. A complete examination is needed even when a procedure is available."],
         ],
         ['note' => 'Clinic availability is unconfirmed; this page does not claim that Sentra provides this service.', 'image' => 'ophthalmic-diagnostic-test.webp'],
     ),
@@ -67,7 +67,7 @@ return [
         'A current SMILE price cannot be stated until the clinic verifies the service and tariff. Ask for a written estimate after an eye assessment; do not compare headline amounts without their billing unit and inclusions.',
         [
             ['Confirm the procedure and availability first', "Ask whether the exact lenticule procedure you are considering is currently offered at the clinic and what platform is used. Availability can change, and SMILE, SMILE Pro and other procedures are not interchangeable names.\n\nA clinician must assess whether the procedure is appropriate for your eyes before a price quote can be meaningful."],
-            ['What a written estimate should specify', "Request the amount for one eye or both eyes, the evaluation fee, diagnostic tests, medicines, planned follow-up visits, taxes or other charges, and what happens if the recommendation changes after testing. Ask how any later enhancement or complication-related care is billed.\n\nNo price, EMI, insurance approval or package inclusion is verified on this page."],
+            ['What a written estimate should specify', "Request the amount for one eye or both eyes, the evaluation fee, diagnostic tests, medicines, planned follow-up visits, taxes or other charges, and what happens if the recommendation changes after testing. Ask how any later enhancement or complication-related care is billed.\n\nRequest an itemised estimate and compare the total payable with any financing offer."],
             ['Compare scope, not just the headline', "Compare the written scope and the recommended procedure, not an advertisement. Ask the billing team to explain exclusions and how long the estimate remains valid.\n\nFor background, see the main cost guide and the educational SMILE overview. Confirm clinic availability directly before booking."],
         ],
         ['note' => 'Current clinic pricing and service availability are not yet verified.', 'image' => 'cost-discussion-indian-patient.webp', 'image_alt' => 'Illustrative discussion of a written eye-care estimate'],

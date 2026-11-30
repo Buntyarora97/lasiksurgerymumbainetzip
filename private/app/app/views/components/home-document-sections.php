@@ -278,7 +278,6 @@ if ($introParagraphIndex !== null && $introCtaIndex !== null) {
   };
   $doctorDescription = '';
   $doctorCtaBlocks = [];
-  $storyHeadings = [];
   if ($type === 'doctor') {
       $doctorProfile = SeoBlueprint::page('dr-shraddha-sureka-modi')['document_copy'] ?? [];
       $approachHeading = 'Her approach: why she sometimes says “no” to LASIK';
@@ -298,25 +297,6 @@ if ($introParagraphIndex !== null && $introCtaIndex !== null) {
           if (($doctorBlock['type'] ?? '') === 'paragraph' &&
               trim((string)($doctorBlock['text'] ?? '')) === 'Read Dr. Shraddha Sureka Modi’s full profile →') {
               $doctorCtaBlocks[] = $doctorBlock;
-          }
-      }
-  }
-  if ($type === 'stories') {
-      $storyCopy = SeoBlueprint::page('patient-stories')['document_copy'] ?? [];
-      $storyCategories = [
-          'Video stories' => 'video',
-          'Written stories by procedure' => 'written',
-          'Google reviews widget' => 'reviews',
-          'Stories by profession' => 'profession',
-      ];
-      foreach (($storyCopy['blocks'] ?? []) as $storyBlock) {
-          if (($storyBlock['type'] ?? '') !== 'heading') continue;
-          $storyHeading = trim((string)($storyBlock['text'] ?? ''));
-          if (isset($storyCategories[$storyHeading])) {
-              $storyHeadings[] = [
-                  'label' => $storyHeading,
-                  'icon' => $storyCategories[$storyHeading],
-              ];
           }
       }
   }
@@ -422,25 +402,7 @@ if ($introParagraphIndex !== null && $introCtaIndex !== null) {
       <div class="home-copy-content home-copy-stories-content">
         <h2><?= e($section['heading']) ?></h2>
         <div class="home-copy-body">
-          <nav class="home-story-links" aria-label="Patient story categories">
-            <?php foreach ($storyHeadings as $storyHeading): ?>
-              <a class="home-story-link" href="<?= e(url('patient-stories')) ?>">
-                <span class="home-story-link-icon" aria-hidden="true">
-                  <?php if ($storyHeading['icon'] === 'video'): ?>
-                    <svg viewBox="0 0 32 32" fill="none"><rect x="4.5" y="7" width="17" height="18" rx="2.5"></rect><path d="m21.5 13 6-3.5v13L21.5 19"></path><path d="m11 12 6 4-6 4v-8Z"></path></svg>
-                  <?php elseif ($storyHeading['icon'] === 'written'): ?>
-                    <svg viewBox="0 0 32 32" fill="none"><path d="M9 4.5h9l6 6V27a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 8 27V6a1.5 1.5 0 0 1 1-1.5Z"></path><path d="M18 4.5V11h6M12 16h8M12 20h8M12 24h5"></path></svg>
-                  <?php elseif ($storyHeading['icon'] === 'reviews'): ?>
-                    <svg viewBox="0 0 32 32" fill="none"><path d="M6 7.5h20A2.5 2.5 0 0 1 28.5 10v12a2.5 2.5 0 0 1-2.5 2.5H14l-7 4v-4H6A2.5 2.5 0 0 1 3.5 22V10A2.5 2.5 0 0 1 6 7.5Z"></path><path d="M10 14h12M10 18h8"></path></svg>
-                  <?php else: ?>
-                    <svg viewBox="0 0 32 32" fill="none"><circle cx="12" cy="10" r="4"></circle><path d="M4.5 27v-2.5a7.5 7.5 0 0 1 15 0V27M21 6.5a4 4 0 0 1 0 7.5M23 19a6 6 0 0 1 4.5 5.8V27"></path></svg>
-                  <?php endif; ?>
-                </span>
-                <span class="home-story-link-label"><?= e($storyHeading['label']) ?></span>
-                <span class="home-story-link-arrow" aria-hidden="true">→</span>
-              </a>
-            <?php endforeach; ?>
-          </nav>
+
           <?php $renderHomeBlocks($contentBlocks, (string)($documentCopy['slug'] ?? '')); ?>
         </div>
       </div>

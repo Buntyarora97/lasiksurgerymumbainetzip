@@ -35,6 +35,10 @@ final class PageController
             ]);
             $page['intro'] = $page['document_copy']['hero_intro'];
         }
+        $visitGuides = json_decode(file_get_contents(APP_PATH . '/data/patient-visit-guides.json'), true, 512, JSON_THROW_ON_ERROR);
+        $visitGuide = $visitGuides[$canonicalSlug] ?? [];
+        if (isset($visitGuide['title'])) $page['title'] = $visitGuide['title'];
+        if (isset($visitGuide['h1'])) $page['h1'] = $visitGuide['h1'];
         $faqs = $slug === 'editorial-policy' ? [] : ($slug === 'lasik-faqs' ? Setting::faqs() : Setting::faqs($slug));
         $schema = [Seo::webPage($page, $canonicalSlug)];
         if ($canonicalSlug === 'am-i-eligible-for-lasik' && !empty($page['document_copy']['quiz_questions'])) {
@@ -112,6 +116,11 @@ final class PageController
                 $faqSchema = Seo::faqSchema($documentFaqs, $canonicalSlug);
             }
         }
+        if (!empty($visitGuide['faqs'])) {
+            $guideSchema = Seo::faqSchema($visitGuide['faqs'], $canonicalSlug);
+            if ($faqSchema) $guideSchema['mainEntity'] = array_merge($guideSchema['mainEntity'], $faqSchema['mainEntity']);
+            $faqSchema = $guideSchema;
+        }
         if ($faqSchema) $schema[] = $faqSchema;
         if ($canonicalSlug === 'about') {
             $schema[] = [
@@ -167,7 +176,7 @@ final class PageController
             'breadcrumbs' => [['name' => 'Home', 'url' => config('base_url') . '/'], ['name' => $page['h1'], 'url' => Seo::canonical($canonicalSlug)]],
         ];
         $calculator = $slug === 'lasik-cost-calculator' ? $this->calculatorInputs() : [];
-        page_view($view, ['meta' => $meta, 'page' => $page, 'slug' => $slug, 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $relatedLinks, 'prices' => Setting::prices(), 'doctors' => Doctor::all(), 'faqs' => $faqs, 'testimonials' => Setting::testimonials(), 'calculator' => $calculator]);
+        page_view($view, ['meta' => $meta, 'page' => $page, 'visitGuide' => $visitGuide, 'slug' => $slug, 'canonicalSlug' => $canonicalSlug, 'relatedLinks' => $relatedLinks, 'prices' => Setting::prices(), 'doctors' => Doctor::all(), 'faqs' => $faqs, 'testimonials' => Setting::testimonials(), 'calculator' => $calculator]);
     }
 
     private function uploadPackRelatedLinks(string $slug): array

@@ -86,6 +86,10 @@ final class SeoBlueprint
             if (!in_array($type, ['heading', 'paragraph'], true) || !is_string($block['text'] ?? null)) continue;
             $text = $block['text'];
             if ($type === 'heading') $heading = $text;
+            if ($slug === '' && str_starts_with($text, 'Real outcomes from patients')) {
+                $block['text'] = 'Explore the questions other patients bring to a LASIK consultation and how to share your own experience.';
+                continue;
+            }
             $original = $block['source_text'] ?? $text;
             if ($slug === 'lasik-types' && $type === 'paragraph' && str_starts_with($text, 'Exact eligibility for each is confirmed only after corneal mapping.')) {
                 $block['text'] = 'Eligibility is assessed after corneal mapping. Any general procedure comparison is educational, not a personal recommendation. Power limits, recovery and dry-eye risk vary; the examining clinician assesses suitability, eye-surface health and available options.';
@@ -481,24 +485,6 @@ final class SeoBlueprint
                 $clientCopy['supplementary_blocks'] = self::sanitizeUnconfirmedClaims($slug, ['blocks' => $supplementaryBlocks, '_skipOfficialSourceOverrides' => true])['blocks'];
             }
             $clientCopy['confirmation_fields'] = [];
-            if ($slug === 'dr-shraddha-sureka-modi') {
-                $sectionHeading = '';
-                foreach ($clientCopy['blocks'] as &$block) {
-                    if (($block['type'] ?? '') === 'heading') {
-                        $sectionHeading = $block['text'] ?? '';
-                    } elseif (($block['type'] ?? '') === 'paragraph' && in_array($sectionHeading, [
-                        'Publications / talks / memberships',
-                        'Video: 60-second introduction',
-                        'Patient reviews',
-                    ], true) && !empty($block['source_text'])) {
-                        // The user requested the written brief only; no assets or
-                        // actual credentials were supplied. Display it as text.
-                        $block['text'] = $block['source_text'];
-                        $block['literal_source_note'] = true;
-                    }
-                }
-                unset($block);
-            }
             if ($slug === 'am-i-eligible-for-lasik' && $finalSource !== null) {
                 // This page now follows only the user's supplied quiz brief,
                 // rather than the previous long-form educational supplements.
@@ -523,6 +509,20 @@ final class SeoBlueprint
                 $clientCopy['supplementary_blocks'] = [];
                 $clientCopy['confirmation_fields'] = [];
                 $clientCopy['related_links'] = [];
+            }
+            $unusedSections = [
+                'about' => ['Team', 'Facility and sterilisation', 'Accreditations', 'Community work'],
+                'dr-shraddha-sureka-modi' => ['Publications / talks / memberships', 'Video: 60-second introduction', 'Patient reviews'],
+                'patient-stories' => ['Video stories', 'Written stories by procedure', 'Google reviews widget', 'Stories by profession'],
+            ];
+            if (isset($unusedSections[$slug])) {
+                $skip = false;
+                $clientCopy['blocks'] = array_values(array_filter($clientCopy['blocks'], static function ($block) use ($unusedSections, $slug, &$skip) {
+                    if (($block['type'] ?? '') === 'heading' && ($block['level'] ?? 2) === 2) {
+                        $skip = in_array($block['text'], $unusedSections[$slug], true);
+                    }
+                    return !$skip;
+                }));
             }
             $page['document_copy'] = $clientCopy;
         }

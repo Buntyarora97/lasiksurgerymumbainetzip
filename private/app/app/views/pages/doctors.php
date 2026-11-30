@@ -12,5 +12,6 @@
 </section>
 <section class="section section-mist doctor-directory-section"><div class="container doctors-grid"><?php foreach ($doctors as $doctor) render('components/doctor-card', ['doctor' => $doctor]); ?></div></section>
 <section class="section doctor-consultation-section"><div class="container split"><div class="doctor-info-card"><span class="eyebrow">YOUR EVALUATION</span><h2>What to expect from the conversation</h2><p>Your consultation should cover the prescription and its stability, diagnostic findings, relevant eye conditions, treatment alternatives and realistic expectations. The recommended surgeon and follow-up arrangement should be clear.</p></div><div class="doctor-info-card"><span class="eyebrow">CLINIC PROFILES</span><h2>Meet the Sentra doctors</h2><p>Doctor biographies and qualifications on this site follow the information published on Sentra’s official website. An in-person consultation is needed for advice about an individual eye condition or treatment plan.</p></div></div></section>
+<?php if (!empty($visitGuide)) render('components/visit-guide', ['guide' => $visitGuide]); ?>
 <?php render('components/seo-related-links', ['relatedLinks' => $relatedLinks ?? [], 'currentSlug' => $canonicalSlug ?? 'our-doctors']); ?>
 <?php render('components/cta'); ?>
