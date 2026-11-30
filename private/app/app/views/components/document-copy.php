@@ -18,6 +18,8 @@ $flushSection = static function () use (&$displayBlocks, &$pendingSection, &$pen
     $pendingContent = [];
 };
 foreach ($blocks as $block) {
+    if (($block['type'] ?? '') === 'paragraph' && public_copy_text((string)($block['text'] ?? '')) === '') continue;
+    if (in_array($block['type'] ?? '', ['editorial_note', 'editorial-note'], true)) continue;
     if (($block['type'] ?? '') === 'heading' && (int)($block['level'] ?? 2) === 2) {
         $flushSection();
         $pendingSection = $block;

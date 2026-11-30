@@ -56,23 +56,15 @@ function clinic_public_map_url(): string
 }
 function public_copy_text(string $text): string
 {
+    // The document importer used a capitalised standalone marker inside prose.
+    $text = preg_replace('/(?:^|(?<=[.;!?]))\s*Confirm(?=\s+[A-Z]|\s*$)/u', ' ', $text) ?? $text;
     $sentences = preg_split('/(?<=[.!?])\s+/u', $text, -1, PREG_SPLIT_NO_EMPTY) ?: [$text];
     $sentences = array_values(array_filter($sentences, static function (string $sentence): bool {
-        return !preg_match('/(?:\[\s*(?:CONFIRM|PENDING)\b|:\s*(?:Confirm|Pending)\b|\bpending\s+(?:written\s+)?confirmation\b|\bunconfirmed\b|\bunverified\b|\bsource (?:copy|document) marks\b|\bintentionally shown as Confirm\b)/iu', $sentence);
+        return !preg_match('/(?:\[\s*(?:CONFIRM|PENDING)\b|:\s*(?:Confirm|Pending)\b|\bpending\s+(?:written\s+)?confirmation\b|\bunconfirmed\b|\bunverified\b|\bsource (?:copy|document) marks\b|\bintentionally shown as Confirm\b|\[(?:embed|insert|add|confirm)\b|\b(?:before final publication|before publication of this|marked (?:as )?confirm|shown as confirm|marked for confirmation)\b)/iu', $sentence);
     }));
     $text = implode(' ', $sentences);
     if (preg_match('/^\s*(?:Confirm|Pending)\s*$/iu', $text)) return '';
-    $text = preg_replace_callback('/\b(confirmation|confirmed|confirming|confirms|confirm|unconfirmed|pending)\b/iu', static function (array $match): string {
-        return match (mb_strtolower($match[1], 'UTF-8')) {
-            'confirmation' => 'written answer',
-            'confirmed' => 'assessed',
-            'confirming' => 'checking',
-            'confirms' => 'shows',
-            'confirm' => 'check',
-            'unconfirmed', 'pending' => 'not listed',
-            default => $match[1],
-        };
-    }, $text) ?? $text;
+    $text = str_replace('Dr. Shraddha Sureka Modi', 'Dr. Shraddha Sureka', $text);
     $text = preg_replace('/[ \t]{2,}/u', ' ', $text) ?? $text;
     $text = preg_replace('/\s+([,.;!?])/u', '$1', $text) ?? $text;
     return trim($text);
