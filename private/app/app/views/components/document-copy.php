@@ -234,4 +234,3 @@ $extraSectionClass = trim((string)($sectionClass ?? ''));
     </div>
   </nav>
 <?php endif; ?>
-<?php render('components/confirmation-fields', ['fields' => $documentCopy['confirmation_fields'] ?? []]); ?>

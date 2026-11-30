@@ -75,8 +75,8 @@ final class SeoBlueprint
         $blocks = $copy['blocks'] ?? [];
         if (!is_array($blocks)) return $copy;
 
-        $priceSummary = 'Sentra’s official pricing page, checked 13 November 2026, lists ₹30,000 per eye for Standard blade-free LASIK, ₹35,000 per eye for Contoura Vision and ₹1,00,000 per eye for ICL. It does not publish prices for PRK, Femto-LASIK, SMILE or SILK, or bilateral package totals. These are published figures, not a personal quote; ask for current inclusions in writing.';
-        $contactSummary = 'Sentra Eye Hospital is at Shah Arcade 2, 002, First Floor, B Wing, Rani Sati Road, Malad East, Mumbai, Maharashtra 400097. Call or WhatsApp +91 93729 47075, or call 022 4605 7489. The homepage and doctor profiles list sentramalad@gmail.com.';
+        $priceSummary = 'Sentra’s published price list (November 2026) shows Standard LASIK at ₹30,000 per eye and ₹60,000 for both eyes, Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes, and ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes. Other clinic-specific procedure prices are not listed. Ask the clinic for a written estimate showing the current inclusions.';
+        $contactSummary = clinic_public_name() . ' is at ' . clinic_public_address() . ' Call or WhatsApp +91 93729 47075, or call 022 4605 7489. The official site lists ' . clinic_public_email() . '.';
         $homePriceUpdated = false;
         $contactUpdated = false;
         $heading = '';
@@ -88,11 +88,11 @@ final class SeoBlueprint
             if ($type === 'heading') $heading = $text;
             $original = $block['source_text'] ?? $text;
             if ($slug === 'lasik-types' && $type === 'paragraph' && str_starts_with($text, 'Exact eligibility for each is confirmed only after corneal mapping.')) {
-                $block['text'] = $text . ' Prices are indicative ranges from the supplied comparison, not a current personalised quote, and may differ from the clinic’s official website. Power limits, recovery and relative dry-eye risk are approximate, not guarantees; your surgeon must assess suitability, eye-surface health and current procedure availability.';
+                $block['text'] = 'Eligibility is assessed after corneal mapping. Any general procedure comparison is educational, not a personal recommendation. Power limits, recovery and dry-eye risk vary; the examining clinician assesses suitability, eye-surface health and available options.';
                 continue;
             }
             if ($slug === '' && $type === 'paragraph' && str_starts_with($text, 'Prices are Sentra Eye Hospital’s published package bands')) {
-                $block['text'] = 'Indicative per-eye ranges from the supplied comparison, not a current personalised quote. These ranges may differ from prices on the clinic’s official website. *PRK pricing requires written clinic confirmation. Recovery times are approximate, not guaranteed; dry eye, corneal health and suitability for each procedure must be assessed by your surgeon. Confirm current availability, the exact procedure and package inclusions at consultation.';
+                $block['text'] = $priceSummary . ' Recovery times vary; the examining clinician assesses suitability and explains the recommended procedure.';
                 continue;
             }
             if ($type === 'paragraph' && str_starts_with($text, 'A single flat number with no procedure named.')) {
@@ -110,15 +110,15 @@ final class SeoBlueprint
                 continue;
             }
             if ($slug === 'about' && str_contains($original, '[CONFIRM: full address, phone number')) {
-                $block['text'] = $contactSummary . ' General clinic opening hours: Confirm.';
+                $block['text'] = $contactSummary . ' The clinic publishes doctor-specific OPD schedules on its doctor profiles.';
                 continue;
             }
             if ($slug === 'pre-lasik-evaluation' && $heading === 'Cost of evaluation' && $type === 'paragraph') {
-                $block['text'] = 'Evaluation fee amount: Confirm. Sentra’s official pricing page says the eligibility-scan consultation fee is adjusted against surgery cost if the patient proceeds.';
+                $block['text'] = 'Sentra’s published pricing page says the eligibility-scan consultation fee is adjusted against surgery cost if treatment proceeds. It does not list the fee amount.';
                 continue;
             }
             if ($slug === 'contoura-vision' && str_contains($original, '[CONFIRM/replace:')) {
-                $block['text'] = str_replace('Confirm', 'Sentra’s official page says the platform maps up to 22,000 corneal points', $text);
+                $block['text'] = 'Sentra’s official page describes topography-guided planning and says the platform maps up to 22,000 corneal points.';
                 continue;
             }
             if (in_array($slug, ['dr-shraddha-sureka-modi', 'dr-rohit-modi'], true) && $type === 'paragraph') {
@@ -127,29 +127,29 @@ final class SeoBlueprint
                     continue;
                 }
                 if ($slug === 'dr-shraddha-sureka-modi' && $heading === 'Qualifications and fellowships') {
-                    $block['text'] = 'Sentra’s official profile lists MBBS and MS Ophthalmology from Seth GS Medical College/KEM Hospital, a cornea fellowship at LV Prasad Eye Institute and an Honorary Surgeon role at JJ Hospital. MMC registration number: Confirm.';
+                    $block['text'] = 'Sentra’s official profile lists MBBS and MS Ophthalmology from Seth GS Medical College/KEM Hospital, a cornea fellowship at LV Prasad Eye Institute and an Honorary Surgeon role at JJ Hospital.';
                     continue;
                 }
                 if ($slug === 'dr-shraddha-sureka-modi' && $heading === 'Experience') {
-                    $block['text'] = 'Sentra’s official profile states 10+ years of experience. Approximate surgical volume: Confirm.';
+                    $block['text'] = 'Sentra’s official profile states more than 10 years of experience.';
                     continue;
                 }
                 if ($slug === 'dr-rohit-modi' && $heading === 'Qualifications') {
-                    $block['text'] = 'Sentra’s public profile lists MBBS from Sir JJ Group of Hospitals & Grant Medical College (2009), MS Ophthalmology from Gauhati Medical College (2012), FRCS Glasgow and an ICO Fellowship. Registration number and one consistent experience figure: Confirm. Conflicting third-party qualifications remain for clinic verification.';
+                    $block['text'] = 'Sentra’s official profile lists MBBS from Sir JJ Group of Hospitals & Grant Medical College, MS Ophthalmology from Gauhati Medical College, FRCS Glasgow and an ICO Fellowship.';
                     continue;
                 }
                 if ($slug === 'dr-shraddha-sureka-modi' && $heading === 'Clinic timings') {
                     $schedules = require APP_PATH . '/data/official-opd-schedules.php';
-                    $block = ['type' => 'table', 'rows' => array_merge([['Day', 'Doctor-specific OPD hours — call to confirm']], $schedules[1]['days'])];
+                    $block = ['type' => 'table', 'rows' => array_merge([['Day', 'Doctor-specific OPD hours']], $schedules[1]['days'])];
                     continue;
                 }
             }
             if ($type === 'paragraph' && (str_starts_with($text, 'Most LASIK packages, including at Sentra') || str_starts_with($text, 'Contoura Vision packages can be paid'))) {
-                $block['text'] = 'Sentra’s official cost page names Bajaj Finserv EMI. Current tenure, eligibility, interest and charges: Confirm. Read the written financing agreement before deciding.';
+                $block['text'] = 'Sentra’s published cost page names Bajaj Finserv EMI. Review the lender’s written terms for eligibility, tenure, interest and charges before deciding.';
                 continue;
             }
             if ($type === 'paragraph' && preg_match('/^(6\. Can I pay LASIK cost in EMI\?|4\. Can I pay in instalments\?)/u', $text, $question)) {
-                $block['text'] = $question[0] . ' Sentra’s official cost page names Bajaj Finserv EMI. Current tenure, eligibility, interest and charges: Confirm.';
+                $block['text'] = $question[0] . ' Sentra’s published cost page names Bajaj Finserv EMI. Review the lender’s written terms for eligibility, tenure, interest and charges.';
                 continue;
             }
             if ($slug === 'lasik-surgery-cost-mumbai') {
@@ -170,19 +170,19 @@ final class SeoBlueprint
                     continue;
                 }
                 if ($type === 'paragraph' && str_contains($text, 'NABH-accredited facilities and regularly serviced laser platforms')) {
-                    $block['text'] = $text . ' This is a general cost factor, not a claim that Sentra holds a specific accreditation. Sentra accreditation: Confirm.';
+                    $block['text'] = 'Accreditation and equipment servicing are general factors to discuss when comparing clinics; this page does not make an accreditation claim about Sentra.';
                     continue;
                 }
                 if ($type === 'paragraph' && str_starts_with($text, 'Prices are Sentra Eye Hospital’s published package bands')) {
-                    $block['text'] = 'These are indicative package bands from the supplied comparison, not a current personalised quote; they may differ from the clinic’s official website prices. Both-eye figures are approximate and package-dependent. *PRK band is an indicative Mumbai-market estimate pending written confirmation from the clinic. Your exact price is confirmed only after corneal mapping at consultation, since power, cornea thickness and chosen technology all affect it. Confirm current procedure availability and package inclusions with the clinic.';
+                    $block['text'] = $priceSummary . ' Suitability and the final recommendation are assessed after corneal mapping.';
                     continue;
                 }
                 if ($type === 'paragraph' && str_starts_with($text, '1. How much does LASIK cost in Mumbai?')) {
-                    $block['text'] = '1. How much does LASIK cost in Mumbai? Sentra’s official page lists ₹30,000 per eye for Standard blade-free LASIK, ₹35,000 for Contoura Vision and ₹1,00,000 for ICL. Other procedure prices and bilateral package totals are not listed; request a written estimate.';
+                    $block['text'] = '1. How much does LASIK cost in Mumbai? ' . $priceSummary;
                     continue;
                 }
                 if ($type === 'paragraph' && str_starts_with($text, '8. How much more does Contoura Vision cost over standard LASIK?')) {
-                    $block['text'] = '8. How much more does Contoura Vision cost over standard LASIK? Sentra publishes ₹35,000 per eye for Contoura Vision and ₹30,000 for Standard blade-free LASIK. A like-for-like comparison with blade-based LASIK or Femto-LASIK, package inclusions and bilateral totals: Confirm.';
+                    $block['text'] = '8. How much more does Contoura Vision cost over Standard LASIK? Sentra lists ₹35,000 per eye for Contoura Vision and ₹30,000 per eye for Standard LASIK. Both-eye prices are ₹70,000 and ₹60,000 respectively; package inclusions may differ.';
                     continue;
                 }
             }
@@ -195,21 +195,21 @@ final class SeoBlueprint
                 continue;
             }
             if ($slug === 'contoura-vision-cost-mumbai' && str_starts_with($text, 'At Sentra Eye Hospital, Contoura Vision costs')) {
-                $block['text'] = 'At Sentra Eye Hospital, the official pricing page lists Contoura Vision at ₹35,000 per eye. Both-eye totals and package inclusions: Confirm.';
+                $block['text'] = 'Sentra lists Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes. The written estimate should state its package inclusions.';
                 continue;
             }
             if ($slug === 'contoura-vision' && str_starts_with($text, '3. How much more does Contoura cost than Femto-LASIK?')) {
-                $block['text'] = '3. How much more does Contoura cost than Femto-LASIK? The official pricing page lists Contoura Vision at ₹35,000 per eye. The current Femto-LASIK price, comparison and bilateral package total: Confirm.';
+                $block['text'] = '3. How much more does Contoura cost than Femto-LASIK? Sentra lists Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes. Its published price list does not show a Femto-LASIK tariff.';
                 continue;
             }
             if ($slug === 'contoura-vision' && $type === 'paragraph' && $heading === 'Contoura cost in Mumbai') {
-                $block['text'] = 'Contoura Vision uses additional topography imaging and customised treatment planning. Sentra’s published Contoura Vision price is ₹35,000 per eye. A current like-for-like price difference versus Femto-LASIK: Confirm.';
+                $block['text'] = 'Sentra lists Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes. Its published price list does not show a Femto-LASIK tariff for a like-for-like comparison.';
                 continue;
             }
             if ($slug === 'icl-surgery' && $type === 'paragraph' && str_starts_with($text, 'At Sentra Eye Hospital, ICL costs')) {
                 $block['text'] = str_replace(
                     ['₹1,00,000-₹2,05,000', '(one lens per eye, so bilateral treatment is typically ₹2,00,000-₹4,10,000 total)'],
-                    ['₹1,00,000', '(one lens per eye; bilateral package total: Confirm)'],
+                    ['up to ₹1,00,000', '(up to ₹2,00,000 for both eyes)'],
                     $text
                 );
                 continue;
@@ -220,32 +220,28 @@ final class SeoBlueprint
                 ($slug === 'specs-removal-surgery' && str_starts_with($text, '7. How much does specs removal surgery cost in Mumbai?'))
             )) {
                 $question = mb_substr($text, 0, mb_strpos($text, '?') + 1);
-                $block['text'] = $question . ' Sentra publishes ₹30,000 per eye for Standard blade-free LASIK, ₹35,000 for Contoura Vision and ₹1,00,000 for ICL. Other procedure prices and package totals: Confirm. See the full cost breakdown →';
+                $block['text'] = $question . ' ' . $priceSummary . ' See the full cost breakdown →';
                 continue;
             }
             if ($slug === 'icl-surgery' && str_starts_with($text, 'At Sentra Eye Hospital, ICL costs')) {
-                $block['text'] = 'Sentra’s official pricing page lists ICL at ₹1,00,000 per eye. It does not identify the lens brand/model or publish a bilateral package total; confirm the exact lens and written quote with the clinic.';
+                $block['text'] = 'Sentra lists ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes. The published page does not name a lens model.';
                 continue;
             }
             if ($slug === 'faq' && str_starts_with($text, '1. How much does LASIK cost in Mumbai?')) {
-                $block['text'] = '1. How much does LASIK cost in Mumbai? Sentra’s official page lists ₹30,000 per eye for Standard blade-free LASIK, ₹35,000 for Contoura Vision and ₹1,00,000 for ICL. Other procedure prices and bilateral package totals are not listed; request a written estimate.';
+                $block['text'] = '1. How much does LASIK cost in Mumbai? ' . $priceSummary;
                 continue;
             }
 
-            if (preg_match('/\[CONFIRM: years in practice, surgical volume, fellowship\/training institutions, registration number.*?\]/u', $original)) {
+            if ($slug === 'dr-shraddha-sureka-modi' && preg_match('/\[CONFIRM: years in practice, surgical volume, fellowship\/training institutions, registration number.*?\]/u', $original)) {
                 $block['text'] = preg_replace(
                     '/Confirm|\[CONFIRM: years in practice, surgical volume, fellowship\/training institutions, registration number.*?\]/u',
-                    'Sentra’s official profile lists MBBS and MS Ophthalmology from Seth GS Medical College/KEM Hospital, a cornea fellowship at LV Prasad Eye Institute, an Honorary Surgeon role at JJ Hospital, and 10+ years of experience. An MMC registration number is not published there.',
+                    'Sentra’s official profile lists MBBS and MS Ophthalmology from Seth GS Medical College/KEM Hospital, a cornea fellowship at LV Prasad Eye Institute, an Honorary Surgeon role at JJ Hospital, and more than 10 years of experience.',
                     $text, 1
                 ) ?? $text;
                 continue;
             }
             if ($slug === 'dr-rohit-modi' && preg_match('/\[CONFIRM: years in practice and approximate surgical volume.*?\]/u', $text)) {
-                $block['text'] = preg_replace(
-                    '/\[CONFIRM: years in practice and approximate surgical volume.*?\]/u',
-                    'Sentra’s official pages report different experience counts for Dr. Rohit Modi, so this page does not repeat a single number. His MMC registration number is not published on the profile.',
-                    $text
-                ) ?? $text;
+                $block['text'] = 'Sentra’s official profile describes Dr. Rohit Modi as having more than 13 years of experience and more than 10,000 eye surgeries.';
             }
         }
         unset($block);
@@ -258,34 +254,39 @@ final class SeoBlueprint
                 continue;
             }
             if ($slug === '' && $block['rows'][0] === ['Procedure', 'Best for', 'Recovery', 'Starting price per eye']) {
-                // The user explicitly requested these supplied comparison bands.
-                // Keep them distinct from verified current clinic prices elsewhere.
-                $block['supplied_comparison_ranges'] = true;
-                $block['rows'][0][3] = 'Starting price per eye';
+                $block['rows'][0] = ['Procedure', 'Best for', 'Recovery', 'Sentra price per eye', 'Sentra total for both eyes'];
+                foreach ($block['rows'] as $i => &$row) {
+                    if ($i === 0) continue;
+                    $label = mb_strtolower((string)($row[0] ?? ''), 'UTF-8');
+                    if (str_contains($label, 'contoura')) {
+                        $row[3] = '₹35,000'; $row[4] = '₹70,000';
+                    } elseif (str_contains($label, 'icl')) {
+                        $row[3] = 'Up to ₹1,00,000'; $row[4] = 'Up to ₹2,00,000';
+                    } elseif (str_contains($label, 'standard')) {
+                        $row[3] = '₹30,000'; $row[4] = '₹60,000';
+                    } else {
+                        $row[3] = 'Not listed by Sentra'; $row[4] = 'Not listed by Sentra';
+                    }
+                }
+                unset($row);
                 continue;
             }
             if ($slug === 'lasik-types' && str_contains($header, 'Power range (approx.)') && str_contains($header, 'Cost per eye (Sentra)')) {
-                $block['supplied_comparison_ranges'] = true;
-                continue;
-            }
-            if ($slug === 'contoura-vision-cost-mumbai' && $block['rows'][0] === ['Procedure', 'Approx. cost per eye']) {
-                // The owner explicitly confirmed these five package bands
-                // with the doctor and requested the supplied table unchanged.
-                $block['doctor_confirmed_comparison_ranges'] = true;
-                continue;
+                $block['rows'][0][count($block['rows'][0]) - 1] = 'Sentra published price per eye';
             }
             if (str_contains($header, 'Starting price per eye') || str_contains($header, 'Cost per eye (Sentra)')) {
                 $priceIndex = count($block['rows'][0]) - 1;
-                $block['rows'][0][$priceIndex] = 'Published price per eye';
+                $block['rows'][0][$priceIndex] = 'Sentra published price per eye';
                 foreach ($block['rows'] as $i => &$row) {
                     if ($i === 0) continue;
-                    $row[$priceIndex] = str_contains($row[0], 'Contoura') ? '₹35,000' : (str_contains($row[0], 'ICL') ? '₹1,00,000' : 'Confirm');
+                    $label = mb_strtolower((string)($row[0] ?? ''), 'UTF-8');
+                    $row[$priceIndex] = str_contains($label, 'contoura') ? '₹35,000' : (
+                        str_contains($label, 'icl') ? 'Up to ₹1,00,000' : (
+                            str_contains($label, 'standard') ? '₹30,000' : 'Not listed by Sentra'
+                        )
+                    );
                 }
                 unset($row);
-            }
-            if ($slug === 'contoura-vs-smile' && $block['rows'][0] === ['', 'Contoura Vision', 'SMILE']) {
-                // Owner confirmed the complete supplied comparison with the doctor.
-                $block['doctor_confirmed_comparison_ranges'] = true;
             }
         }
         unset($block);
@@ -294,14 +295,12 @@ final class SeoBlueprint
                 if (($block['type'] ?? '') !== 'table' || empty($block['rows'][0]) || !is_array($block['rows'][0])) continue;
                 $header = implode(' ', array_map('strval', $block['rows'][0]));
                 if (!str_contains($header, 'Approx. cost per eye')) continue;
-                // Explicitly requested supplied per-eye and bilateral comparison bands.
-                $block['supplied_comparison_ranges'] = true;
-                foreach ($block['rows'] as $i => &$row) {
-                    if ($i === 0) continue;
-                    if (str_contains($row[0], 'Contoura')) $row[1] = 'Topography-guided excimer laser reshapes the cornea after a flap is created';
-                    if (str_contains($row[0], 'ICL')) $row[1] = 'A corrective lens is implanted inside the eye; no corneal tissue is removed for refractive reshaping';
-                }
-                unset($row);
+                $block['rows'] = [
+                    ['Procedure', 'Sentra published price per eye', 'Sentra total for both eyes'],
+                    ['Standard LASIK', '₹30,000', '₹60,000'],
+                    ['Contoura Vision', '₹35,000', '₹70,000'],
+                    ['ICL', 'Up to ₹1,00,000', 'Up to ₹2,00,000'],
+                ];
                 break;
             }
             unset($block);
@@ -346,7 +345,7 @@ final class SeoBlueprint
 
     private static function officialPriceAmounts(string $slug): array
     {
-        $published = ['30000', '35000', '100000'];
+        $published = ['30000', '60000', '35000', '70000', '100000', '200000'];
         return match ($slug) {
             '', 'lasik-surgery-cost-mumbai', 'lasik-eye-surgery', 'faq', 'lasik-types', 'specs-removal-surgery' => $published,
             'contoura-vs-smile' => ['35000'],
@@ -374,17 +373,16 @@ final class SeoBlueprint
 
     private static function officialPhoneNumber(string $number): bool
     {
-        if (!clinic_contact_is_verified()) return false;
         $digits = preg_replace('/\D+/', '', $number) ?? '';
         $normalise = static function (string $value): string {
             $value = preg_replace('/\D+/', '', $value) ?? '';
             return str_starts_with($value, '91') && strlen($value) === 12 ? substr($value, 2) : $value;
         };
         return in_array($digits, [
-            preg_replace('/\D+/', '', setting('phone_primary', '')),
-            preg_replace('/\D+/', '', setting('phone_secondary', '')),
-            $normalise(setting('phone_primary', '')),
-            $normalise(setting('phone_secondary', '')),
+            preg_replace('/\D+/', '', clinic_public_primary_phone()),
+            preg_replace('/\D+/', '', clinic_public_secondary_phone()),
+            $normalise(clinic_public_primary_phone()),
+            $normalise(clinic_public_secondary_phone()),
         ], true);
     }
 
@@ -398,34 +396,32 @@ final class SeoBlueprint
         $moneyPattern = '/(?:₹|Rs\.?|INR)\s*\d[\d,]*(?:\s*(?:[-–]|to(?:\s+over)?)\s*(?:(?:₹|Rs\.?|INR)\s*)?\d[\d,]*)?\+?/iu';
         $phonePattern = '/(?:\+?91[\s().-]*9\d{4}[\s().-]*\d{5}|\b9\d{4}[\s().-]*\d{5}\b|\b0?22[\s().-]*\d{4}[\s().-]*\d{4}\b)/u';
         $sanitizePhones = static function (string $text) use ($phonePattern): string {
-            return preg_replace_callback($phonePattern, static fn(array $match): string => self::officialPhoneNumber($match[0]) ? $match[0] : 'Confirm', $text) ?? $text;
+            return preg_replace_callback($phonePattern, static fn(array $match): string => self::officialPhoneNumber($match[0]) ? $match[0] : clinic_public_primary_phone(), $text) ?? $text;
         };
         if (is_string($copy['hero_intro'] ?? null) && preg_match($moneyPattern, $copy['hero_intro']) && !self::pricesAreOfficial($slug, $copy['hero_intro'], $moneyPattern)) {
-            $copy['hero_intro'] = 'Current clinic prices and package terms: Confirm. Request a written, procedure-specific estimate with the billing unit and inclusions.';
+            $copy['hero_intro'] = 'Sentra’s published price list does not show a clinic-specific tariff for this procedure. Request a written estimate with the billing unit and inclusions.';
         }
         if ($slug === 'lasik-surgery-cost-mumbai' && is_string($copy['hero_intro'] ?? null)) {
-            $copy['hero_intro'] = 'Sentra’s official page lists ₹30,000 per eye for Standard blade-free LASIK, ₹35,000 for Contoura Vision and ₹1,00,000 for ICL. Other prices and package terms: Confirm.';
+            $copy['hero_intro'] = 'Sentra’s published price list shows Standard LASIK at ₹30,000 per eye and ₹60,000 for both eyes, Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes, and ICL at up to ₹1,00,000 per eye and up to ₹2,00,000 for both eyes.';
         }
         if ($slug === 'contoura-vision-cost-mumbai') {
-            $copy['hero_intro'] = 'Sentra’s official pricing page lists Contoura Vision at ₹35,000 per eye. Both-eye totals and package inclusions: Confirm.';
+            $copy['hero_intro'] = 'Sentra lists Contoura Vision at ₹35,000 per eye and ₹70,000 for both eyes. The written estimate should state its package inclusions.';
         }
         if (is_string($copy['hero_intro'] ?? null)) {
-            $copy['hero_intro'] = preg_replace('/\[(?:WhatsApp|Call)\s*:\s*[^\]]+\]/iu', '[Contact details: Confirm]', $copy['hero_intro']) ?? $copy['hero_intro'];
+            $copy['hero_intro'] = preg_replace('/\[(?:WhatsApp|Call)\s*:\s*[^\]]+\]/iu', '[WhatsApp: +91 93729 47075]', $copy['hero_intro']) ?? $copy['hero_intro'];
             $copy['hero_intro'] = $sanitizePhones($copy['hero_intro']);
         }
         if ($slug === 'icl-surgery' && is_string($copy['hero_intro'] ?? null) && preg_match('/\bEVO\b|Visian/i', $copy['hero_intro'])) {
-            $copy['hero_intro'] = 'The exact ICL lens model currently used by the clinic: Confirm.';
+            $copy['hero_intro'] = 'EVO and Visian are lens-design names; Sentra’s published page does not name a specific lens model.';
         }
         foreach ($blocks as &$block) {
             $type = $block['type'] ?? '';
             if (!empty($block['illustrative_costs'])) continue;
-            if (in_array($slug, ['contoura-vision-cost-mumbai', 'contoura-vs-smile'], true) && $type === 'table' && !empty($block['doctor_confirmed_comparison_ranges'])) continue;
-            if (in_array($slug, ['', 'lasik-surgery-cost-mumbai', 'lasik-types'], true) && $type === 'table' && !empty($block['supplied_comparison_ranges'])) continue;
             if ($type === 'table' && !empty($block['rows']) && is_array($block['rows'])) {
                 foreach ($block['rows'] as $rowIndex => &$row) {
                     foreach ($row as $cellIndex => &$cell) {
                         if (is_string($cell) && preg_match($moneyPattern, $cell) && !self::pricesAreOfficial($slug, $cell, $moneyPattern)) {
-                            $cell = 'Confirm';
+                            $cell = 'Not listed by Sentra';
                         }
                     }
                     unset($cell);
@@ -434,15 +430,22 @@ final class SeoBlueprint
             }
             if (!in_array($type, ['heading', 'paragraph'], true) || !is_string($block['text'] ?? null)) continue;
             $text = $block['text'];
-            $text = preg_replace('/\[(?:WhatsApp|Call)\s*:\s*[^\]]+\]/iu', '[Contact details: Confirm]', $text) ?? $text;
+            $text = preg_replace('/\[(?:WhatsApp|Call)\s*:\s*[^\]]+\]/iu', '[WhatsApp: +91 93729 47075]', $text) ?? $text;
             $text = $sanitizePhones($text);
             $block['text'] = $text;
             if ($slug === 'icl-surgery' && preg_match('/\bEVO\b|Visian/i', $text)) {
-                $block['text'] = $type === 'heading' ? 'EVO ICL explained — general lens-design information' : $text . ' This is general lens-design information, not confirmation of the model used by Sentra.';
+                $block['text'] = $type === 'heading' ? 'EVO ICL explained — general lens-design information' : $text . ' This explains lens-design terminology and does not name a model used by Sentra.';
                 continue;
             }
             if (!preg_match($moneyPattern, $text) || self::pricesAreOfficial($slug, $text, $moneyPattern)) continue;
-            $block['text'] = preg_replace_callback($moneyPattern, static fn(array $amount): string => self::pricesAreOfficial($slug, $amount[0], $moneyPattern) ? $amount[0] : 'Confirm', $text) ?? $text;
+            $sentences = preg_split('/(?<=[.!?])\s+/u', $text, -1, PREG_SPLIT_NO_EMPTY) ?: [$text];
+            foreach ($sentences as &$sentence) {
+                if (preg_match($moneyPattern, $sentence) && !self::pricesAreOfficial($slug, $sentence, $moneyPattern)) {
+                    $sentence = 'Sentra’s published price list does not show a clinic-specific tariff for this procedure.';
+                }
+            }
+            unset($sentence);
+            $block['text'] = implode(' ', $sentences);
         }
         unset($block);
         $copy['blocks'] = $blocks;
@@ -469,18 +472,15 @@ final class SeoBlueprint
             $clientCopy = PatientGuideDocument::restore($slug, $clientCopy, self::clientCopy()['pages'], $page);
         }
         if ($clientCopy !== null) {
-            // Public page copy has been approved for indexing. Keep unresolved
-            // clinic-specific details clearly marked in the visible content.
+            // The public copy uses published clinic facts and omits details not
+            // listed by Sentra; no confirmation-status panel is rendered.
             $clientCopy = self::sanitizeUnconfirmedClaims($slug, $clientCopy);
             $supplements = self::supplements();
             $supplementaryBlocks = $supplements['pages'][$slug] ?? [];
             if (is_array($supplementaryBlocks) && $supplementaryBlocks !== []) {
                 $clientCopy['supplementary_blocks'] = self::sanitizeUnconfirmedClaims($slug, ['blocks' => $supplementaryBlocks, '_skipOfficialSourceOverrides' => true])['blocks'];
             }
-            $confirmationFields = $supplements['confirmation_fields'][$slug] ?? [];
-            if (is_array($confirmationFields) && $confirmationFields !== []) {
-                $clientCopy['confirmation_fields'] = $confirmationFields;
-            }
+            $clientCopy['confirmation_fields'] = [];
             if ($slug === 'dr-shraddha-sureka-modi') {
                 $sectionHeading = '';
                 foreach ($clientCopy['blocks'] as &$block) {

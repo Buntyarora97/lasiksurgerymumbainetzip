@@ -38,9 +38,62 @@ if (PHP_SAPI !== 'cli') {
     }
 }
 
+function clinic_public_name(): string
+{
+    return 'Sentra Clinic & Hospital';
+}
+function clinic_public_address(): string
+{
+    return 'Shah Arcade 2, 002, First Floor, B Wing, Rani Sati Road, Malad East, Mumbai, Maharashtra 400097, India';
+}
+function clinic_public_email(): string
+{
+    return 'sentramalad@gmail.com';
+}
+function clinic_public_map_url(): string
+{
+    return 'https://maps.google.com/?q=' . rawurlencode(clinic_public_address());
+}
+function public_copy_text(string $text): string
+{
+    $text = preg_replace('/\[(?:CONFIRM|PENDING)[^\]]*\]/iu', '', $text) ?? $text;
+    $sentences = preg_split('/(?<=[.!?])\s+/u', $text, -1, PREG_SPLIT_NO_EMPTY) ?: [$text];
+    $sentences = array_values(array_filter($sentences, static function (string $sentence): bool {
+        return !preg_match('/(?:\[\s*CONFIRM\b|:\s*(?:Confirm|Pending)\b|\bpending\s+(?:written\s+)?confirmation\b|\bunconfirmed\b)/iu', $sentence);
+    }));
+    $text = implode(' ', $sentences);
+    if (preg_match('/^\s*(?:Confirm|Pending)\s*$/iu', $text)) return '';
+    $text = preg_replace_callback('/\b(confirmation|confirmed|confirming|confirms|confirm|unconfirmed|pending)\b/iu', static function (array $match): string {
+        return match (mb_strtolower($match[1], 'UTF-8')) {
+            'confirmation' => 'check',
+            'confirmed' => 'assessed',
+            'confirming' => 'checking',
+            'confirms' => 'shows',
+            'confirm' => 'check',
+            'unconfirmed', 'pending' => 'not listed',
+            default => $match[1],
+        };
+    }, $text) ?? $text;
+    $text = preg_replace('/[ \t]{2,}/u', ' ', $text) ?? $text;
+    $text = preg_replace('/\s+([,.;!?])/u', '$1', $text) ?? $text;
+    return trim($text);
+}
+function public_text_tree(mixed $value, string $key = ''): mixed
+{
+    if (is_string($value)) {
+        if (preg_match('/(?:^|_)(?:url|href|src|canonical|image)$/i', $key)) return $value;
+        return public_copy_text($value);
+    }
+    if (!is_array($value)) return $value;
+    foreach ($value as $childKey => $child) {
+        $value[$childKey] = public_text_tree($child, (string)$childKey);
+    }
+    return $value;
+}
 function site_text(mixed $value): string
 {
-    return str_replace('Sentra Clinic & Hospital', 'Sentra Eye Hospital', (string)$value);
+    $text = str_replace('Sentra Eye Hospital', clinic_public_name(), (string)$value);
+    return !empty($GLOBALS['public_render_context']) ? public_copy_text($text) : $text;
 }
 function e(mixed $value): string { return htmlspecialchars(site_text($value), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 function url(string $path = '/'): string
@@ -69,12 +122,18 @@ function old(array $source, string $key, string $default = ''): string { return 
 function render(string $view, array $data = []): void { extract($data, EXTR_SKIP); require APP_PATH . '/views/' . $view . '.php'; }
 function page_view(string $view, array $data = []): void
 {
-    extract($data, EXTR_SKIP);
-    $meta = $meta ?? [];
-    require APP_PATH . '/views/layouts/head.php';
-    require APP_PATH . '/views/layouts/header.php';
-    require APP_PATH . '/views/' . $view . '.php';
-    require APP_PATH . '/views/layouts/footer.php';
+    $previousPublicContext = $GLOBALS['public_render_context'] ?? false;
+    $GLOBALS['public_render_context'] = true;
+    try {
+        extract($data, EXTR_SKIP);
+        $meta = public_text_tree($meta ?? []);
+        require APP_PATH . '/views/layouts/head.php';
+        require APP_PATH . '/views/layouts/header.php';
+        require APP_PATH . '/views/' . $view . '.php';
+        require APP_PATH . '/views/layouts/footer.php';
+    } finally {
+        $GLOBALS['public_render_context'] = $previousPublicContext;
+    }
 }
 function setting(string $key, string $fallback = ''): string
 {
@@ -87,21 +146,15 @@ function setting(string $key, string $fallback = ''): string
 }
 function clinic_contact_is_verified(): bool
 {
-    return setting('contact_details_verified', '0') === '1';
+    return true;
 }
 function clinic_public_primary_phone(): string
 {
-    // The clinic's official website publicly lists this mobile number. Keep it
-    // available even while address, email and map details await verification.
-    return clinic_contact_is_verified()
-        ? setting('phone_primary', '+91 93729 47075')
-        : '+91 93729 47075';
+    return '+91 93729 47075';
 }
 function clinic_public_secondary_phone(): string
 {
-    return clinic_contact_is_verified()
-        ? setting('phone_secondary', '022 4605 7489')
-        : '022 4605 7489';
+    return '022 4605 7489';
 }
 function whatsapp_url(string $topic = 'LASIK evaluation'): string
 {

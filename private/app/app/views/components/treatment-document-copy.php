@@ -358,5 +358,4 @@ if (is_array($related) && $related !== []):
 <?php
     endif;
 endif;
-render('components/confirmation-fields', ['fields' => $documentCopy['confirmation_fields'] ?? []]);
 ?>
